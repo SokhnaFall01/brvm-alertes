@@ -108,19 +108,21 @@ async function lireCoursBrvm() {
 // Empreinte des cours : si elle est identique à celle de la dernière clôture, la page n'est pas à jour.
 const empreinte = (cours) => cours.map((c) => `${base(c.symbole)}:${c.dernier}:${c.variation}:${c.volume}`).sort().join('|');
 
-// Choisit la source la plus fraîche : Sikafinance, sinon brvm.org si sa date est celle du jour.
+// Choisit la source la plus fraîche. brvm.org (officiel) affiche la date de séance : s'il est daté du jour, on le préfère.
+// Sinon Sikafinance, sauf si ses cours sont identiques à ceux de la dernière clôture enregistrée.
 async function coursDuJour(etat) {
   let sika = null, brvm = null;
+  try { brvm = await lireCoursBrvm(); console.log('brvm.org : séance du ' + brvm.date + ', ' + brvm.cours.length + ' actions'); } catch (e) { console.warn(e.message); }
   try { sika = await lireCours(); } catch (e) { console.warn(e.message); }
-  const sikaFrais = sika && empreinte(sika.cours) !== etat.empreinteCloture;
-  if (sika && sikaFrais) return { ...sika, source: 'Sikafinance', perime: false };
-  try { brvm = await lireCoursBrvm(); } catch (e) { console.warn(e.message); }
+  const indices = sika ? sika.indices : [];
   if (brvm && brvm.date === aujourdhui() && empreinte(brvm.cours) !== etat.empreinteCloture) {
-    console.log('Sikafinance pas à jour : cours pris sur brvm.org (séance du ' + brvm.date + ').');
-    return { cours: brvm.cours, indices: sika ? sika.indices : [], source: 'brvm.org', perime: false };
+    return { cours: brvm.cours, indices, source: 'brvm.org', perime: false };
   }
-  if (sika) return { ...sika, source: 'Sikafinance', perime: true };
-  if (brvm) return { cours: brvm.cours, indices: [], source: 'brvm.org', perime: brvm.date !== aujourdhui() };
+  if (sika) {
+    const perime = empreinte(sika.cours) === etat.empreinteCloture || (brvm && brvm.date && brvm.date !== aujourdhui());
+    return { ...sika, source: 'Sikafinance', perime: !!perime };
+  }
+  if (brvm) return { cours: brvm.cours, indices, source: 'brvm.org', perime: brvm.date !== aujourdhui() };
   throw new Error('Aucune source de cours lisible (Sikafinance et brvm.org).');
 }
 

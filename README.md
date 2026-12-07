@@ -19,7 +19,7 @@ Une petite appli (PWA) à installer sur ton téléphone, plus un robot gratuit q
 | 7 h 36 | Tes valeurs face à leurs seuils, détachements et paiements de dividendes des 7 prochains jours, rendements de dividende au-dessus de 7 %, actualité de la nuit |
 | 16 h 05 | Bilan : indices, plus fortes hausses et baisses, plafonds, tes valeurs avec leur liquidité, montant échangé sur le marché |
 
-Sources : [Sikafinance](https://www.sikafinance.com/marches/aaz) pour les cours et volumes, avec [brvm.org](https://www.brvm.org/fr/cours-actions/0) en secours. Si Sikafinance affiche encore les cours de la veille, le robot prend ceux de brvm.org (dont la date de séance est vérifiée). Si les deux sont en retard, les alertes de prix se mettent en pause et tu reçois un seul message « cours pas à jour » dans la journée.
+Sources : [Sikafinance](https://www.sikafinance.com/marches/aaz) pour les cours et volumes, et [brvm.org](https://www.brvm.org/fr/cours-actions/0), le site officiel (différé de 15 min). Le robot prend d'abord brvm.org quand sa date de séance est celle du jour, sinon Sikafinance, et il vérifie que les cours ne sont pas ceux de la veille. Si les deux sont en retard, les alertes de prix se mettent en pause et tu reçois un seul message « cours pas à jour » dans la journée.
 Autres sources : [Richbourse](https://www.richbourse.com/common/dividende) pour les dividendes, Google Actualités pour la presse.
 
 Pas encore couvert ici : le PER comparé au secteur et le calendrier précis des résultats (ces sources ne sont pas lisibles proprement par un robot). L'actualité « résultats » remonte quand même les publications.
