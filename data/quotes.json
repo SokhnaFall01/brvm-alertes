@@ -1,0 +1,685 @@
+{
+ "majLe": "2026-12-07T09:25:32.502Z",
+ "source": "Sikafinance",
+ "perime": false,
+ "indices": [
+  {
+   "symbole": "BRVMAG",
+   "nom": "BRVM - AGRICULTURE",
+   "dernier": 341.63,
+   "variation": 3.07
+  },
+  {
+   "symbole": "BRVMAS",
+   "nom": "BRVM - AUTRES SECTEURS",
+   "dernier": 669.2,
+   "variation": -2.33
+  },
+  {
+   "symbole": "BRVM",
+   "nom": "BRVM - CONSOMMATION DE BASE",
+   "dernier": 242.62,
+   "variation": 242.62
+  },
+  {
+   "symbole": "BRVMDI",
+   "nom": "BRVM - DISTRIBUTION",
+   "dernier": 494.78,
+   "variation": -0.39
+  },
+  {
+   "symbole": "BRVMFI",
+   "nom": "BRVM - FINANCE",
+   "dernier": 148.41,
+   "variation": 0.56
+  },
+  {
+   "symbole": "BRVMIN",
+   "nom": "BRVM - INDUSTRIE",
+   "dernier": 257.22,
+   "variation": 0.85
+  },
+  {
+   "symbole": "BRVMPR",
+   "nom": "BRVM - PRESTIGE",
+   "dernier": 182.95,
+   "variation": 0
+  },
+  {
+   "symbole": "BRVMPA",
+   "nom": "BRVM - PRINCIPAL",
+   "dernier": 335.23,
+   "variation": 0
+  },
+  {
+   "symbole": "BRVMSP",
+   "nom": "BRVM - SERVICES PUBLICS",
+   "dernier": 203.61,
+   "variation": 203.61
+  },
+  {
+   "symbole": "BRVMTR",
+   "nom": "BRVM - TRANSPORT",
+   "dernier": 370.83,
+   "variation": 0.33
+  },
+  {
+   "symbole": "BRVM30",
+   "nom": "BRVM 30",
+   "dernier": 237.07,
+   "variation": 0
+  },
+  {
+   "symbole": "BRVMC",
+   "nom": "BRVM COMPOSITE",
+   "dernier": 488.53,
+   "variation": 0
+  },
+  {
+   "symbole": "CAPIBRVM",
+   "nom": "Capitalisation BRVM",
+   "dernier": 19159759,
+   "variation": 0.6
+  },
+  {
+   "symbole": "SIKAIDX",
+   "nom": "INDICE SIKAFINANCE",
+   "dernier": 126.93,
+   "variation": 0.36
+  },
+  {
+   "symbole": "SIKATR",
+   "nom": "SIKA TOTAL RETURN",
+   "dernier": 529.27,
+   "variation": 0.6
+  }
+ ],
+ "cours": [
+  {
+   "symbole": "SDSC",
+   "nom": "AFRICA GLOBAL LOGISTICS",
+   "ouverture": 2405,
+   "haut": 2450,
+   "bas": 2405,
+   "volume": 7546,
+   "volumeXof": 18487700,
+   "dernier": 2450,
+   "variation": 1.66
+  },
+  {
+   "symbole": "BOAB",
+   "nom": "BANK OF AFRICA BENIN",
+   "ouverture": 8700,
+   "haut": 8700,
+   "bas": 8500,
+   "volume": 1182,
+   "volumeXof": 10047000,
+   "dernier": 8500,
+   "variation": 0
+  },
+  {
+   "symbole": "BOABF",
+   "nom": "BANK OF AFRICA BURKINA FASO",
+   "ouverture": 7695,
+   "haut": 7800,
+   "bas": 7695,
+   "volume": 1235,
+   "volumeXof": 9633000,
+   "dernier": 7800,
+   "variation": 4
+  },
+  {
+   "symbole": "BOAC",
+   "nom": "BANK OF AFRICA CI",
+   "ouverture": 11595,
+   "haut": 11660,
+   "bas": 11595,
+   "volume": 1279,
+   "volumeXof": 14913140,
+   "dernier": 11660,
+   "variation": 2.33
+  },
+  {
+   "symbole": "BOAM",
+   "nom": "BANK OF AFRICA MALI",
+   "ouverture": 5600,
+   "haut": 5600,
+   "bas": 5540,
+   "volume": 2377,
+   "volumeXof": 13168580,
+   "dernier": 5540,
+   "variation": -1.07
+  },
+  {
+   "symbole": "BOAN",
+   "nom": "BANK OF AFRICA NIGER",
+   "ouverture": 4400,
+   "haut": 4400,
+   "bas": 4400,
+   "volume": 410,
+   "volumeXof": 1804000,
+   "dernier": 4400,
+   "variation": 0
+  },
+  {
+   "symbole": "BOAS",
+   "nom": "BANK OF AFRICA SENEGAL",
+   "ouverture": 7935,
+   "haut": 7935,
+   "bas": 7900,
+   "volume": 2370,
+   "volumeXof": 18723000,
+   "dernier": 7900,
+   "variation": -1.13
+  },
+  {
+   "symbole": "BICB",
+   "nom": "BANQUE INTERNATIONALE POUR LE COMMERCE DU BENIN",
+   "ouverture": 7750,
+   "haut": 7750,
+   "bas": 7700,
+   "volume": 776,
+   "volumeXof": 5975200,
+   "dernier": 7700,
+   "variation": 1.32
+  },
+  {
+   "symbole": "BNBC",
+   "nom": "BERNABE",
+   "ouverture": 1880,
+   "haut": 1880,
+   "bas": 1880,
+   "volume": 250,
+   "volumeXof": 470000,
+   "dernier": 1880,
+   "variation": -0.53
+  },
+  {
+   "symbole": "BICC",
+   "nom": "BICICI",
+   "ouverture": 30900,
+   "haut": 30900,
+   "bas": 30895,
+   "volume": 42,
+   "volumeXof": 1297590,
+   "dernier": 30895,
+   "variation": 3.67
+  },
+  {
+   "symbole": "BBGC",
+   "nom": "BRIDGE BANK GROUP COTE D’IVOIRE",
+   "ouverture": 8400,
+   "haut": 8400,
+   "bas": 8400,
+   "volume": 3755,
+   "volumeXof": 31542000,
+   "dernier": 8400,
+   "variation": 0
+  },
+  {
+   "symbole": "CFAC",
+   "nom": "CFAO CI",
+   "ouverture": 1195,
+   "haut": 1195,
+   "bas": 1195,
+   "volume": 3311,
+   "volumeXof": 3956645,
+   "dernier": 1195,
+   "variation": 0
+  },
+  {
+   "symbole": "CIEC",
+   "nom": "CIE CI",
+   "ouverture": 4700,
+   "haut": 4700,
+   "bas": 4650,
+   "volume": 6260,
+   "volumeXof": 29109000,
+   "dernier": 4650,
+   "variation": 1.97
+  },
+  {
+   "symbole": "CBIBF",
+   "nom": "CORIS BANK INTERNATIONAL BF",
+   "ouverture": 29900,
+   "haut": 29905,
+   "bas": 29900,
+   "volume": 341,
+   "volumeXof": 10197605,
+   "dernier": 29905,
+   "variation": 0.02
+  },
+  {
+   "symbole": "SEMC",
+   "nom": "CROWN SIEM",
+   "ouverture": 1515,
+   "haut": 1515,
+   "bas": 1495,
+   "volume": 12827,
+   "volumeXof": 19176365,
+   "dernier": 1495,
+   "variation": -1.64
+  },
+  {
+   "symbole": "ECOC",
+   "nom": "ECOBANK CI",
+   "ouverture": 13700,
+   "haut": 13700,
+   "bas": 13700,
+   "volume": 3708,
+   "volumeXof": 50799600,
+   "dernier": 13700,
+   "variation": 0
+  },
+  {
+   "symbole": "SIVC",
+   "nom": "ERIUM",
+   "ouverture": 1390,
+   "haut": 1490,
+   "bas": 1390,
+   "volume": 1751,
+   "volumeXof": 2608990,
+   "dernier": 1490,
+   "variation": 7.19
+  },
+  {
+   "symbole": "ETIT",
+   "nom": "ETI TG",
+   "ouverture": 50,
+   "haut": 50,
+   "bas": 50,
+   "volume": 1362251,
+   "volumeXof": 68112550,
+   "dernier": 50,
+   "variation": 0
+  },
+  {
+   "symbole": "FTSC",
+   "nom": "FILTISAC CI",
+   "ouverture": 1430,
+   "haut": 1430,
+   "bas": 1430,
+   "volume": 1445,
+   "volumeXof": 2066350,
+   "dernier": 1430,
+   "variation": -0.35
+  },
+  {
+   "symbole": "LNBB",
+   "nom": "LOTERIE NATIONALE DU BENIN",
+   "ouverture": 3800,
+   "haut": 3800,
+   "bas": 3800,
+   "volume": 711,
+   "volumeXof": 2701800,
+   "dernier": 3800,
+   "variation": -0.52
+  },
+  {
+   "symbole": "SVOC",
+   "nom": "MOVIS CI",
+   "ouverture": 2395,
+   "haut": 2395,
+   "bas": 2395,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 2395,
+   "variation": 0
+  },
+  {
+   "symbole": "NEIC",
+   "nom": "NEI CEDA CI",
+   "ouverture": 1700,
+   "haut": 1700,
+   "bas": 1600,
+   "volume": 360,
+   "volumeXof": 576000,
+   "dernier": 1600,
+   "variation": -5.88
+  },
+  {
+   "symbole": "NTLC",
+   "nom": "NESTLE CI",
+   "ouverture": 12800,
+   "haut": 12800,
+   "bas": 12500,
+   "volume": 244,
+   "volumeXof": 3050000,
+   "dernier": 12500,
+   "variation": 3.82
+  },
+  {
+   "symbole": "NSBC",
+   "nom": "NSIA BANQUE",
+   "ouverture": 16500,
+   "haut": 16525,
+   "bas": 16500,
+   "volume": 1831,
+   "volumeXof": 30257275,
+   "dernier": 16525,
+   "variation": 0.18
+  },
+  {
+   "symbole": "ONTBF",
+   "nom": "ONATEL BF",
+   "ouverture": 2895,
+   "haut": 2895,
+   "bas": 2880,
+   "volume": 1203,
+   "volumeXof": 3464640,
+   "dernier": 2880,
+   "variation": 2.13
+  },
+  {
+   "symbole": "ORGT",
+   "nom": "ORAGROUP TOGO",
+   "ouverture": 2400,
+   "haut": 2480,
+   "bas": 2400,
+   "volume": 203,
+   "volumeXof": 503440,
+   "dernier": 2480,
+   "variation": 1.22
+  },
+  {
+   "symbole": "ORAC",
+   "nom": "ORANGE CI",
+   "ouverture": 19400,
+   "haut": 19400,
+   "bas": 19350,
+   "volume": 1520,
+   "volumeXof": 29412000,
+   "dernier": 19350,
+   "variation": 0
+  },
+  {
+   "symbole": "PALC",
+   "nom": "PALMCI",
+   "ouverture": 7440,
+   "haut": 7440,
+   "bas": 7400,
+   "volume": 624,
+   "volumeXof": 4617600,
+   "dernier": 7400,
+   "variation": -0.54
+  },
+  {
+   "symbole": "SAFC",
+   "nom": "SAFCA CI",
+   "ouverture": 3540,
+   "haut": 3550,
+   "bas": 3540,
+   "volume": 1179,
+   "volumeXof": 4185450,
+   "dernier": 3550,
+   "variation": 0.14
+  },
+  {
+   "symbole": "SPHC",
+   "nom": "SAPH CI",
+   "ouverture": 7500,
+   "haut": 7770,
+   "bas": 7500,
+   "volume": 320,
+   "volumeXof": 2486400,
+   "dernier": 7770,
+   "variation": 3.6
+  },
+  {
+   "symbole": "ABJC",
+   "nom": "SERVAIR ABIDJAN CI",
+   "ouverture": 2590,
+   "haut": 2590,
+   "bas": 2550,
+   "volume": 1579,
+   "volumeXof": 4026450,
+   "dernier": 2550,
+   "variation": -1.54
+  },
+  {
+   "symbole": "STAC",
+   "nom": "SETAO CI",
+   "ouverture": 2165,
+   "haut": 2200,
+   "bas": 2165,
+   "volume": 244,
+   "volumeXof": 536800,
+   "dernier": 2200,
+   "variation": -4.35
+  },
+  {
+   "symbole": "SGBC",
+   "nom": "SGBCI",
+   "ouverture": 37010,
+   "haut": 37370,
+   "bas": 37010,
+   "volume": 4225,
+   "volumeXof": 157888250,
+   "dernier": 37370,
+   "variation": 1
+  },
+  {
+   "symbole": "CABC",
+   "nom": "SICABLE CI",
+   "ouverture": 2685,
+   "haut": 2685,
+   "bas": 2520,
+   "volume": 1152,
+   "volumeXof": 2903040,
+   "dernier": 2520,
+   "variation": -6.15
+  },
+  {
+   "symbole": "SICC",
+   "nom": "SICOR",
+   "ouverture": 8410,
+   "haut": 8410,
+   "bas": 8400,
+   "volume": 72,
+   "volumeXof": 604800,
+   "dernier": 8400,
+   "variation": -1.12
+  },
+  {
+   "symbole": "STBC",
+   "nom": "SITAB",
+   "ouverture": 21000,
+   "haut": 21000,
+   "bas": 20500,
+   "volume": 487,
+   "volumeXof": 9983500,
+   "dernier": 20500,
+   "variation": -1.44
+  },
+  {
+   "symbole": "SMBC",
+   "nom": "SMB CI",
+   "ouverture": 17495,
+   "haut": 17500,
+   "bas": 17495,
+   "volume": 462,
+   "volumeXof": 8085000,
+   "dernier": 17500,
+   "variation": 0.06
+  },
+  {
+   "symbole": "SIBC",
+   "nom": "SOCIETE IVOIRIENNE DE BANQUE CI",
+   "ouverture": 7500,
+   "haut": 7550,
+   "bas": 7500,
+   "volume": 25822,
+   "volumeXof": 194956100,
+   "dernier": 7550,
+   "variation": 0.73
+  },
+  {
+   "symbole": "SDCC",
+   "nom": "SODECI",
+   "ouverture": 10450,
+   "haut": 10450,
+   "bas": 10450,
+   "volume": 1320,
+   "volumeXof": 13794000,
+   "dernier": 10450,
+   "variation": -0.95
+  },
+  {
+   "symbole": "SOGC",
+   "nom": "SOGB",
+   "ouverture": 7305,
+   "haut": 7350,
+   "bas": 7305,
+   "volume": 438,
+   "volumeXof": 3219300,
+   "dernier": 7350,
+   "variation": 0.68
+  },
+  {
+   "symbole": "SLBC",
+   "nom": "SOLIBRA CI",
+   "ouverture": 38000,
+   "haut": 38000,
+   "bas": 37600,
+   "volume": 49,
+   "volumeXof": 1842400,
+   "dernier": 37600,
+   "variation": -1.05
+  },
+  {
+   "symbole": "SNTS",
+   "nom": "SONATEL",
+   "ouverture": 4100,
+   "haut": 4100,
+   "bas": 4100,
+   "volume": 86244,
+   "volumeXof": 353600400,
+   "dernier": 4100,
+   "variation": 0.49
+  },
+  {
+   "symbole": "SCRC",
+   "nom": "SUCRIVOIRE",
+   "ouverture": 1350,
+   "haut": 1390,
+   "bas": 1350,
+   "volume": 4938,
+   "volumeXof": 6863820,
+   "dernier": 1390,
+   "variation": -0.71
+  },
+  {
+   "symbole": "TTLC",
+   "nom": "TOTAL CI",
+   "ouverture": 2935,
+   "haut": 2935,
+   "bas": 2900,
+   "volume": 933,
+   "volumeXof": 2705700,
+   "dernier": 2900,
+   "variation": 3.2
+  },
+  {
+   "symbole": "TTLS",
+   "nom": "TOTAL SENEGAL",
+   "ouverture": 3550,
+   "haut": 3550,
+   "bas": 3550,
+   "volume": 4871,
+   "volumeXof": 17292050,
+   "dernier": 3550,
+   "variation": -1.25
+  },
+  {
+   "symbole": "PRSC",
+   "nom": "TRACTAFRIC MOTORS CI",
+   "ouverture": 3750,
+   "haut": 3800,
+   "bas": 3750,
+   "volume": 559,
+   "volumeXof": 2124200,
+   "dernier": 3800,
+   "variation": 1.33
+  },
+  {
+   "symbole": "UNLC",
+   "nom": "UNILEVER CI",
+   "ouverture": 40000,
+   "haut": 40000,
+   "bas": 40000,
+   "volume": 1,
+   "volumeXof": 40000,
+   "dernier": 40000,
+   "variation": 2.96
+  },
+  {
+   "symbole": "UNXC",
+   "nom": "UNIWAX CI",
+   "ouverture": 1805,
+   "haut": 1845,
+   "bas": 1805,
+   "volume": 839,
+   "volumeXof": 1547955,
+   "dernier": 1845,
+   "variation": -0.27
+  },
+  {
+   "symbole": "SHEC",
+   "nom": "VIVO ENERGY CI",
+   "ouverture": 1950,
+   "haut": 2000,
+   "bas": 1950,
+   "volume": 1381,
+   "volumeXof": 2762000,
+   "dernier": 2000,
+   "variation": 3.09
+  }
+ ],
+ "mesValeurs": [
+  {
+   "symbole": "SNTS",
+   "nom": "Sonatel",
+   "seuil": 3900,
+   "cours": 4100,
+   "variation": 0.49,
+   "volumeXof": 353600400,
+   "ecart": 5.128205128205128
+  },
+  {
+   "symbole": "SGBC",
+   "nom": "Société Générale CI",
+   "seuil": 35500,
+   "cours": 37370,
+   "variation": 1,
+   "volumeXof": 157888250,
+   "ecart": 5.267605633802817
+  },
+  {
+   "symbole": "ECOC",
+   "nom": "Ecobank CI",
+   "seuil": 13000,
+   "cours": 13700,
+   "variation": 0,
+   "volumeXof": 50799600,
+   "ecart": 5.384615384615385
+  },
+  {
+   "symbole": "SOGC",
+   "nom": "SOGB",
+   "seuil": 7000,
+   "cours": 7350,
+   "variation": 0.68,
+   "volumeXof": 3219300,
+   "ecart": 5
+  },
+  {
+   "symbole": "ORAC",
+   "nom": "Orange CI",
+   "seuil": 18400,
+   "cours": 19350,
+   "variation": 0,
+   "volumeXof": 29412000,
+   "ecart": 5.163043478260869
+  }
+ ]
+}
