@@ -1,5 +1,7 @@
 # Alertes BRVM
 
+**Appli : https://sokhnafall01.github.io/brvm-alertes/**
+
 Une petite appli (PWA) à installer sur ton téléphone, plus un robot gratuit qui surveille la BRVM et t'envoie des notifications.
 
 - **Le robot** tourne tout seul sur GitHub Actions : un message à 7 h 36, une vérification toutes les 30 minutes de 10 h à 15 h 30, et un bilan à 16 h 05 (heure de Paris en hiver ; en été, tout arrive 1 h plus tard à Paris, car la BRVM suit l'heure d'Abidjan).
