@@ -1,0 +1,674 @@
+{
+ "majLe": "2026-12-07T09:26:46.323Z",
+ "source": "brvm.org",
+ "perime": false,
+ "indices": [
+  {
+   "symbole": "BRVMAG",
+   "nom": "BRVM - AGRICULTURE",
+   "dernier": 341.63,
+   "variation": 3.07
+  },
+  {
+   "symbole": "BRVMAS",
+   "nom": "BRVM - AUTRES SECTEURS",
+   "dernier": 669.2,
+   "variation": -2.33
+  },
+  {
+   "symbole": "BRVM",
+   "nom": "BRVM - CONSOMMATION DE BASE",
+   "dernier": 242.62,
+   "variation": 242.62
+  },
+  {
+   "symbole": "BRVMDI",
+   "nom": "BRVM - DISTRIBUTION",
+   "dernier": 494.78,
+   "variation": -0.39
+  },
+  {
+   "symbole": "BRVMFI",
+   "nom": "BRVM - FINANCE",
+   "dernier": 148.41,
+   "variation": 0.56
+  },
+  {
+   "symbole": "BRVMIN",
+   "nom": "BRVM - INDUSTRIE",
+   "dernier": 257.22,
+   "variation": 0.85
+  },
+  {
+   "symbole": "BRVMPR",
+   "nom": "BRVM - PRESTIGE",
+   "dernier": 182.95,
+   "variation": 0
+  },
+  {
+   "symbole": "BRVMPA",
+   "nom": "BRVM - PRINCIPAL",
+   "dernier": 335.23,
+   "variation": 0
+  },
+  {
+   "symbole": "BRVMSP",
+   "nom": "BRVM - SERVICES PUBLICS",
+   "dernier": 203.61,
+   "variation": 203.61
+  },
+  {
+   "symbole": "BRVMTR",
+   "nom": "BRVM - TRANSPORT",
+   "dernier": 370.83,
+   "variation": 0.33
+  },
+  {
+   "symbole": "BRVM30",
+   "nom": "BRVM 30",
+   "dernier": 237.07,
+   "variation": 0
+  },
+  {
+   "symbole": "BRVMC",
+   "nom": "BRVM COMPOSITE",
+   "dernier": 488.53,
+   "variation": 0
+  },
+  {
+   "symbole": "CAPIBRVM",
+   "nom": "Capitalisation BRVM",
+   "dernier": 19159759,
+   "variation": 0.6
+  },
+  {
+   "symbole": "SIKAIDX",
+   "nom": "INDICE SIKAFINANCE",
+   "dernier": 126.93,
+   "variation": 0.36
+  },
+  {
+   "symbole": "SIKATR",
+   "nom": "SIKA TOTAL RETURN",
+   "dernier": 529.27,
+   "variation": 0.6
+  }
+ ],
+ "cours": [
+  {
+   "symbole": "ABJC",
+   "nom": "SERVAIR ABIDJAN  COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 2550,
+   "variation": 0
+  },
+  {
+   "symbole": "BBGC",
+   "nom": "BRIDGE BANK GROUP COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 8400,
+   "variation": 0
+  },
+  {
+   "symbole": "BICB",
+   "nom": "BANQUE INTERNATIONALE POUR L’INDUSTRIE ET LE COMMERCE DU BENIN",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 7700,
+   "variation": 0
+  },
+  {
+   "symbole": "BICC",
+   "nom": "BICI COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 30895,
+   "variation": 0
+  },
+  {
+   "symbole": "BNBC",
+   "nom": "BERNABE COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 1880,
+   "variation": 0
+  },
+  {
+   "symbole": "BOAB",
+   "nom": "BANK OF AFRICA BENIN",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 8500,
+   "variation": 0
+  },
+  {
+   "symbole": "BOABF",
+   "nom": "BANK OF AFRICA BURKINA FASO",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 7800,
+   "variation": 0
+  },
+  {
+   "symbole": "BOAC",
+   "nom": "BANK OF AFRICA COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 11660,
+   "variation": 0
+  },
+  {
+   "symbole": "BOAM",
+   "nom": "BANK OF AFRICA MALI",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 5540,
+   "variation": 0
+  },
+  {
+   "symbole": "BOAN",
+   "nom": "BANK OF AFRICA NIGER",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 4400,
+   "variation": 0
+  },
+  {
+   "symbole": "BOAS",
+   "nom": "BANK OF AFRICA SENEGAL",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 7900,
+   "variation": 0
+  },
+  {
+   "symbole": "CABC",
+   "nom": "SICABLE COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 2520,
+   "variation": 0
+  },
+  {
+   "symbole": "CBIBF",
+   "nom": "CORIS BANK INTERNATIONAL BURKINA FASO",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 29905,
+   "variation": 0
+  },
+  {
+   "symbole": "CFAC",
+   "nom": "CFAO MOTORS COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 1195,
+   "variation": 0
+  },
+  {
+   "symbole": "CIEC",
+   "nom": "CIE COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 4650,
+   "variation": 0
+  },
+  {
+   "symbole": "ECOC",
+   "nom": "ECOBANK COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 13700,
+   "variation": 0
+  },
+  {
+   "symbole": "ETIT",
+   "nom": "Ecobank Transnational Incorporated TOGO",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 50,
+   "variation": 0
+  },
+  {
+   "symbole": "FTSC",
+   "nom": "FILTISAC COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 1430,
+   "variation": 0
+  },
+  {
+   "symbole": "LNBB",
+   "nom": "LOTERIE NATIONALE DU BENIN",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 3800,
+   "variation": 0
+  },
+  {
+   "symbole": "NEIC",
+   "nom": "NEI-CEDA COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 1600,
+   "variation": 0
+  },
+  {
+   "symbole": "NSBC",
+   "nom": "NSIA BANQUE COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 16525,
+   "variation": 0
+  },
+  {
+   "symbole": "NTLC",
+   "nom": "NESTLE COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 12500,
+   "variation": 0
+  },
+  {
+   "symbole": "ONTBF",
+   "nom": "ONATEL BURKINA FASO",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 2880,
+   "variation": 0
+  },
+  {
+   "symbole": "ORAC",
+   "nom": "ORANGE COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 19350,
+   "variation": 0
+  },
+  {
+   "symbole": "ORGT",
+   "nom": "ORAGROUP TOGO",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 2480,
+   "variation": 0
+  },
+  {
+   "symbole": "PALC",
+   "nom": "PALM COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 7400,
+   "variation": 0
+  },
+  {
+   "symbole": "PRSC",
+   "nom": "TRACTAFRIC MOTORS COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 3800,
+   "variation": 0
+  },
+  {
+   "symbole": "SAFC",
+   "nom": "SAFCA COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 3550,
+   "variation": 0
+  },
+  {
+   "symbole": "SCRC",
+   "nom": "SUCRIVOIRE COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 1390,
+   "variation": 0
+  },
+  {
+   "symbole": "SDCC",
+   "nom": "SODE COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 10450,
+   "variation": 0
+  },
+  {
+   "symbole": "SDSC",
+   "nom": "AFRICA GLOBAL LOGISTICS COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 2450,
+   "variation": 0
+  },
+  {
+   "symbole": "SEMC",
+   "nom": "EVIOSYS PACKAGING SIEM COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 1495,
+   "variation": 0
+  },
+  {
+   "symbole": "SGBC",
+   "nom": "SOCIETE GENERALE COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 37370,
+   "variation": 0
+  },
+  {
+   "symbole": "SHEC",
+   "nom": "VIVO ENERGY COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 2000,
+   "variation": 0
+  },
+  {
+   "symbole": "SIBC",
+   "nom": "SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 7550,
+   "variation": 0
+  },
+  {
+   "symbole": "SICC",
+   "nom": "SICOR COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 8400,
+   "variation": 0
+  },
+  {
+   "symbole": "SIVC",
+   "nom": "ERIUM COTE D’IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 1490,
+   "variation": 0
+  },
+  {
+   "symbole": "SLBC",
+   "nom": "SOLIBRA COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 37600,
+   "variation": 0
+  },
+  {
+   "symbole": "SMBC",
+   "nom": "SMB COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 17500,
+   "variation": 0
+  },
+  {
+   "symbole": "SNTS",
+   "nom": "SONATEL SENEGAL",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 4100,
+   "variation": 0
+  },
+  {
+   "symbole": "SOGC",
+   "nom": "SOGB COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 7350,
+   "variation": 0
+  },
+  {
+   "symbole": "SPHC",
+   "nom": "SAPH COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 7770,
+   "variation": 0
+  },
+  {
+   "symbole": "STAC",
+   "nom": "SETAO COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 2200,
+   "variation": 0
+  },
+  {
+   "symbole": "STBC",
+   "nom": "SITAB COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 20500,
+   "variation": 0
+  },
+  {
+   "symbole": "TTLC",
+   "nom": "TOTALENERGIES MARKETING COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 2900,
+   "variation": 0
+  },
+  {
+   "symbole": "TTLS",
+   "nom": "TOTALENERGIES MARKETING SENEGAL",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 3550,
+   "variation": 0
+  },
+  {
+   "symbole": "UNLC",
+   "nom": "UNILEVER COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 40000,
+   "variation": 0
+  },
+  {
+   "symbole": "UNXC",
+   "nom": "UNIWAX COTE D'IVOIRE",
+   "ouverture": 0,
+   "haut": null,
+   "bas": null,
+   "volume": 0,
+   "volumeXof": 0,
+   "dernier": 1845,
+   "variation": 0
+  }
+ ],
+ "mesValeurs": [
+  {
+   "symbole": "SNTS",
+   "nom": "Sonatel",
+   "seuil": 3900,
+   "cours": 4100,
+   "variation": 0,
+   "volumeXof": 0,
+   "ecart": 5.128205128205128
+  },
+  {
+   "symbole": "SGBC",
+   "nom": "Société Générale CI",
+   "seuil": 35500,
+   "cours": 37370,
+   "variation": 0,
+   "volumeXof": 0,
+   "ecart": 5.267605633802817
+  },
+  {
+   "symbole": "ECOC",
+   "nom": "Ecobank CI",
+   "seuil": 13000,
+   "cours": 13700,
+   "variation": 0,
+   "volumeXof": 0,
+   "ecart": 5.384615384615385
+  },
+  {
+   "symbole": "SOGC",
+   "nom": "SOGB",
+   "seuil": 7000,
+   "cours": 7350,
+   "variation": 0,
+   "volumeXof": 0,
+   "ecart": 5
+  },
+  {
+   "symbole": "ORAC",
+   "nom": "Orange CI",
+   "seuil": 18400,
+   "cours": 19350,
+   "variation": 0,
+   "volumeXof": 0,
+   "ecart": 5.163043478260869
+  }
+ ]
+}
