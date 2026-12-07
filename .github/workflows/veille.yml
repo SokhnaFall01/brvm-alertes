@@ -1,4 +1,5 @@
 name: Veille BRVM
+# Robot de veille : voir README.md
 
 # Heures en UTC (= heure de la BRVM, Abidjan). En hiver, ajoute 1 h pour l'heure de Paris.
 on:
