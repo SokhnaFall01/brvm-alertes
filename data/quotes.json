@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-07T09:26:46.323Z",
+ "majLe": "2026-12-07T15:25:50.411Z",
  "source": "brvm.org",
  "perime": false,
  "indices": [
@@ -18,7 +18,7 @@
   {
    "symbole": "BRVM",
    "nom": "BRVM - CONSOMMATION DE BASE",
-   "dernier": 242.62,
+   "dernier": 244.11,
    "variation": 242.62
   },
   {
@@ -42,19 +42,19 @@
   {
    "symbole": "BRVMPR",
    "nom": "BRVM - PRESTIGE",
-   "dernier": 182.95,
-   "variation": 0
+   "dernier": 181.98,
+   "variation": -0.53
   },
   {
    "symbole": "BRVMPA",
    "nom": "BRVM - PRINCIPAL",
-   "dernier": 335.23,
-   "variation": 0
+   "dernier": 334.08,
+   "variation": -0.34
   },
   {
    "symbole": "BRVMSP",
    "nom": "BRVM - SERVICES PUBLICS",
-   "dernier": 203.61,
+   "dernier": 203.16,
    "variation": 203.61
   },
   {
@@ -66,14 +66,14 @@
   {
    "symbole": "BRVM30",
    "nom": "BRVM 30",
-   "dernier": 237.07,
-   "variation": 0
+   "dernier": 235.42,
+   "variation": -0.7
   },
   {
    "symbole": "BRVMC",
    "nom": "BRVM COMPOSITE",
-   "dernier": 488.53,
-   "variation": 0
+   "dernier": 485.85,
+   "variation": -0.55
   },
   {
    "symbole": "CAPIBRVM",
@@ -98,343 +98,343 @@
   {
    "symbole": "ABJC",
    "nom": "SERVAIR ABIDJAN  COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 2550,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
+   "volume": 354,
+   "volumeXof": 902700,
    "dernier": 2550,
    "variation": 0
   },
   {
    "symbole": "BBGC",
    "nom": "BRIDGE BANK GROUP COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 8400,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 8400,
-   "variation": 0
+   "volume": 2248,
+   "volumeXof": 18635920,
+   "dernier": 8290,
+   "variation": -1.31
   },
   {
    "symbole": "BICB",
    "nom": "BANQUE INTERNATIONALE POUR L’INDUSTRIE ET LE COMMERCE DU BENIN",
-   "ouverture": 0,
+   "ouverture": 7700,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 7700,
-   "variation": 0
+   "volume": 2737,
+   "volumeXof": 20801200,
+   "dernier": 7600,
+   "variation": -1.3
   },
   {
    "symbole": "BICC",
    "nom": "BICI COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 30890,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 30895,
-   "variation": 0
+   "volume": 83,
+   "volumeXof": 2490000,
+   "dernier": 30000,
+   "variation": -2.9
   },
   {
    "symbole": "BNBC",
    "nom": "BERNABE COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 1880,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 1880,
-   "variation": 0
+   "volume": 351,
+   "volumeXof": 617760,
+   "dernier": 1760,
+   "variation": -6.38
   },
   {
    "symbole": "BOAB",
    "nom": "BANK OF AFRICA BENIN",
-   "ouverture": 0,
+   "ouverture": 8500,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 8500,
-   "variation": 0
+   "volume": 1938,
+   "volumeXof": 16046640,
+   "dernier": 8280,
+   "variation": -2.59
   },
   {
    "symbole": "BOABF",
    "nom": "BANK OF AFRICA BURKINA FASO",
-   "ouverture": 0,
+   "ouverture": 7820,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 7800,
-   "variation": 0
+   "volume": 3310,
+   "volumeXof": 25487000,
+   "dernier": 7700,
+   "variation": -1.28
   },
   {
    "symbole": "BOAC",
    "nom": "BANK OF AFRICA COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 11660,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 11660,
-   "variation": 0
+   "volume": 2370,
+   "volumeXof": 27610500,
+   "dernier": 11650,
+   "variation": -0.09
   },
   {
    "symbole": "BOAM",
    "nom": "BANK OF AFRICA MALI",
-   "ouverture": 0,
+   "ouverture": 5525,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 5540,
-   "variation": 0
+   "volume": 3028,
+   "volumeXof": 16320920,
+   "dernier": 5390,
+   "variation": -2.71
   },
   {
    "symbole": "BOAN",
    "nom": "BANK OF AFRICA NIGER",
-   "ouverture": 0,
+   "ouverture": 4400,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 4400,
-   "variation": 0
+   "volume": 2884,
+   "volumeXof": 12804960,
+   "dernier": 4440,
+   "variation": 0.91
   },
   {
    "symbole": "BOAS",
    "nom": "BANK OF AFRICA SENEGAL",
-   "ouverture": 0,
+   "ouverture": 8000,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 7900,
-   "variation": 0
+   "volume": 3389,
+   "volumeXof": 27112000,
+   "dernier": 8000,
+   "variation": 1.27
   },
   {
    "symbole": "CABC",
    "nom": "SICABLE COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 2520,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 2520,
-   "variation": 0
+   "volume": 2201,
+   "volumeXof": 5502500,
+   "dernier": 2500,
+   "variation": -0.79
   },
   {
    "symbole": "CBIBF",
    "nom": "CORIS BANK INTERNATIONAL BURKINA FASO",
-   "ouverture": 0,
+   "ouverture": 31500,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 29905,
-   "variation": 0
+   "volume": 690,
+   "volumeXof": 20700000,
+   "dernier": 30000,
+   "variation": 0.32
   },
   {
    "symbole": "CFAC",
    "nom": "CFAO MOTORS COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 1190,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 1195,
-   "variation": 0
+   "volume": 558,
+   "volumeXof": 697500,
+   "dernier": 1250,
+   "variation": 4.6
   },
   {
    "symbole": "CIEC",
    "nom": "CIE COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 4650,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 4650,
-   "variation": 0
+   "volume": 5487,
+   "volumeXof": 24718935,
+   "dernier": 4505,
+   "variation": -3.12
   },
   {
    "symbole": "ECOC",
    "nom": "ECOBANK COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 13700,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
+   "volume": 3729,
+   "volumeXof": 51087300,
    "dernier": 13700,
    "variation": 0
   },
   {
    "symbole": "ETIT",
    "nom": "Ecobank Transnational Incorporated TOGO",
-   "ouverture": 0,
+   "ouverture": 50,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 50,
-   "variation": 0
+   "volume": 546386,
+   "volumeXof": 26772914,
+   "dernier": 49,
+   "variation": -2
   },
   {
    "symbole": "FTSC",
    "nom": "FILTISAC COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 1400,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 1430,
-   "variation": 0
+   "volume": 1857,
+   "volumeXof": 2785500,
+   "dernier": 1500,
+   "variation": 4.9
   },
   {
    "symbole": "LNBB",
    "nom": "LOTERIE NATIONALE DU BENIN",
-   "ouverture": 0,
+   "ouverture": 3800,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 3800,
-   "variation": 0
+   "volume": 186,
+   "volumeXof": 705870,
+   "dernier": 3795,
+   "variation": -0.13
   },
   {
    "symbole": "NEIC",
    "nom": "NEI-CEDA COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 1600,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
+   "volume": 443,
+   "volumeXof": 708800,
    "dernier": 1600,
    "variation": 0
   },
   {
    "symbole": "NSBC",
    "nom": "NSIA BANQUE COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 16595,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 16525,
-   "variation": 0
+   "volume": 1200,
+   "volumeXof": 20040000,
+   "dernier": 16700,
+   "variation": 1.06
   },
   {
    "symbole": "NTLC",
    "nom": "NESTLE COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 12995,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
+   "volume": 410,
+   "volumeXof": 5125000,
    "dernier": 12500,
    "variation": 0
   },
   {
    "symbole": "ONTBF",
    "nom": "ONATEL BURKINA FASO",
-   "ouverture": 0,
+   "ouverture": 2895,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 2880,
-   "variation": 0
+   "volume": 2166,
+   "volumeXof": 6248910,
+   "dernier": 2885,
+   "variation": 0.17
   },
   {
    "symbole": "ORAC",
    "nom": "ORANGE COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 19500,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 19350,
-   "variation": 0
+   "volume": 1079,
+   "volumeXof": 21148400,
+   "dernier": 19600,
+   "variation": 1.29
   },
   {
    "symbole": "ORGT",
    "nom": "ORAGROUP TOGO",
-   "ouverture": 0,
+   "ouverture": 2450,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 2480,
-   "variation": 0
+   "volume": 2969,
+   "volumeXof": 7912385,
+   "dernier": 2665,
+   "variation": 7.46
   },
   {
    "symbole": "PALC",
    "nom": "PALM COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 7600,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 7400,
-   "variation": 0
+   "volume": 453,
+   "volumeXof": 3397500,
+   "dernier": 7500,
+   "variation": 1.35
   },
   {
    "symbole": "PRSC",
    "nom": "TRACTAFRIC MOTORS COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 3800,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 3800,
-   "variation": 0
+   "volume": 226,
+   "volumeXof": 891570,
+   "dernier": 3945,
+   "variation": 3.82
   },
   {
    "symbole": "SAFC",
    "nom": "SAFCA COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 3550,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 3550,
-   "variation": 0
+   "volume": 1912,
+   "volumeXof": 6586840,
+   "dernier": 3445,
+   "variation": -2.96
   },
   {
    "symbole": "SCRC",
    "nom": "SUCRIVOIRE COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 1390,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 1390,
-   "variation": 0
+   "volume": 6431,
+   "volumeXof": 8681850,
+   "dernier": 1350,
+   "variation": -2.88
   },
   {
    "symbole": "SDCC",
    "nom": "SODE COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 10450,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 10450,
-   "variation": 0
+   "volume": 433,
+   "volumeXof": 4501035,
+   "dernier": 10395,
+   "variation": -0.53
   },
   {
    "symbole": "SDSC",
    "nom": "AFRICA GLOBAL LOGISTICS COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 2450,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 2450,
-   "variation": 0
+   "volume": 5859,
+   "volumeXof": 13768650,
+   "dernier": 2350,
+   "variation": -4.08
   },
   {
    "symbole": "SEMC",
@@ -450,35 +450,35 @@
   {
    "symbole": "SGBC",
    "nom": "SOCIETE GENERALE COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 37370,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 37370,
-   "variation": 0
+   "volume": 3020,
+   "volumeXof": 111966500,
+   "dernier": 37075,
+   "variation": -0.79
   },
   {
    "symbole": "SHEC",
    "nom": "VIVO ENERGY COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 2000,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 2000,
-   "variation": 0
+   "volume": 539,
+   "volumeXof": 1072610,
+   "dernier": 1990,
+   "variation": -0.5
   },
   {
    "symbole": "SIBC",
    "nom": "SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 7550,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 7550,
-   "variation": 0
+   "volume": 3440,
+   "volumeXof": 25800000,
+   "dernier": 7500,
+   "variation": -0.66
   },
   {
    "symbole": "SICC",
@@ -494,134 +494,134 @@
   {
    "symbole": "SIVC",
    "nom": "ERIUM COTE D’IVOIRE",
-   "ouverture": 0,
+   "ouverture": 1500,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 1490,
-   "variation": 0
+   "volume": 627,
+   "volumeXof": 940500,
+   "dernier": 1500,
+   "variation": 0.67
   },
   {
    "symbole": "SLBC",
    "nom": "SOLIBRA COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 37600,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 37600,
-   "variation": 0
+   "volume": 524,
+   "volumeXof": 19139100,
+   "dernier": 36525,
+   "variation": -2.86
   },
   {
    "symbole": "SMBC",
    "nom": "SMB COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 17495,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 17500,
-   "variation": 0
+   "volume": 352,
+   "volumeXof": 6336000,
+   "dernier": 18000,
+   "variation": 2.86
   },
   {
    "symbole": "SNTS",
    "nom": "SONATEL SENEGAL",
-   "ouverture": 0,
+   "ouverture": 4090,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 4100,
-   "variation": 0
+   "volume": 73053,
+   "volumeXof": 292212000,
+   "dernier": 4000,
+   "variation": -2.44
   },
   {
    "symbole": "SOGC",
    "nom": "SOGB COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 7900,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 7350,
-   "variation": 0
+   "volume": 841,
+   "volumeXof": 6185555,
+   "dernier": 7355,
+   "variation": 0.07
   },
   {
    "symbole": "SPHC",
    "nom": "SAPH COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 7770,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 7770,
-   "variation": 0
+   "volume": 859,
+   "volumeXof": 6571350,
+   "dernier": 7650,
+   "variation": -1.54
   },
   {
    "symbole": "STAC",
    "nom": "SETAO COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 2200,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 2200,
-   "variation": 0
+   "volume": 5501,
+   "volumeXof": 11827150,
+   "dernier": 2150,
+   "variation": -2.27
   },
   {
    "symbole": "STBC",
    "nom": "SITAB COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 20500,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 20500,
-   "variation": 0
+   "volume": 3856,
+   "volumeXof": 80204800,
+   "dernier": 20800,
+   "variation": 1.46
   },
   {
    "symbole": "TTLC",
    "nom": "TOTALENERGIES MARKETING COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 2900,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 2900,
-   "variation": 0
+   "volume": 1897,
+   "volumeXof": 5406450,
+   "dernier": 2850,
+   "variation": -1.72
   },
   {
    "symbole": "TTLS",
    "nom": "TOTALENERGIES MARKETING SENEGAL",
-   "ouverture": 0,
+   "ouverture": 3550,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
+   "volume": 28658,
+   "volumeXof": 101735900,
    "dernier": 3550,
    "variation": 0
   },
   {
    "symbole": "UNLC",
    "nom": "UNILEVER COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 40000,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 40000,
-   "variation": 0
+   "volume": 6,
+   "volumeXof": 258000,
+   "dernier": 43000,
+   "variation": 7.5
   },
   {
    "symbole": "UNXC",
    "nom": "UNIWAX COTE D'IVOIRE",
-   "ouverture": 0,
+   "ouverture": 1845,
    "haut": null,
    "bas": null,
-   "volume": 0,
-   "volumeXof": 0,
-   "dernier": 1845,
-   "variation": 0
+   "volume": 979,
+   "volumeXof": 1791570,
+   "dernier": 1830,
+   "variation": -0.81
   }
  ],
  "mesValeurs": [
@@ -629,19 +629,19 @@
    "symbole": "SNTS",
    "nom": "Sonatel",
    "seuil": 3900,
-   "cours": 4100,
-   "variation": 0,
-   "volumeXof": 0,
-   "ecart": 5.128205128205128
+   "cours": 4000,
+   "variation": -2.44,
+   "volumeXof": 292212000,
+   "ecart": 2.564102564102564
   },
   {
    "symbole": "SGBC",
    "nom": "Société Générale CI",
    "seuil": 35500,
-   "cours": 37370,
-   "variation": 0,
-   "volumeXof": 0,
-   "ecart": 5.267605633802817
+   "cours": 37075,
+   "variation": -0.79,
+   "volumeXof": 111966500,
+   "ecart": 4.43661971830986
   },
   {
    "symbole": "ECOC",
@@ -649,26 +649,26 @@
    "seuil": 13000,
    "cours": 13700,
    "variation": 0,
-   "volumeXof": 0,
+   "volumeXof": 51087300,
    "ecart": 5.384615384615385
   },
   {
    "symbole": "SOGC",
    "nom": "SOGB",
    "seuil": 7000,
-   "cours": 7350,
-   "variation": 0,
-   "volumeXof": 0,
-   "ecart": 5
+   "cours": 7355,
+   "variation": 0.07,
+   "volumeXof": 6185555,
+   "ecart": 5.071428571428571
   },
   {
    "symbole": "ORAC",
    "nom": "Orange CI",
    "seuil": 18400,
-   "cours": 19350,
-   "variation": 0,
-   "volumeXof": 0,
-   "ecart": 5.163043478260869
+   "cours": 19600,
+   "variation": 1.29,
+   "volumeXof": 21148400,
+   "ecart": 6.521739130434782
   }
  ]
 }

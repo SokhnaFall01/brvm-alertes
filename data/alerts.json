@@ -1,1 +1,8 @@
-[]
+[
+ {
+  "date": "2026-12-07T15:25:50.423Z",
+  "type": "bilan",
+  "titre": "🔔 Bilan BRVM du jour",
+  "message": "BRVM - PRESTIGE : 181.98 (-0,53 %)\nBRVM 30 : 235.42 (-0,70 %)\nBRVM COMPOSITE : 485.85 (-0,55 %)\n\nPlus fortes hausses :\n📈 UNILEVER COTE D'IVOIRE +7,50 %\n📈 ORAGROUP TOGO +7,46 %\n📈 FILTISAC COTE D'IVOIRE +4,90 %\nPlus fortes baisses :\n📉 BERNABE COTE D'IVOIRE -6,38 %\n📉 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE -4,08 %\n📉 CIE COTE D'IVOIRE -3,12 %\nAu plafond/plancher : ORAGROUP TOGO +7,46 %, UNILEVER COTE D'IVOIRE +7,50 %\n\nTes valeurs :\n• Sonatel 4 000 F (-2,44 %), 292 212 000 F échangés, seuil 3 900 F\n• Société Générale CI 37 075 F (-0,79 %), 111 966 500 F échangés, seuil 35 500 F\n• Ecobank CI 13 700 F (0,00 %), 51 087 300 F échangés, seuil 13 000 F\n• SOGB 7 355 F (+0,07 %), 6 185 555 F échangés, seuil 7 000 F\n• Orange CI 19 600 F (+1,29 %), 21 148 400 F échangés, seuil 18 400 F\n\nLiquidité du marché : 1 072 258 544 F échangés sur 46 actions.\nSource : brvm.org."
+ }
+]
