@@ -50,7 +50,7 @@ async function charger() {
     $('valeurs').innerHTML = $('marche').innerHTML = '<p class="vide">Les cours apparaîtront après le premier passage du robot.</p>';
     return;
   }
-  $('maj').textContent = 'Cours du ' + quand(cotes.majLe);
+  $('maj').textContent = (cotes.perime ? '⏳ Cours pas encore à jour · ' : '') + 'Vérifié ' + quand(cotes.majLe) + (cotes.source ? ' · ' + cotes.source : '');
 
   $('valeurs').innerHTML = '<div class="carte">' + cotes.mesValeurs.map((m) => {
     const proche = m.ecart == null ? 0 : Math.max(0, 100 - Math.min(100, Math.abs(m.ecart) * 10));

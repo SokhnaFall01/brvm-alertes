@@ -86,14 +86,54 @@ async function lireCours() {
   return { cours: cours.filter((c) => c.dernier != null), indices };
 }
 
+// brvm.org (site officiel, différé de 15 min) : source de secours avec la date de séance
+async function lireCoursBrvm() {
+  const html = await telecharger('https://www.brvm.org/fr/cours-actions/0');
+  const $ = cheerio.load(html);
+  const texte = $('body').text().replace(/\s+/g, ' ');
+  const d = texte.match(/Derni[eè]re mise [àa] jour\s*:\s*[A-Za-zéû]+,?\s*(\d{1,2})\s+([A-Za-zéû]+),?\s*(\d{4})/i);
+  const date = d ? dateFr(`${d[1]} ${d[2]} ${d[3]}`) : null;
+  const cours = [];
+  $('tr').each((_, tr) => {
+    const c = $(tr).find('td').map((_, td) => $(td).text().trim()).get();
+    if (c.length < 7 || !/^[A-Z0-9]{3,6}$/.test(c[0])) return;
+    const dernier = nombre(c[5]);
+    const volume = nombre(c[2]) || 0;
+    cours.push({ symbole: c[0], nom: c[1], ouverture: nombre(c[4]), haut: null, bas: null, volume, volumeXof: volume * (dernier || 0), dernier, variation: nombre(c[6]) || 0 });
+  });
+  if (cours.length < 20) throw new Error('brvm.org : seulement ' + cours.length + ' actions lues.');
+  return { cours: cours.filter((c) => c.dernier != null), date };
+}
+
+// Empreinte des cours : si elle est identique à celle de la dernière clôture, la page n'est pas à jour.
+const empreinte = (cours) => cours.map((c) => `${base(c.symbole)}:${c.dernier}:${c.variation}:${c.volume}`).sort().join('|');
+
+// Choisit la source la plus fraîche : Sikafinance, sinon brvm.org si sa date est celle du jour.
+async function coursDuJour(etat) {
+  let sika = null, brvm = null;
+  try { sika = await lireCours(); } catch (e) { console.warn(e.message); }
+  const sikaFrais = sika && empreinte(sika.cours) !== etat.empreinteCloture;
+  if (sika && sikaFrais) return { ...sika, source: 'Sikafinance', perime: false };
+  try { brvm = await lireCoursBrvm(); } catch (e) { console.warn(e.message); }
+  if (brvm && brvm.date === aujourdhui() && empreinte(brvm.cours) !== etat.empreinteCloture) {
+    console.log('Sikafinance pas à jour : cours pris sur brvm.org (séance du ' + brvm.date + ').');
+    return { cours: brvm.cours, indices: sika ? sika.indices : [], source: 'brvm.org', perime: false };
+  }
+  if (sika) return { ...sika, source: 'Sikafinance', perime: true };
+  if (brvm) return { cours: brvm.cours, indices: [], source: 'brvm.org', perime: brvm.date !== aujourdhui() };
+  throw new Error('Aucune source de cours lisible (Sikafinance et brvm.org).');
+}
+
 // Richbourse : dividendes de l'année (montant, rendement, détachement, paiement)
 const MOIS = { janv: 0, jan: 0, fevr: 1, fev: 1, mars: 2, avr: 3, mai: 4, juin: 5, juil: 6, aout: 7, sept: 8, oct: 9, nov: 10, dec: 11 };
 function dateFr(t) {
   const s = String(t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ.]/g, '').trim();
   const m = s.match(/(\d{1,2})\s+([a-z]+)\s*(\d{4})?/);
-  if (!m || MOIS[m[2]] == null) return null;
+  if (!m) return null;
+  const mois = [m[2], m[2].slice(0, 4), m[2].slice(0, 3)].map((k) => MOIS[k]).find((v) => v != null);
+  if (mois == null) return null;
   const annee = m[3] ? +m[3] : new Date().getUTCFullYear();
-  return new Date(Date.UTC(annee, MOIS[m[2]], +m[1])).toISOString().slice(0, 10);
+  return new Date(Date.UTC(annee, mois, +m[1])).toISOString().slice(0, 10);
 }
 async function lireDividendes() {
   const html = await telecharger('https://www.richbourse.com/common/dividende');
@@ -186,6 +226,8 @@ function etatDuJour() {
     etat.mouvements = {};
     etat.plafonds = {};
     etat.volumes = {};
+    etat.retardSignale = false;
+    etat.repriseSignalee = false;
   }
   etat.cotes = etat.cotes || {};
   etat.dividendesVus = etat.dividendesVus || [];
@@ -208,8 +250,8 @@ function mesValeurs(cours) {
   });
 }
 
-function enregistrerCours(cours, indices) {
-  ecrire('quotes.json', { majLe: new Date().toISOString(), indices, cours, mesValeurs: mesValeurs(cours) });
+function enregistrerCours(cours, indices, source = 'Sikafinance', perime = false) {
+  ecrire('quotes.json', { majLe: new Date().toISOString(), source, perime, indices, cours, mesValeurs: mesValeurs(cours) });
 }
 
 async function verifierDividendes(etat, lignes) {
@@ -243,18 +285,35 @@ async function verifierActualite(etat, heures) {
 
 // ---------- modes ----------
 async function check() {
+  let lignesReprise = [];
   const etat = etatDuJour();
   const historique = lire('history.json', {});
-  const { cours, indices } = await lireCours();
+  const { cours, indices, source, perime } = await coursDuJour(etat);
+  if (perime) {
+    enregistrerCours(cours, indices, source, true);
+    console.log('Les cours affichés sont encore ceux de la séance précédente : alertes de prix en pause.');
+    // on prévient une seule fois par jour, à partir de 10 h 30 UTC (l'ouverture peut être calme)
+    const h = new Date().getUTCHours() + new Date().getUTCMinutes() / 60;
+    if (!etat.retardSignale && h >= 10.5) {
+      etat.retardSignale = true;
+      ecrire('state.json', etat);
+      await envoyer('⏳ BRVM : cours pas à jour', 'Sikafinance et brvm.org affichent encore les cours de la séance précédente. Les alertes de prix reprendront dès que les cours du jour seront publiés.', 'retard');
+    } else ecrire('state.json', etat);
+    return;
+  }
   const actifs = cours.filter((c) => c.volume > 0);
   if (actifs.length === 0) {
     console.log('Aucun échange pour le moment (marché fermé ou jour férié).');
-    enregistrerCours(cours, indices);
+    enregistrerCours(cours, indices, source);
     ecrire('state.json', etat);
     return;
   }
+  if (etat.retardSignale && !etat.repriseSignalee) {
+    etat.repriseSignalee = true;
+    lignesReprise = [`✅ Les cours du jour sont arrivés (source : ${source}).`];
+  }
 
-  const lignes = [];
+  const lignes = [...lignesReprise];
 
   // 1) mouvements de 2 % ou plus (sans répéter, sauf nouveau mouvement de 2 points)
   const mouvements = [];
@@ -305,7 +364,7 @@ async function check() {
   const actu = await verifierActualite(etat, 3);
   for (const a of actu) lignes.push(`📰 ${a.titre}`);
 
-  enregistrerCours(cours, indices);
+  enregistrerCours(cours, indices, source);
   ecrire('state.json', etat);
   if (lignes.length || TEST) {
     const heure = new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' });
@@ -320,9 +379,9 @@ async function matin() {
   const lignes = [];
   let cours = [];
   try {
-    const r = await lireCours();
+    const r = await coursDuJour(etat);
     cours = r.cours;
-    enregistrerCours(r.cours, r.indices);
+    enregistrerCours(r.cours, r.indices, r.source);
   } catch (e) { console.warn(e.message); }
 
   // mes valeurs face à leurs seuils (cours de la veille)
@@ -369,10 +428,15 @@ async function matin() {
 
 async function bilan() {
   const etat = etatDuJour();
-  const { cours, indices } = await lireCours();
+  const { cours, indices, source, perime } = await coursDuJour(etat);
   const actifs = cours.filter((c) => c.volume > 0);
-  enregistrerCours(cours, indices);
+  enregistrerCours(cours, indices, source, perime);
+  if (perime && !TEST) {
+    await envoyer('🔔 Bilan BRVM : cours pas à jour', 'Sikafinance et brvm.org affichent encore les cours de la séance précédente (ou pas de séance aujourd’hui). Pas de bilan fiable ce soir.', 'retard');
+    return;
+  }
   if (!actifs.length && !TEST) { console.log('Pas de séance aujourd’hui.'); return; }
+  etat.empreinteCloture = empreinte(cours);
 
   // garder les volumes du jour pour calculer la moyenne
   const historique = lire('history.json', {});
@@ -398,7 +462,7 @@ async function bilan() {
     lignes.push(`• ${m.nom} ${fcfa(m.cours)} (${pct(m.variation)})${liquidite}, seuil ${fcfa(m.seuil)}`);
   }
   const echanges = actifs.reduce((s, c) => s + c.volumeXof, 0);
-  lignes.push('', `Liquidité du marché : ${fcfa(echanges)} échangés sur ${actifs.length} actions.`);
+  lignes.push('', `Liquidité du marché : ${fcfa(echanges)} échangés sur ${actifs.length} actions.`, `Source : ${source}.`);
 
   ecrire('state.json', etat);
   await envoyer('🔔 Bilan BRVM du jour', lignes.join('\n'), 'bilan');
