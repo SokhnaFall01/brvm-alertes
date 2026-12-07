@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-07T23:12:22.712Z",
+  "type": "actualite",
+  "titre": "BRVM 00:12 : pas d’alerte de prix, 8 actu",
+  "message": "Actualité :\n📰 Vincent Bolloré giflé au tribunal : c’est quoi ce vieux contentieux avec Michel Rocard auquel son agresseur fait référence - Le Berry Républicain\n📰 Côte d’Ivoire : Après son départ du MGC de Simone Gbagbo, Dominique Traoré lance le parti Pilier - afrik soir\n📰 Sénégal : de modèle à contre-exemple ! (Par ABC) - Leral.net\n📰 Diplomatie, sécurité et économie au cœur d’une même dynamique saluée par le CINN - RTI info\n📰 IA: le patron d'Anthropic pour une pause \"vérifiable et incluant la Chine\" - Bourse Direct\n📰 Sommet USA-Afrique : Beugré Mambé expose les opportunités d’investissement en Côte d’Ivoire - Linfodrome\n📰 Somalie : le contrôle de Baidoa reste disputé après deux jours de combats - Bénin Web TV\n📰 Le pétrole en petite baisse, peu chahuté par les attaques au Moyen-Orient - Zonebourse Suisse"
+ },
+ {
   "date": "2026-12-07T16:14:43.396Z",
   "type": "alerte",
   "titre": "BRVM 17:14 : 20 alertes, 8 actu",

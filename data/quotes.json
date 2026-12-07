@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-07T16:14:40.454Z",
+ "majLe": "2026-12-07T23:12:18.600Z",
  "source": "Sikafinance",
  "perime": false,
  "indices": [
@@ -78,20 +78,20 @@
   {
    "symbole": "CAPIBRVM",
    "nom": "Capitalisation BRVM",
-   "dernier": 19159759,
-   "variation": 0.6
+   "dernier": 19054507,
+   "variation": -0.55
   },
   {
    "symbole": "SIKAIDX",
    "nom": "INDICE SIKAFINANCE",
-   "dernier": 126.93,
-   "variation": 0.36
+   "dernier": 126.66,
+   "variation": -0.21
   },
   {
    "symbole": "SIKATR",
    "nom": "SIKA TOTAL RETURN",
-   "dernier": 529.27,
-   "variation": 0.6
+   "dernier": 526.37,
+   "variation": -0.55
   }
  ],
  "cours": [
