@@ -17,7 +17,7 @@ Une petite appli (PWA) à installer sur ton téléphone, plus un robot gratuit q
 | | Variation d'au moins 2 % avec un volume 3 fois plus élevé que d'habitude (moyenne des 20 dernières séances, il faut 3 séances pour démarrer) |
 | | Actions bloquées au plafond ou au plancher de ±7,5 % |
 | | Nouveaux dividendes annoncés (Richbourse) |
-| | Actualité : emprunts obligataires, résultats, opérations, BCEAO, élections et sécurité, cacao, caoutchouc, pétrole (Google Actualités, qui reprend la presse économique, Sikafinance, FluxBourse…) |
+| | Actualité à chaque vérification (un message même s'il n'y a rien : « Pas de nouvelle actualité ») : communiqués des sociétés, emprunts obligataires, résultats, opérations, BCEAO, élections et sécurité, cacao, caoutchouc, pétrole (Google Actualités, qui reprend la presse économique, Sikafinance, FluxBourse…) |
 | 7 h 36 | Tes valeurs face à leurs seuils, détachements et paiements de dividendes des 7 prochains jours, rendements de dividende au-dessus de 7 %, actualité de la nuit |
 | 16 h 05 | Bilan : indices, plus fortes hausses et baisses, plafonds, tes valeurs avec leur liquidité, montant échangé sur le marché |
 

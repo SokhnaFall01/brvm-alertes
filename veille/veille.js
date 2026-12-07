@@ -286,9 +286,9 @@ async function verifierActualite(etat, heures) {
 }
 
 // ---------- modes ----------
-async function check() {
+// Partie « cours » de la vérification : renvoie les lignes d'alerte de prix.
+async function alertesDePrix(etat) {
   let lignesReprise = [];
-  const etat = etatDuJour();
   const historique = lire('history.json', {});
   const { cours, indices, source, perime } = await coursDuJour(etat);
   if (perime) {
@@ -298,17 +298,15 @@ async function check() {
     const h = new Date().getUTCHours() + new Date().getUTCMinutes() / 60;
     if (!etat.retardSignale && h >= 10.5) {
       etat.retardSignale = true;
-      ecrire('state.json', etat);
-      await envoyer('⏳ BRVM : cours pas à jour', 'Sikafinance et brvm.org affichent encore les cours de la séance précédente. Les alertes de prix reprendront dès que les cours du jour seront publiés.', 'retard');
-    } else ecrire('state.json', etat);
-    return;
+      return ['⏳ Cours pas à jour : Sikafinance et brvm.org affichent encore la séance précédente. Les alertes de prix reprendront dès que les cours du jour seront publiés.'];
+    }
+    return [];
   }
   const actifs = cours.filter((c) => c.volume > 0);
   if (actifs.length === 0) {
     console.log('Aucun échange pour le moment (marché fermé ou jour férié).');
     enregistrerCours(cours, indices, source);
-    ecrire('state.json', etat);
-    return;
+    return [];
   }
   if (etat.retardSignale && !etat.repriseSignalee) {
     etat.repriseSignalee = true;
@@ -362,18 +360,26 @@ async function check() {
   // 5) nouveaux dividendes annoncés
   await verifierDividendes(etat, lignes);
 
-  // 6) actualité (emprunts, résultats, BCEAO, élections, cacao, caoutchouc, pétrole...)
-  const actu = await verifierActualite(etat, 3);
-  for (const a of actu) lignes.push(`📰 ${a.titre}`);
-
   enregistrerCours(cours, indices, source);
+  return lignes;
+}
+
+// Vérification toutes les 30 min : alertes de prix + actualité, un seul message à chaque fois.
+async function check() {
+  const etat = etatDuJour();
+  let prix = [];
+  try { prix = await alertesDePrix(etat); } catch (e) { console.warn(e.message); prix = ['⚠️ Cours illisibles pour le moment (' + e.message + ').']; }
+
+  const actu = await verifierActualite(etat, 3);
+  const lignes = [...prix];
+  if (lignes.length) lignes.push('');
+  if (actu.length) lignes.push('Actualité :', ...actu.map((a) => `📰 ${a.titre}`));
+  else lignes.push('📰 Pas de nouvelle actualité depuis la dernière vérification.');
+
   ecrire('state.json', etat);
-  if (lignes.length || TEST) {
-    const heure = new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' });
-    await envoyer(`BRVM ${heure} : ${lignes.length} alerte${lignes.length > 1 ? 's' : ''}`, lignes.join('\n') || 'Test : tout fonctionne ✅', 'alerte');
-  } else {
-    console.log('Rien de nouveau.');
-  }
+  const heure = new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' });
+  const resume = [prix.length ? `${prix.length} alerte${prix.length > 1 ? 's' : ''}` : 'pas d’alerte de prix', actu.length ? `${actu.length} actu` : 'pas d’actu'].join(', ');
+  await envoyer(`BRVM ${heure} : ${resume}`, lignes.join('\n'), prix.length ? 'alerte' : 'actualite');
 }
 
 async function matin() {
@@ -465,6 +471,8 @@ async function bilan() {
   }
   const echanges = actifs.reduce((s, c) => s + c.volumeXof, 0);
   lignes.push('', `Liquidité du marché : ${fcfa(echanges)} échangés sur ${actifs.length} actions.`, `Source : ${source}.`);
+  const actu = await verifierActualite(etat, 3);
+  lignes.push('', ...(actu.length ? ['Actualité :', ...actu.map((a) => `📰 ${a.titre}`)] : ['📰 Pas de nouvelle actualité depuis la dernière vérification.']));
 
   ecrire('state.json', etat);
   await envoyer('🔔 Bilan BRVM du jour', lignes.join('\n'), 'bilan');
