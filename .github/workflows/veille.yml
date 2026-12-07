@@ -1,0 +1,65 @@
+name: Veille BRVM
+
+# Heures en UTC (= heure de la BRVM, Abidjan). En hiver, ajoute 1 h pour l'heure de Paris.
+on:
+  schedule:
+    - cron: '36 6 * * 1-5'        # message du matin (7 h 36 à Paris en hiver)
+    - cron: '0,30 9-14 * * 1-5'   # vérification toutes les 30 min pendant la séance
+    - cron: '5 15 * * 1-5'        # bilan de fin de séance (16 h à Paris en hiver)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'check, matin ou bilan'
+        default: check
+      test:
+        description: 'Envoyer une notification de test même sans alerte (oui/non)'
+        default: 'non'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: veille/package-lock.json
+      - run: npm ci --omit=dev
+        working-directory: veille
+      - name: Choisir le mode
+        id: mode
+        run: |
+          case "${{ github.event.schedule }}" in
+            '36 6 * * 1-5') echo "mode=matin" >> "$GITHUB_OUTPUT" ;;
+            '5 15 * * 1-5') echo "mode=bilan" >> "$GITHUB_OUTPUT" ;;
+            '') echo "mode=${{ github.event.inputs.mode || 'check' }}" >> "$GITHUB_OUTPUT" ;;
+            *) echo "mode=check" >> "$GITHUB_OUTPUT" ;;
+          esac
+      - name: Lancer la veille
+        working-directory: veille
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_SUBSCRIPTIONS: ${{ secrets.PUSH_SUBSCRIPTIONS }}
+          APP_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          TEST_NOTIF: ${{ github.event.inputs.test == 'oui' && '1' || '0' }}
+        run: node veille.js "${{ steps.mode.outputs.mode }}"
+      - name: Enregistrer les données pour l'appli
+        if: always()
+        run: |
+          git config user.name "veille-brvm"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "Données de la veille ($(date -u +'%Y-%m-%d %H:%M') UTC)"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done

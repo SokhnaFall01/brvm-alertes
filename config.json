@@ -1,0 +1,27 @@
+{
+  "mesValeurs": [
+    { "symbole": "SNTS", "nom": "Sonatel", "seuil": 3900 },
+    { "symbole": "SGBC", "nom": "Société Générale CI", "seuil": 35500 },
+    { "symbole": "ECOC", "nom": "Ecobank CI", "seuil": 13000 },
+    { "symbole": "SOGC", "nom": "SOGB", "seuil": 7000 },
+    { "symbole": "ORAC", "nom": "Orange CI", "seuil": 18400 }
+  ],
+  "variationMin": 2,
+  "nouvelleAlerteSiEncore": 2,
+  "volumeMultiple": 3,
+  "plafond": 7.5,
+  "rendementMin": 7,
+  "joursDividendesAVenir": 7,
+  "actualite": [
+    "BRVM emprunt obligataire souscription",
+    "BRVM résultats financiers",
+    "BRVM dividende",
+    "BRVM OPA OR augmentation de capital OR introduction en bourse",
+    "BCEAO taux directeur",
+    "Côte d'Ivoire élection OR sécurité Sahel",
+    "prix du cacao",
+    "prix du caoutchouc naturel",
+    "prix du pétrole Brent"
+  ],
+  "actualiteMaxParMessage": 5
+}

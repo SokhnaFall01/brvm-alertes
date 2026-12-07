@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Alertes BRVM</title>
+  <meta name="theme-color" content="#0f3d2e">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Alertes BRVM">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Alertes BRVM</h1>
+    <span id="maj">Chargement…</span>
+  </header>
+
+  <nav>
+    <button data-onglet="alertes" class="actif">Alertes</button>
+    <button data-onglet="valeurs">Mes valeurs</button>
+    <button data-onglet="marche">Marché</button>
+    <button data-onglet="reglages">Notifications</button>
+  </nav>
+
+  <main>
+    <section id="alertes" class="onglet actif"><p class="vide">Chargement des alertes…</p></section>
+
+    <section id="valeurs" class="onglet"></section>
+
+    <section id="marche" class="onglet"></section>
+
+    <section id="reglages" class="onglet">
+      <div class="carte">
+        <h2>1. Le plus simple : l'appli ntfy</h2>
+        <p>Installe l'appli gratuite <b>ntfy</b> (Play Store ou App Store), appuie sur <b>+</b> et abonne-toi au sujet que tu as mis dans le secret <code>NTFY_TOPIC</code> de GitHub. C'est tout.</p>
+      </div>
+
+      <div class="carte">
+        <h2>2. Ou des notifications dans cette appli</h2>
+        <p id="etat-push">…</p>
+        <ol>
+          <li>
+            <p>Crée tes clés (une seule fois) puis copie-les dans les secrets GitHub <code>VAPID_PUBLIC_KEY</code> et <code>VAPID_PRIVATE_KEY</code>.</p>
+            <button id="btn-cles">Créer mes clés</button>
+            <div id="cles" hidden>
+              <label>VAPID_PUBLIC_KEY <textarea readonly id="cle-pub"></textarea></label>
+              <button class="copier" data-cible="cle-pub">Copier</button>
+              <label>VAPID_PRIVATE_KEY <textarea readonly id="cle-priv"></textarea></label>
+              <button class="copier" data-cible="cle-priv">Copier</button>
+            </div>
+            <details>
+              <summary>J'ai déjà mes clés</summary>
+              <label>Colle ta clé publique <textarea id="cle-pub-colle"></textarea></label>
+              <button id="btn-cle-colle">Enregistrer</button>
+            </details>
+          </li>
+          <li>
+            <p>Active les notifications sur ce téléphone.</p>
+            <button id="btn-activer">Activer les notifications</button>
+          </li>
+          <li>
+            <p>Copie ton abonnement dans le secret GitHub <code>PUSH_SUBSCRIPTIONS</code>.</p>
+            <textarea readonly id="abonnement" placeholder="Ton abonnement apparaîtra ici"></textarea>
+            <button class="copier" data-cible="abonnement">Copier</button>
+          </li>
+        </ol>
+        <p class="note">Sur iPhone, ajoute d'abord l'appli à l'écran d'accueil (bouton Partager, puis « Sur l'écran d'accueil ») et ouvre-la depuis l'icône.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

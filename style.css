@@ -1,0 +1,34 @@
+:root {
+  --fond: #f4f1ea; --carte: #fff; --texte: #1d2521; --doux: #66706b;
+  --vert: #0f3d2e; --hausse: #1a7f4b; --baisse: #c0392b; --or: #c99a2e;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --fond: #111714; --carte: #1b2420; --texte: #e8ece9; --doux: #9aa59f; --hausse: #4cc38a; --baisse: #ff7a6b; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--fond); color: var(--texte); }
+header { background: var(--vert); color: #fff; padding: calc(14px + env(safe-area-inset-top)) 16px 12px; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+header h1 { margin: 0; font-size: 1.2rem; }
+#maj { font-size: .8rem; opacity: .8; }
+nav { display: flex; overflow-x: auto; background: var(--carte); border-bottom: 1px solid #0002; position: sticky; top: 0; }
+nav button { flex: 1; border: 0; background: none; padding: 12px 10px; font: inherit; font-size: .9rem; color: var(--doux); border-bottom: 3px solid transparent; white-space: nowrap; }
+nav button.actif { color: var(--texte); border-color: var(--or); font-weight: 600; }
+main { padding: 12px; max-width: 720px; margin: 0 auto; padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+.onglet { display: none; } .onglet.actif { display: block; }
+.carte { background: var(--carte); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; box-shadow: 0 1px 2px #0001; }
+.carte h2 { font-size: 1rem; margin: 0 0 6px; }
+.carte .quand { font-size: .78rem; color: var(--doux); }
+.carte pre { white-space: pre-wrap; font: inherit; margin: 6px 0 0; }
+.vide, .note { color: var(--doux); font-size: .9rem; }
+.ligne { display: flex; justify-content: space-between; gap: 8px; padding: 8px 0; border-bottom: 1px solid #0001; }
+.ligne:last-child { border: 0; }
+.ligne small { color: var(--doux); display: block; }
+.hausse { color: var(--hausse); } .baisse { color: var(--baisse); }
+.droite { text-align: right; white-space: nowrap; }
+.jauge { height: 6px; background: #0001; border-radius: 3px; margin-top: 4px; overflow: hidden; }
+.jauge i { display: block; height: 100%; background: var(--or); }
+button { font: inherit; }
+.carte button { background: var(--vert); color: #fff; border: 0; border-radius: 8px; padding: 8px 14px; margin: 4px 0; }
+textarea { width: 100%; min-height: 60px; font: .75rem ui-monospace, monospace; margin-top: 4px; border-radius: 6px; border: 1px solid #0003; background: var(--fond); color: var(--texte); }
+label { display: block; font-size: .85rem; margin-top: 8px; }
+ol { padding-left: 20px; } code { font-size: .85em; }
