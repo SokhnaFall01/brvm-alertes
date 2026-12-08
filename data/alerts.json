@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-08T04:17:09.924Z",
+  "type": "retard",
+  "titre": "🔔 Bilan BRVM : cours pas à jour",
+  "message": "Sikafinance et brvm.org affichent encore les cours de la séance précédente (ou pas de séance aujourd’hui). Pas de bilan fiable ce soir."
+ },
+ {
   "date": "2026-12-07T23:12:22.712Z",
   "type": "actualite",
   "titre": "BRVM 00:12 : pas d’alerte de prix, 8 actu",
