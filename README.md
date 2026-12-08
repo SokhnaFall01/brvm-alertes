@@ -64,6 +64,33 @@ Sur GitHub : onglet **Actions** → **Veille BRVM** → **Run workflow** → mod
 
 Le robot se met ensuite en marche tout seul aux heures prévues, du lundi au vendredi. GitHub peut parfois avoir 5 à 15 minutes de retard sur l'heure prévue.
 
+### 4. Rendre les horaires fiables avec cron-job.org (conseillé)
+
+Les horaires programmés de GitHub peuvent avoir des heures de retard (le 7 décembre, le passage de 15 h 30 est parti à minuit). Le robot ignore ces passages trop tardifs, mais pour être à l'heure, on le fait lancer par **cron-job.org** (gratuit).
+
+**a. Créer une clé GitHub limitée au robot**
+1. Ouvre https://github.com/settings/personal-access-tokens/new
+2. *Token name* : `cron-brvm`. *Expiration* : 1 an.
+3. *Repository access* : **Only select repositories** → **brvm-alertes**.
+4. *Permissions* → **Repository permissions** → **Actions** : **Read and write**.
+5. **Generate token** et copie la clé (elle commence par `github_pat_`). Elle ne permet que de lancer le robot.
+
+**b. Créer 3 tâches sur cron-job.org**
+Crée un compte sur https://cron-job.org, puis **Create cronjob** trois fois avec ces réglages communs :
+- *URL* : `https://api.github.com/repos/SokhnaFall01/brvm-alertes/actions/workflows/veille.yml/dispatches`
+- Onglet **Advanced** :
+  - *Request method* : **POST**
+  - *Headers* : `Authorization` = `Bearer ta_clé_github_pat_...`, `Accept` = `application/vnd.github+json`, `Content-Type` = `application/json`
+  - *Time zone* : **Africa/Abidjan** (l'heure de la BRVM)
+
+| Tâche | Horaire (heure d'Abidjan), du lundi au vendredi | Request body |
+|---|---|---|
+| Matin | 6 h 36 | `{"ref":"main","inputs":{"mode":"matin"}}` |
+| Vérification | toutes les 30 min, de 9 h à 14 h 30 (heures 9-14, minutes 0 et 30) | `{"ref":"main","inputs":{"mode":"check"}}` |
+| Bilan | 15 h 05 | `{"ref":"main","inputs":{"mode":"bilan"}}` |
+
+Utilise **Test run** : la réponse doit être **204**. Dis-le à Claude ensuite, il retirera les horaires GitHub pour éviter les doublons.
+
 ## Changer un réglage
 
 Tout est dans [`config.json`](config.json) : tes valeurs et leurs seuils, le pourcentage de variation (2 %), le multiple de volume (3), le rendement minimum (7 %), les sujets d'actualité. Tu peux le modifier directement sur GitHub (icône crayon), c'est pris en compte au passage suivant.

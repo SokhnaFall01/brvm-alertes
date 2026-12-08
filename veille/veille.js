@@ -478,8 +478,20 @@ async function bilan() {
   await envoyer('🔔 Bilan BRVM du jour', lignes.join('\n'), 'bilan');
 }
 
+// GitHub peut lancer une tâche programmée avec plusieurs heures de retard :
+// dans ce cas on ne fait rien plutôt que d'envoyer une alerte en pleine nuit.
+function horsCreneau() {
+  if (process.env.EVENEMENT !== 'schedule') return false;
+  const d = new Date();
+  const h = d.getUTCHours() + d.getUTCMinutes() / 60;
+  const creneaux = { matin: [6.5, 8.5], check: [8.9, 15.2], bilan: [15, 17] };
+  const [debut, fin] = creneaux[MODE] || creneaux.check;
+  return d.getUTCDay() === 0 || d.getUTCDay() === 6 || h < debut || h > fin;
+}
+
 (async () => {
   fs.mkdirSync(DATA, { recursive: true });
+  if (horsCreneau()) { console.log('Lancé trop tard par GitHub (' + new Date().toISOString() + ') : rien à faire.'); return; }
   try {
     if (MODE === 'matin') await matin();
     else if (MODE === 'bilan') await bilan();

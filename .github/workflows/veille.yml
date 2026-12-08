@@ -53,6 +53,7 @@ jobs:
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           PUSH_SUBSCRIPTIONS: ${{ secrets.PUSH_SUBSCRIPTIONS }}
           APP_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          EVENEMENT: ${{ github.event_name }}
           TEST_NOTIF: ${{ github.event.inputs.test == 'oui' && '1' || '0' }}
         run: node veille.js "${{ steps.mode.outputs.mode }}"
       - name: Enregistrer les données pour l'appli
