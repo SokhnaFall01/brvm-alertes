@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-08T19:17:26.078Z",
+  "type": "alerte",
+  "titre": "BRVM 20:17 : 19 alertes, 8 actu",
+  "message": "📈 SOGB COTE D'IVOIRE +6,05 % à 7 800 F\n📈 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE +5,96 % à 2 490 F\n📈 BERNABE COTE D'IVOIRE +5,68 % à 1 860 F\n📈 ORAGROUP TOGO +4,32 % à 2 780 F\n📈 SOLIBRA COTE D'IVOIRE +4,04 % à 38 000 F\n📈 CFAO MOTORS COTE D'IVOIRE +2,80 % à 1 285 F\n📈 BANK OF AFRICA BENIN +2,60 % à 8 495 F\n📈 BANK OF AFRICA MALI +2,04 % à 5 500 F\n📈 Ecobank Transnational Incorporated TOGO +2,04 % à 50 F\n📈 FILTISAC COTE D'IVOIRE +2,00 % à 1 530 F\n📉 BRIDGE BANK GROUP COTE D'IVOIRE -2,90 % à 8 050 F\n📉 ERIUM COTE D’IVOIRE -3,33 % à 1 450 F\n📉 TRACTAFRIC MOTORS COTE D'IVOIRE -3,68 % à 3 800 F\n📉 SMB COTE D'IVOIRE -3,78 % à 17 320 F\n📉 NESTLE COTE D'IVOIRE -3,96 % à 12 005 F\n📉 SICABLE COTE D'IVOIRE -4,00 % à 2 400 F\n📉 BICI COTE D'IVOIRE -4,98 % à 28 505 F\n📉 BANQUE INTERNATIONALE POUR L’INDUSTRIE ET LE COMMERCE DU BENIN -5,66 % à 7 170 F\n📉 SAFCA COTE D'IVOIRE -7,11 % à 3 200 F\n\nActualité :\n📰 UEMOA : la BRVM lance une académie de formation - APAnews - Agence de Presse Africaine\n📰 Casablanca : WATEC prépare son entrée en Bourse avec une levée équivalente à 77,3 millions de dollars - Financial Afrik\n📰 Elections - AIP | Leader de l'information de proximité - AIP - Agence Ivoirienne de Presse\n📰 Côte d’Ivoire : Dahi Nestor et Blaise Lasm condamnés à 36 mois de prison et une amende de 500 000 FCFA. - Abidjan.net News\n📰 Côte d'Ivoire : Taekwondo, Maître Soumahoro dévoile les exploits internationaux de Jean-Marc Yacé et mobilise les maîtres de salle - Koaci\n📰 Kaja Kallas : « L'UE continuerons à soutenir les forces de défense et de sécurité de la Côte d’Ivoire » - Anadolu Ajansı\n📰 Des représentants militaires des États-Unis, de l'Ukraine, de l'E5, de l'UE et de l'OTAN se réuniront à Bruxelles - Anadolu Ajansı\n📰 Budget de la Sécu: Lecornu engage la responsabilité du gouvernement, premier 49.3 d'une longue série - tv5monde"
+ },
+ {
   "date": "2026-12-08T04:17:09.924Z",
   "type": "retard",
   "titre": "🔔 Bilan BRVM : cours pas à jour",
