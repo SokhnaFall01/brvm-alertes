@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-14T15:00:27.496Z",
+  "type": "alerte",
+  "titre": "BRVM 16:00 : 4 alertes, 5 actu",
+  "message": "📉 Ecobank Transnational Incorporated TOGO -2,00 % à 49 F\n📉 BANK OF AFRICA MALI -2,41 % à 5 465 F\n📉 BERNABE COTE D'IVOIRE -5,32 % à 1 780 F\n📉 BICI COTE D'IVOIRE -6,15 % à 28 150 F\n\nActualité :\n📰 Malagò : « L'élection était impossible à gagner, et mon bureau était sur écoute » - 懂球帝\n📰 Mali: nouvel enlèvement d'un militant prodémocratie par la Sécurité d'État - RFI\n📰 Côte d’Ivoire-AIP/ Un ingénieur en bâtiment trouve la mort dans une chute de motocyclette sur l’axe Bonoua-Assouindé - AIP - Agence Ivoirienne de Presse\n📰 Bénin : dix ans après la rupture de son contrat, Securiport se dit prête à revenir - Bénin Web TV\n📰 Hydrocarbures : le prix du baril de pétrole en hausse de 1,4 % à l’International - ACP | Agence Congolaise de Presse"
+ },
+ {
   "date": "2026-12-14T14:30:35.050Z",
   "type": "alerte",
   "titre": "BRVM 15:30 : 7 alertes, 3 actu",
