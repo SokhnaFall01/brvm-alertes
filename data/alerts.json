@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-14T15:30:43.377Z",
+  "type": "actualite",
+  "titre": "BRVM 16:30 : pas d’alerte de prix, 4 actu",
+  "message": "Actualité :\n📰 Présentera les récents résultats de l'enquête Afrobarometer Round 11 - FratMat\n📰 Coopération sud-sud : le Liberia s’inspire du modèle guinéen de régulation des jeux - Mosaiqueguinee.com\n📰 L'Opep revoit encore à la baisse la demande de pétrole en 2026 - Prix du baril\n📰 La diminution progressive des risques géopolitiques exerce une pression sur les prix mondiaux du pétrole. - Vietnam.vn"
+ },
+ {
   "date": "2026-12-14T15:00:27.496Z",
   "type": "alerte",
   "titre": "BRVM 16:00 : 4 alertes, 5 actu",
