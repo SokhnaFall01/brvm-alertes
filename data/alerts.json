@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-14T14:00:32.723Z",
+  "type": "alerte",
+  "titre": "BRVM 15:00 : 3 alertes, 2 actu",
+  "message": "📉 SUCRIVOIRE COTE D'IVOIRE -2,21 % à 1 330 F\n📉 VIVO ENERGY COTE D'IVOIRE -2,27 % à 1 940 F\n📉 BANK OF AFRICA NIGER -6,14 % à 4 205 F\n\nActualité :\n📰 Côte d’Ivoire: Faux, ce communiqué condamnant « les propos injurieux » et homophobes sur le PRIMUD ne provient pas du procureur de la République - Africa Check\n📰 Mise à jour des prix de l'essence et du pétrole le 14 décembre: Inversion à la hausse - Laodong.vn"
+ },
+ {
   "date": "2026-12-14T13:30:35.724Z",
   "type": "actualite",
   "titre": "BRVM 14:30 : pas d’alerte de prix, 1 actu",
