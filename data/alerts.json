@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-14T13:30:35.724Z",
+  "type": "actualite",
+  "titre": "BRVM 14:30 : pas d’alerte de prix, 1 actu",
+  "message": "Actualité :\n📰 Salon du chocolat d’Istanbul 2026 : La Côte d’Ivoire valorise son savoir-faire et son cacao en Turquie - Linfodrome"
+ },
+ {
   "date": "2026-12-14T13:23:11.302Z",
   "type": "alerte",
   "titre": "BRVM 14:23 : 14 alertes, 8 actu",
