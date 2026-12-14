@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-14T14:30:35.050Z",
+  "type": "alerte",
+  "titre": "BRVM 15:30 : 7 alertes, 3 actu",
+  "message": "📈 SODE COTE D'IVOIRE +7,43 % à 11 130 F\n📈 SAPH COTE D'IVOIRE +2,03 % à 7 550 F\n📉 SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE -2,57 % à 7 400 F\n📉 ONATEL BURKINA FASO -3,28 % à 2 800 F\n📉 FILTISAC COTE D'IVOIRE -4,75 % à 1 505 F\n📉 VIVO ENERGY COTE D'IVOIRE -6,80 % à 1 850 F\n🚧 SODE COTE D'IVOIRE bloquée au plafond (+7,43 %)\n\nActualité :\n📰 Environnement : le PIF 2 associe restauration forestière et développement économique des communautés - Abidjan.net News\n📰 Phénomène du ‘’Cacher-Regarder’’ à Bangolo : 84,5 millions soutirés à 16 victimes, le cerveau présumé interpellé - Linfodrome\n📰 Pétrole : Le Brent rebondit à 85,91 dollars - Économie - Le soir d'Algérie"
+ },
+ {
   "date": "2026-12-14T14:00:32.723Z",
   "type": "alerte",
   "titre": "BRVM 15:00 : 3 alertes, 2 actu",
