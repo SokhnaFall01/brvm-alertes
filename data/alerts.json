@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-15T10:00:38.408Z",
+  "type": "alerte",
+  "titre": "BRVM 11:00 : 1 alerte, 3 actu",
+  "message": "📈 Ecobank Transnational Incorporated TOGO +2,04 % à 50 F\n\nActualité :\n📰 Expo ACLM 2026 : Le gouvernement veut mettre fin aux loisirs improvisés pour les enfants - Linfodrome\n📰 Armée béninoise : six signalements de violences de genre en 2026 - Bénin Web TV\n📰 Zone de prospérité partagée entre le Sénégal et la Mauritanie - Média 28 - Howl.Link"
+ },
+ {
   "date": "2026-12-15T09:30:24.455Z",
   "type": "actualite",
   "titre": "BRVM 10:30 : pas d’alerte de prix, 4 actu",
