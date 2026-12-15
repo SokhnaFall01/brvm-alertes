@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-15T13:30:33.407Z",
+  "type": "alerte",
+  "titre": "BRVM 14:30 : 1 alerte, 2 actu",
+  "message": "📈 ORANGE COTE D'IVOIRE +3,04 % à 20 500 F\n\nActualité :\n📰 Mise à jour des prix de l'essence et du pétrole le 15 décembre: Baisse générale - Laodong.vn\n📰 BP veut réduire de 30% ses coûts de fonctionnement d'ici 2030 - Prix du baril"
+ },
+ {
   "date": "2026-12-15T13:00:31.879Z",
   "type": "actualite",
   "titre": "BRVM 14:00 : pas d’alerte de prix, 3 actu",
