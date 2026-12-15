@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-15T14:00:35.742Z",
+  "type": "alerte",
+  "titre": "BRVM 15:00 : 2 alertes, 2 actu",
+  "message": "🎯 Sonatel passe en dessous de ton seuil de 3 900 F : 3 850 F (-1,91 %)\n📉 NEI-CEDA COTE D'IVOIRE -2,21 % à 1 550 F\n\nActualité :\n📰 Sénégal : les prix alimentaires progressent de 2,1 % sur un an en novembre 2026 - AGENCE ECOFIN\n📰 Bénin : Fitch relève la note souveraine à « BB - Afrimag"
+ },
+ {
   "date": "2026-12-15T13:30:33.407Z",
   "type": "alerte",
   "titre": "BRVM 14:30 : 1 alerte, 2 actu",
