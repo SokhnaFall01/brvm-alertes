@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-15T15:00:38.507Z",
+  "type": "alerte",
+  "titre": "BRVM 16:00 : 3 alertes, 2 actu",
+  "message": "📈 FILTISAC COTE D'IVOIRE +3,99 % à 1 565 F\n📈 ORANGE COTE D'IVOIRE +3,04 % à 20 500 F\n📉 NESTLE COTE D'IVOIRE -2,03 % à 11 805 F\n\nActualité :\n📰 La Grande Côte d’Ivoire qui previent pour sécuriser - RTI info\n📰 Côte d'Ivoire : SIPHEC 2027, Hévéa, palmier à huile et coco, trois filières agricoles appelées à devenir les nouveaux moteurs de l'industrialisation - Koaci"
+ },
+ {
   "date": "2026-12-15T14:30:32.891Z",
   "type": "alerte",
   "titre": "BRVM 15:30 : 5 alertes, 2 actu",
