@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-15T11:30:33.371Z",
+  "type": "alerte",
+  "titre": "BRVM 12:30 : 7 alertes, 1 actu",
+  "message": "📈 ORANGE COTE D'IVOIRE +5,55 % à 21 000 F\n📈 SERVAIR ABIDJAN  COTE D'IVOIRE +3,52 % à 2 795 F\n📈 TOTALENERGIES MARKETING COTE D'IVOIRE +2,68 % à 2 875 F\n📉 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE -4,17 % à 2 300 F\n📉 SETAO COTE D'IVOIRE -6,88 % à 2 030 F\n📉 UNIWAX COTE D'IVOIRE -6,94 % à 1 675 F\n📉 NEI-CEDA COTE D'IVOIRE -7,26 % à 1 470 F\n\nActualité :\n📰 AES–IRAN: un partenariat qui peut changer la donne au Sahel - - Connectionivoirienne"
+ },
+ {
   "date": "2026-12-15T11:00:36.564Z",
   "type": "alerte",
   "titre": "BRVM 12:00 : 12 alertes, 4 actu",
