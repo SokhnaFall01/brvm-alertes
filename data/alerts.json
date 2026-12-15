@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-15T12:00:35.307Z",
+  "type": "actualite",
+  "titre": "BRVM 13:00 : pas d’alerte de prix, 3 actu",
+  "message": "Actualité :\n📰 Cybersécurité portuaire/Projet Scope Africa : Des spécialistes africains partagent leurs expériences - FratMat\n📰 Côte d'Ivoire : Cacao ivoirien, un présidium de 15 membres chargé de dénouer la crise - Koaci\n📰 Côte d'Ivoire : Nestlé célèbre les acteurs de son programme d'accélération des revenus dans les communautés cacaoyères - Abidjan.net News"
+ },
+ {
   "date": "2026-12-15T11:30:33.371Z",
   "type": "alerte",
   "titre": "BRVM 12:30 : 7 alertes, 1 actu",
