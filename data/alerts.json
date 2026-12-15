@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-15T10:30:32.967Z",
+  "type": "alerte",
+  "titre": "BRVM 11:30 : 13 alertes, 7 actu",
+  "message": "📈 SODE COTE D'IVOIRE +7,48 % à 11 285 F\n📈 CIE COTE D'IVOIRE +7,44 % à 4 835 F\n📈 VIVO ENERGY COTE D'IVOIRE +7,30 % à 1 985 F\n📈 BERNABE COTE D'IVOIRE +6,74 % à 1 900 F\n📈 BICI COTE D'IVOIRE +6,55 % à 29 995 F\n📈 CORIS BANK INTERNATIONAL BURKINA FASO +3,10 % à 29 900 F\n📈 NSIA BANQUE COTE D'IVOIRE +2,14 % à 16 980 F\n📉 UNIWAX COTE D'IVOIRE -2,50 % à 1 755 F\n📉 CFAO MOTORS COTE D'IVOIRE -4,42 % à 1 190 F\n📉 ORAGROUP TOGO -5,63 % à 2 600 F\n📉 SETAO COTE D'IVOIRE -6,88 % à 2 030 F\n🚧 CIE COTE D'IVOIRE bloquée au plafond (+7,44 %)\n🚧 SODE COTE D'IVOIRE bloquée au plafond (+7,48 %)\n\nActualité :\n📰 UEMOA : l’excédent commercial progresse de 9,9 % sur un an au troisième trimestre 2026 - AGENCE ECOFIN\n📰 Bénin : la production industrielle rebondit de 15,2 %, le commerce de détail progresse à peine - Bénin Web TV\n📰 CEDEAO : la monnaie unique Eco toujours visée pour 2027, mais des désaccords persistent - https://malijet.com/\n📰 Sénégal-Mauritanie, un projet de zone économique pour renforcer les investissements - SenePlus\n📰 Le Sénégal : un peuple, quel but, quelle foi ? (Abdoulaye DIENG) - SeneNews\n📰 Les prix du pétrole en Asie ont légèrement fluctué dans l'après-midi du 15 décembre. - Vietnam.vn\n📰 Pétrole : Le Brent à 84,78 dollars le baril - Économie - Le soir d'Algérie"
+ },
+ {
   "date": "2026-12-15T10:00:38.408Z",
   "type": "alerte",
   "titre": "BRVM 11:00 : 1 alerte, 3 actu",
