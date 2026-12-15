@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-15T15:30:21.630Z",
+  "type": "actualite",
+  "titre": "BRVM 16:30 : pas d’alerte de prix, 3 actu",
+  "message": "Actualité :\n📰 Diplomatie locale : Korhogo et Rockville scellent une alliance historique - Abidjan.net News\n📰 Côte d’Ivoire : le Pape Théodoros II distingue quatre hautes personnalités ivoiriennes - Abidjan.net News\n📰 PETROLE: Le baril en recul dans un contexte d'accalmie précaire au Moyen-Orient - ABC Bourse"
+ },
+ {
   "date": "2026-12-15T15:00:38.507Z",
   "type": "alerte",
   "titre": "BRVM 16:00 : 3 alertes, 2 actu",
