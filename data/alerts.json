@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-15T11:00:36.564Z",
+  "type": "alerte",
+  "titre": "BRVM 12:00 : 12 alertes, 4 actu",
+  "message": "📈 UNILEVER COTE D'IVOIRE +4,63 % à 44 990 F\n📈 BANK OF AFRICA BURKINA FASO +2,56 % à 7 800 F\n📈 BICI COTE D'IVOIRE +2,13 % à 28 750 F\n📈 SAPH COTE D'IVOIRE +2,12 % à 7 710 F\n📉 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE -2,08 % à 2 350 F\n📉 ERIUM COTE D’IVOIRE -3,23 % à 1 500 F\n📉 ONATEL BURKINA FASO -3,39 % à 2 705 F\n📉 SETAO COTE D'IVOIRE -3,67 % à 2 100 F\n📉 SOGB COTE D'IVOIRE -4,24 % à 7 450 F\n📉 TOTALENERGIES MARKETING COTE D'IVOIRE -5,00 % à 2 660 F\n📉 BANK OF AFRICA NIGER -6,34 % à 4 210 F\n🚧 ORAGROUP TOGO bloquée au plancher (-7,44 %)\n\nActualité :\n📰 Bénin : les taux des crédits bancaires restent au-dessus de la moyenne de l’UEMOA - BENIN WEB TV\n📰 « Guerre » au RHDP, Thiam remanie son équipe, Stéphane Kipré demande pardon à Gbagbo - Linfodrome\n📰 Le pétrole au plus bas depuis plus de quatre mois face à une offre abondante - Prix du baril\n📰 Le pétrole au plus bas depuis plus de quatre mois face à une offre abondante - Zonebourse Suisse"
+ },
+ {
   "date": "2026-12-15T10:30:32.967Z",
   "type": "alerte",
   "titre": "BRVM 11:30 : 13 alertes, 7 actu",
