@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-15T13:00:31.879Z",
+  "type": "actualite",
+  "titre": "BRVM 14:00 : pas d’alerte de prix, 3 actu",
+  "message": "Actualité :\n📰 Côte d’Ivoire : les Raëliens célèbrent leur 53e anniversaire et défendent le clonage humain - Linfodrome\n📰 Téné Birahima Ouattara à Bruxelles : la mangue sous protection ? - Afrique sur 7\n📰 Rencontres B2B à Dakar : les opérateurs algériens tissent leur toile commerciale en Afrique de l’Ouest - Algerie Patriotique"
+ },
+ {
   "date": "2026-12-15T12:30:33.947Z",
   "type": "alerte",
   "titre": "BRVM 13:30 : 5 alertes, 6 actu",
