@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-15T14:30:32.891Z",
+  "type": "alerte",
+  "titre": "BRVM 15:30 : 5 alertes, 2 actu",
+  "message": "📈 BICI COTE D'IVOIRE +6,55 % à 29 995 F\n📈 ORANGE COTE D'IVOIRE +5,55 % à 21 000 F\n📉 SONATEL SENEGAL -2,04 % à 3 845 F\n📉 TOTALENERGIES MARKETING COTE D'IVOIRE -5,36 % à 2 650 F\n📉 SAFCA COTE D'IVOIRE -7,30 % à 2 795 F\n\nActualité :\n📰 Sénégal : hausse annuelle de 2,1 % des prix alimentaires en novembre 2026 - Senego.com\n📰 Kaolack – Situation politique, économique et sociale : la coalition And Liguey Gox Yi dresse un tableau sombre et prône un développement à partir de la base - DAKARACTU.COM"
+ },
+ {
   "date": "2026-12-15T14:00:35.742Z",
   "type": "alerte",
   "titre": "BRVM 15:00 : 2 alertes, 2 actu",
