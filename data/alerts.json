@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-16T11:00:34.035Z",
+  "type": "alerte",
+  "titre": "BRVM 12:00 : 6 alertes, 2 actu",
+  "message": "📈 BERNABE COTE D'IVOIRE +5,28 % à 1 895 F\n📉 CIE COTE D'IVOIRE -2,57 % à 4 365 F\n📉 UNIWAX COTE D'IVOIRE -2,78 % à 1 750 F\n📉 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE -3,55 % à 2 310 F\n📉 ONATEL BURKINA FASO -4,85 % à 2 550 F\n📉 BANK OF AFRICA COTE D'IVOIRE -5,96 % à 10 815 F\n\nActualité :\n📰 UEMOA : pourquoi l’excédent commercial ne suffit pas à équilibrer le compte courant - Bénin Web TV\n📰 Protection sociale : les impasses d’un financement assis sur les salaires - Seneweb"
+ },
+ {
   "date": "2026-12-16T10:30:32.192Z",
   "type": "alerte",
   "titre": "BRVM 11:30 : 8 alertes, 5 actu",
