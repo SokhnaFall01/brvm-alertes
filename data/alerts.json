@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-16T10:30:32.192Z",
+  "type": "alerte",
+  "titre": "BRVM 11:30 : 8 alertes, 5 actu",
+  "message": "📈 CIE COTE D'IVOIRE +7,14 % à 4 800 F\n📈 ONATEL BURKINA FASO +4,48 % à 2 800 F\n📈 ORANGE COTE D'IVOIRE +2,44 % à 21 000 F\n📈 SODE COTE D'IVOIRE +2,09 % à 11 500 F\n📉 Ecobank Transnational Incorporated TOGO -2,00 % à 49 F\n📉 CORIS BANK INTERNATIONAL BURKINA FASO -2,40 % à 28 500 F\n📉 ERIUM COTE D’IVOIRE -3,33 % à 1 450 F\n📉 SMB COTE D'IVOIRE -5,42 % à 17 025 F\n\nActualité :\n📰 Deux emprunts togolais de 56 milliards FCFA seront cotés à la BRVM le 22 décembre - Togo First\n📰 Haïti : les évêques appellent à stopper la violence des gangs et à préparer les élections - ACTUALITÉ CHRÉTIENNE - - Journal Chrétien\n📰 France/PMI: Le secteur privé se contracte à son rythme le plus rapide depuis mai - ECONOMIE - - Journal Chrétien\n📰 Raffinerie de San Pedro : la SIR et une entreprise américaine scellent un accord pour accélérer le projet - Ivoirematin\n📰 Sénégal : un prêt du FMI de 2,2 milliards de dollars pourrait être examiné le 22 décembre - Leral.net"
+ },
+ {
   "date": "2026-12-16T10:00:28.098Z",
   "type": "actualite",
   "titre": "BRVM 11:00 : pas d’alerte de prix, 3 actu",
