@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-16T16:30:31.625Z",
+  "type": "actualite",
+  "titre": "BRVM 17:30 : pas d’alerte de prix, 4 actu",
+  "message": "Actualité :\n📰 Côte d'Ivoire : Le gouvernement engage une réforme de l'architecture électorale et confie un rôle accru aux magistrats - Koaci\n📰 ​Ostréiculture au Sénégal : le programme FISH4ACP clôture cinq ans de transformation durable - Pressafrik\n📰 Diaspora sénégalaise : le dernier rempart financier d’une économie sous austérité probable. (Par le Dr. Seydina Oumar Seye) - Kewoulo\n📰 Le pétrole monte après de nouvelles attaques au Moyen-Orient - Prix du baril"
+ },
+ {
   "date": "2026-12-16T16:00:43.138Z",
   "type": "actualite",
   "titre": "BRVM 17:00 : pas d’alerte de prix, 2 actu",
