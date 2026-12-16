@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-16T15:30:32.003Z",
+  "type": "actualite",
+  "titre": "BRVM 16:30 : pas d’alerte de prix, 2 actu",
+  "message": "Actualité :\n📰 Conakry et Lomé veulent ouvrir des ambassades - https://malijet.com/\n📰 Sénégal : le président Bassirou Diomaye Faye adopte le budget par décret - France 24"
+ },
+ {
   "date": "2026-12-16T15:00:40.278Z",
   "type": "alerte",
   "titre": "BRVM 16:00 : 5 alertes, 2 actu",
