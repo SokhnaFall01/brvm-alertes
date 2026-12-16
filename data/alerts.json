@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-16T12:32:02.602Z",
+  "type": "alerte",
+  "titre": "BRVM 13:32 : 2 alertes, 5 actu",
+  "message": "📉 CIE CI -2,23 % à 4 380 F\n📉 ERIUM -6,67 % à 1 400 F\n\nActualité :\n📰 Côte d’Ivoire-AIP/ Des acteurs étatiques et lesaders communautaires instruits sur la participation des femmes dans la politique - AIP - Agence Ivoirienne de Presse - AIP - Agence Ivoirienne de Presse\n📰 Paris illégaux. Le Sénégal s’attaque aux circuits financiers des opérateurs clandestins | L'observateur - L'observateur\n📰 Le Brent s’affiche en légère hausse à 83,60 dollars - www.horizons.dz\n📰 Mise à jour des prix de l'essence et du pétrole le 16 décembre: Inversion à la hausse - Laodong.vn\n📰 Prix du pétrole 2027 : l'EIA voit le Brent à 85 $, Goldman à 80 $ - globaloilshock.com"
+ },
+ {
   "date": "2026-12-16T12:00:33.566Z",
   "type": "alerte",
   "titre": "BRVM 13:00 : 1 alerte, 3 actu",
