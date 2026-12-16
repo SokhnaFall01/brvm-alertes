@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-16T15:00:40.278Z",
+  "type": "alerte",
+  "titre": "BRVM 16:00 : 5 alertes, 2 actu",
+  "message": "📉 ORAGROUP TOGO -3,28 % à 2 650 F\n📉 SICABLE COTE D'IVOIRE -3,61 % à 2 400 F\n📉 SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE -3,99 % à 7 105 F\n📉 FILTISAC COTE D'IVOIRE -4,15 % à 1 500 F\n📉 BICI COTE D'IVOIRE -6,14 % à 28 150 F\n\nActualité :\n📰 Parlons-en, les invités - Présidentielle française 2027 : une élection sous influence ? - France 24\n📰 Politique, économie, migration, sport : rétrospective d'une année 2026 mouvementée au Sénégal - Senegal Direct"
+ },
+ {
   "date": "2026-12-16T14:30:36.237Z",
   "type": "alerte",
   "titre": "BRVM 15:30 : 4 alertes, 1 actu",
