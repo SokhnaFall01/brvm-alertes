@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-16T13:00:26.621Z",
+  "type": "alerte",
+  "titre": "BRVM 14:00 : 7 alertes, 1 actu",
+  "message": "📈 SERVAIR ABIDJAN  COTE D'IVOIRE +6,96 % à 2 995 F\n📈 SAPH COTE D'IVOIRE +2,53 % à 7 690 F\n📉 BANK OF AFRICA NIGER -2,25 % à 4 350 F\n📉 SOLIBRA COTE D'IVOIRE -3,85 % à 37 500 F\n📉 SODE COTE D'IVOIRE -4,08 % à 10 805 F\n📉 SOGB COTE D'IVOIRE -4,18 % à 7 450 F\n📉 TOTALENERGIES MARKETING COTE D'IVOIRE -6,81 % à 2 600 F\n\nActualité :\n📰 26e session de l'Assemblée générale du MEDS : Nouveau plan d'action du patronat sénégalais - Senegal Direct"
+ },
+ {
   "date": "2026-12-16T12:32:02.602Z",
   "type": "alerte",
   "titre": "BRVM 13:32 : 2 alertes, 5 actu",
