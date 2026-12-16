@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-16T13:30:29.839Z",
+  "type": "alerte",
+  "titre": "BRVM 14:30 : 4 alertes, 6 actu",
+  "message": "📈 ONATEL BURKINA FASO +4,10 % à 2 790 F\n📉 CFAO MOTORS COTE D'IVOIRE -3,63 % à 1 195 F\n📉 SETAO COTE D'IVOIRE -7,44 % à 1 990 F\n🚧 SETAO COTE D'IVOIRE bloquée au plancher (-7,44 %)\n\nActualité :\n📰 France: le budget de la Sécurité sociale définitivement adopté par l'Assemblée après le rejet de deux motions de censure - RFI\n📰 Bénin : un partenariat entre l'État et l'IFC pour lancer le Fonds de Développement Industriel, voici les 3 promesses - yutina.com\n📰 Après Dangote au Nigeria, la Côte d'Ivoire avance sur une deuxième raffinerie avec un partenaire américain - La Nouvelle Tribune\n📰 Sénégal : le FDMI engage les médias dans la vulgarisation de la finance islamique - APAnews - Agence de Presse Africaine\n📰 SÉNÉGAL–MAURITANIE : VERS UN APPROFONDISSEMENT STRATÉGIQUE DU PARTENARIAT BILATÉRAL ET DE LA COOPÉRATION ÉCONOMIQUE - RADIO TELEVISION SENEGALAISE\n📰 Pêche illégale au Sénégal : quand les navires industriels vident les filets des artisans - Leral.net"
+ },
+ {
   "date": "2026-12-16T13:00:26.621Z",
   "type": "alerte",
   "titre": "BRVM 14:00 : 7 alertes, 1 actu",
