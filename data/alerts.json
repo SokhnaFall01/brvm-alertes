@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-16T14:30:36.237Z",
+  "type": "alerte",
+  "titre": "BRVM 15:30 : 4 alertes, 1 actu",
+  "message": "📈 SETAO COTE D'IVOIRE +3,72 % à 2 230 F\n📈 SODE COTE D'IVOIRE +2,04 % à 11 495 F\n📉 NESTLE COTE D'IVOIRE -2,58 % à 11 500 F\n📉 CIE COTE D'IVOIRE -4,02 % à 4 300 F\n\nActualité :\n📰 Xi Jinping appelle à renforcer la coopération mondiale en matière d'énergie et d'innovation au sommet du G20 - FratMat"
+ },
+ {
   "date": "2026-12-16T14:00:32.693Z",
   "type": "alerte",
   "titre": "BRVM 15:00 : 4 alertes, 4 actu",
