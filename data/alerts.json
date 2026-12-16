@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-16T12:00:33.566Z",
+  "type": "alerte",
+  "titre": "BRVM 13:00 : 1 alerte, 3 actu",
+  "message": "📉 SOCIETE GENERALE COTE D'IVOIRE -3,10 % à 36 000 F\n\nActualité :\n📰 Sécurité sociale : ces médicaments exclus de la prise en charge à 100%, votre mutuelle pourrait désormais ne rien rembourser - NextPlz\n📰 Comment l'Arabie saoudite parvient-elle à maintenir l'approvisionnement en pétrole en pleine crise - IDNFinancials\n📰 Les prix du pétrole en Asie se sont redressés après avoir atteint leur plus bas niveau en quatre mois. - Vietnam.vn"
+ },
+ {
   "date": "2026-12-16T11:30:25.706Z",
   "type": "alerte",
   "titre": "BRVM 12:30 : 4 alertes, 8 actu",
