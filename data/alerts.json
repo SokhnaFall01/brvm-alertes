@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-16T14:00:32.693Z",
+  "type": "alerte",
+  "titre": "BRVM 15:00 : 4 alertes, 4 actu",
+  "message": "📈 TRACTAFRIC MOTORS COTE D'IVOIRE +6,44 % à 3 885 F\n📈 CIE COTE D'IVOIRE +4,24 % à 4 670 F\n📈 NESTLE COTE D'IVOIRE +2,29 % à 12 075 F\n📉 SMB COTE D'IVOIRE -2,78 % à 17 500 F\n\nActualité :\n📰 Côte d’Ivoire-AIP/ Sécurité routière : plus d’une centaine de vulcanisateurs formés à la prévention des accidents - AIP - Agence Ivoirienne de Presse\n📰 Côte d’Ivoire-AIP/Jacques Assahoré Konan salue les résultats de la lutte contre l’orpaillage illégal à Toulepleu - AIP - Agence Ivoirienne de Presse\n📰 Aigf : le directeur de la gestion des fréquences explique les raisons des saisies d’équipements radioélectriques - FratMat\n📰 Côte d’Ivoire-AIP/Genre : la Police nationale prépare une stratégie pour renforcer l’égalité entre femmes et hommes - AIP - Agence Ivoirienne de Presse"
+ },
+ {
   "date": "2026-12-16T13:30:29.839Z",
   "type": "alerte",
   "titre": "BRVM 14:30 : 4 alertes, 6 actu",
