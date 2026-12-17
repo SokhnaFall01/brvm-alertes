@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T14:00:34.325Z",
+  "type": "alerte",
+  "titre": "BRVM 15:00 : 4 alertes, 4 actu",
+  "message": "🎯 Sonatel passe au-dessus de ton seuil de 3 900 F : 3 900 F (+2,63 %)\n📈 ERIUM COTE D’IVOIRE +6,79 % à 1 495 F\n📈 SONATEL SENEGAL +2,63 % à 3 900 F\n📉 SMB COTE D'IVOIRE -2,29 % à 17 100 F\n\nActualité :\n📰 Côte d'Ivoire: la justice annule l'élection de Tidjane Thiam à la tête du PDCI, principal parti d'opposition - tv5monde\n📰 Côte d'Ivoire : Tidjane Thiam déchu de sa fonction de Président du PDCI-RDA - Koaci\n📰 Plateforme Officielle pour accéder au bilan du gouvernement de Côte d'Ivoire - Actualités - Société - bilan.gouv.ci\n📰 Le comité des créanciers du Sénégal coprésidé par la France et la Chine : Une chance pour le Sénégal (Par Kadialy Gassama) - Xibaaru"
+ },
+ {
   "date": "2026-12-17T13:30:26.555Z",
   "type": "alerte",
   "titre": "BRVM 14:30 : 2 alertes, 4 actu",
