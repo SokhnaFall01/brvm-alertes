@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T09:30:22.575Z",
+  "type": "actualite",
+  "titre": "BRVM 10:30 : pas d’alerte de prix, 1 actu",
+  "message": "Actualité :\n📰 Les prix du pétrole ont augmenté de près de 2 % en raison des inquiétudes concernant d'éventuelles perturbations de l'approvisionnement. - Vietnam.vn"
+ },
+ {
   "date": "2026-12-17T09:00:23.564Z",
   "type": "actualite",
   "titre": "BRVM 10:00 : pas d’alerte de prix, 8 actu",
