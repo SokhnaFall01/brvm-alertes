@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T14:30:34.587Z",
+  "type": "alerte",
+  "titre": "BRVM 15:30 : 2 alertes, 5 actu",
+  "message": "📉 NSIA BANQUE COTE D'IVOIRE -2,19 % à 16 550 F\n📉 ORAGROUP TOGO -5,66 % à 2 500 F\n\nActualité :\n📰 Côte d'Ivoire : la justice annule l'élection de Thiam à la tête du principal parti d'opposition - tv5monde\n📰 La justice annule l'élection de Tidjane Thiam à la tête du principal parti d'opposition - blue News\n📰 Andy Burnham prévoit d'en finir avec la Chambre des Lords - tv5monde\n📰 Journée nationale de la diaspora : le Sénégal veut mobiliser les compétences de ses ressortissants à l’étranger - Xalima\n📰 Mise à jour des prix de l'essence et du pétrole le 17 décembre: Augmentation simultanée - Laodong.vn"
+ },
+ {
   "date": "2026-12-17T14:00:34.325Z",
   "type": "alerte",
   "titre": "BRVM 15:00 : 4 alertes, 4 actu",
