@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T12:00:39.089Z",
+  "type": "alerte",
+  "titre": "BRVM 13:00 : 3 alertes, 3 actu",
+  "message": "📈 SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE +2,53 % à 7 285 F\n📉 BANK OF AFRICA NIGER -2,27 % à 4 300 F\n📉 SONATEL SENEGAL -2,50 % à 3 705 F\n\nActualité :\n📰 Coopération Côte d’Ivoire-Türkiye : le gouvernement ivoirien ratifie un accord sécuritaire - Anadolu Ajansı\n📰 Tahirou Dembélé : 34 ans de magistrature pour compter les votes - Afrique sur 7\n📰 Nouakchott: Examen des moyens de renforcement de la coopération entre la Mauritanie, le Maroc et le Sénégal en matière de décentralisation et de développement local - Le7tv"
+ },
+ {
   "date": "2026-12-17T11:30:34.583Z",
   "type": "alerte",
   "titre": "BRVM 12:30 : 7 alertes, 8 actu",
