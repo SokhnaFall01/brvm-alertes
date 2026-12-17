@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T10:00:35.444Z",
+  "type": "alerte",
+  "titre": "BRVM 11:00 : 1 alerte, 5 actu",
+  "message": "📉 Ecobank Transnational Incorporated TOGO -2,00 % à 49 F\n\nActualité :\n📰 « C’est un texte consensuel » : ce que prévoit la réforme électorale en Côte d’Ivoire - Jeune Afrique\n📰 Tiken Jah Fakoly, Alpha Blondy : les volte-face qui divisent - Afrique sur 7\n📰 Collectivités : La Coalition Plus arrête la grève et espère des mesures lors du discours de fin d'année - Linfodrome\n📰 Sénégal : comment mobiliser les milliards de la diaspora pour financer l’économie ? - www.journaldusenegal.com\n📰 Diaspora sénégalaise : un acteur majeur de l’économie nationale - La Vie Senegalaise"
+ },
+ {
   "date": "2026-12-17T09:30:22.575Z",
   "type": "actualite",
   "titre": "BRVM 10:30 : pas d’alerte de prix, 1 actu",
