@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T13:30:26.555Z",
+  "type": "alerte",
+  "titre": "BRVM 14:30 : 2 alertes, 4 actu",
+  "message": "📈 CIE COTE D'IVOIRE +4,65 % à 4 500 F\n📉 BANK OF AFRICA NIGER -4,43 % à 4 205 F\n\nActualité :\n📰 Total Côte d'Ivoire (TTLC) — BRVM - Dabafinance\n📰 Côte d'Ivoire : la justice annule l'élection de Tidjane Thiam à la tête du PDCI - africaradio.com\n📰 Election de Thiam à la tête du parti d'opposition ivoirien annulée - blue News\n📰 Côte d’Ivoire : la justice annule l’élection de Tidjane Thiam à la tête du PDCI-RDA - Senego.com"
+ },
+ {
   "date": "2026-12-17T13:00:37.645Z",
   "type": "alerte",
   "titre": "BRVM 14:00 : 5 alertes, 1 actu",
