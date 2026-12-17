@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T12:30:36.599Z",
+  "type": "alerte",
+  "titre": "BRVM 13:30 : 3 alertes, 6 actu",
+  "message": "📉 NSIA BANQUE COTE D'IVOIRE -2,19 % à 16 550 F\n📉 UNIWAX COTE D'IVOIRE -5,41 % à 1 660 F\n📉 CIE COTE D'IVOIRE -6,98 % à 4 000 F\n\nActualité :\n📰 UEMOA : les acteurs de la finance régionale débattent des limites de leur modèle - Opinion Internationale\n📰 En Côte d’Ivoire, Tidjane Thiam perd la présidence du PDCI - Jeune Afrique\n📰 La justice annule l’élection de Tidjane Thiam à la présidence du PDCI-RDA - Lavenir.ci\n📰 Décentralisation : le Maroc, la Mauritanie et le Sénégal explorent de nouvelles pistes de coopération - Telquel.ma\n📰 Sénégal : Diomaye Faye veut accélérer la modernisation industrielle de la SONACOS - beninwebtv.com\n📰 Le broyage de cacao en Côte d'Ivoire recule de 10,4% en novembre, selon les exportateurs - Boursorama"
+ },
+ {
   "date": "2026-12-17T12:00:39.089Z",
   "type": "alerte",
   "titre": "BRVM 13:00 : 3 alertes, 3 actu",
