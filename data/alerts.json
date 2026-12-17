@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T11:00:31.666Z",
+  "type": "alerte",
+  "titre": "BRVM 12:00 : 8 alertes, 6 actu",
+  "message": "📉 BANK OF AFRICA COTE D'IVOIRE -2,39 % à 11 005 F\n📉 ORAGROUP TOGO -3,58 % à 2 555 F\n📉 CIE COTE D'IVOIRE -4,07 % à 4 125 F\n📉 LOTERIE NATIONALE DU BENIN -5,27 % à 3 505 F\n📉 NSIA BANQUE COTE D'IVOIRE -5,29 % à 16 025 F\n📉 TOTALENERGIES MARKETING COTE D'IVOIRE -5,36 % à 2 650 F\n📉 TRACTAFRIC MOTORS COTE D'IVOIRE -6,05 % à 3 650 F\n📉 ONATEL BURKINA FASO -6,46 % à 2 605 F\n\nActualité :\n📰 Dette dans l’UEMOA : le coût des bons du Trésor recule de 136 points de base sur neuf mois - BENIN WEB TV\n📰 Côte d'Ivoire - États-Unis: un accord américain pour faire avancer la raffinerie de San Pedro - Abidjan.net News\n📰 Communiqué du Conseil des ministres du mercredi 16 décembre 2026 - AIP - Agence Ivoirienne de Presse\n📰 Lutte contre le terrorisme : Abidjan se dit prêt à soutenir le Mali et le Burkina Faso - Linfodrome\n📰 Violences numériques : DigiFemmes présente SafeHER Digital et récompense trois équipes innovantes - Linfodrome\n📰 Prix du pétrole en hausse, attaques de tankers ravivent les craintes d'offre - Yahoo Finance France"
+ },
+ {
   "date": "2026-12-17T10:30:27.822Z",
   "type": "alerte",
   "titre": "BRVM 11:30 : 10 alertes, 7 actu",
