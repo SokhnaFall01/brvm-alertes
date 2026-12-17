@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-17T15:00:35.858Z",
+ "majLe": "2026-12-17T15:30:25.647Z",
  "source": "brvm.org",
  "perime": false,
  "indices": [
@@ -409,8 +409,8 @@
    "ouverture": 1345,
    "haut": null,
    "bas": null,
-   "volume": 3723,
-   "volumeXof": 4839900,
+   "volume": 3724,
+   "volumeXof": 4841200,
    "dernier": 1300,
    "variation": -2.26
   },

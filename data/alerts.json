@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T15:30:34.329Z",
+  "type": "actualite",
+  "titre": "BRVM 16:30 : pas d’alerte de prix, 4 actu",
+  "message": "Actualité :\n📰 Côte d'Ivoire : Communiqué du Conseil National de Sécurité du 17 décembre 2026 - Koaci\n📰 Salon du chocolat d’Istanbul 2026 : la Côte d’Ivoire séduit la Turquie et prospecte de nouveaux marchés - FratMat\n📰 Les cours du pétrole continuent d'augmenter en raison des inquiétudes concernant l'approvisionnement en pétrole en provenance du Moyen-Orient - Business AM\n📰 Gazole et essence : le pétrole rechute, le plein reste bien plus cher qu’en 2025 - L'Automobiliste"
+ },
+ {
   "date": "2026-12-17T15:00:39.768Z",
   "type": "alerte",
   "titre": "BRVM 16:00 : 4 alertes, 1 actu",
