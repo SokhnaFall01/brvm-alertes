@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T11:30:34.583Z",
+  "type": "alerte",
+  "titre": "BRVM 12:30 : 7 alertes, 8 actu",
+  "message": "📈 CIE COTE D'IVOIRE +4,65 % à 4 500 F\n📈 SONATEL SENEGAL +2,11 % à 3 880 F\n📉 SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE -2,32 % à 6 940 F\n📉 ORANGE COTE D'IVOIRE -2,36 % à 20 505 F\n📉 BANK OF AFRICA MALI -2,37 % à 5 350 F\n📉 CORIS BANK INTERNATIONAL BURKINA FASO -2,44 % à 28 000 F\n📉 BANK OF AFRICA BENIN -3,07 % à 8 205 F\n\nActualité :\n📰 Dette publique : l’AES se replie sur le marché régional de l’UEMOA - Africtelegraph\n📰 Côte d’Ivoire: la justice annule l’élection de Tidjane Thiam à la tête du parti d’opposition PDCI-RDA - RFI\n📰 Côte d’Ivoire : deux entités pour organiser les élections / quatre scénarios possibles pour Thiam et le PDCI - Linfodrome\n📰 Diaspora sénégalaise : un potentiel de 2 523 milliards de FCfa encore sous-exploité - Leral.net\n📰 Sénégal : Diomaye Faye exige le paiement à temps des producteurs d’arachide - Bénin Web TV\n📰 Dette, FMI, et avenir sur Sénégal : l'urgence d'un nouveau modèle économique (Par El Hadji Malick DJITTÉ) - Seneweb\n📰 CACAO ZÉRO DÉFORESTATION : l’Union Européenne impose ses règles dès le 30 décembre 2026. Le Cameroun est ’il prêt ? - Cameroun Actuel\n📰 Le pétrole remonte avec de nombreuses attaques au Moyen-Orient - Prix du baril"
+ },
+ {
   "date": "2026-12-17T11:00:31.666Z",
   "type": "alerte",
   "titre": "BRVM 12:00 : 8 alertes, 6 actu",
