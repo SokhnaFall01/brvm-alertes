@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T10:30:27.822Z",
+  "type": "alerte",
+  "titre": "BRVM 11:30 : 10 alertes, 7 actu",
+  "message": "📈 SOLIBRA COTE D'IVOIRE +5,32 % à 39 495 F\n📈 SICABLE COTE D'IVOIRE +5,21 % à 2 525 F\n📈 CFAO MOTORS COTE D'IVOIRE +3,36 % à 1 230 F\n📉 NESTLE COTE D'IVOIRE -2,17 % à 11 250 F\n📉 SUCRIVOIRE COTE D'IVOIRE -2,26 % à 1 300 F\n📉 UNIWAX COTE D'IVOIRE -2,85 % à 1 705 F\n📉 SAPH COTE D'IVOIRE -3,77 % à 7 400 F\n📉 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE -4,35 % à 2 200 F\n📉 NEI-CEDA COTE D'IVOIRE -5,36 % à 1 500 F\n📉 BICI COTE D'IVOIRE -5,86 % à 26 500 F\n\nActualité :\n📰 Continental Reinsurance : AM Best confirme ses notations avant son entrée en Bourse - Financial Afrik\n📰 Cameroun/Élections 2027 : premières victoires judiciaires du MRC - POLITIQUE - - Journal Chrétien\n📰 Côte d’Ivoire : le nouveau Code électoral confie un rôle central aux magistrats - Ivoirematin\n📰 Côte d’Ivoire-AIP/ Yamoussoukro lance l’identification des engins à deux et trois roues pour renforcer la sécurité routière - AIP - Agence Ivoirienne de Presse - AIP - Agence Ivoirienne de Presse\n📰 Mauritanie, Maroc et Sénégal : une dynamique sous-régionale pour réinventer la gouvernance locale - la vérité\n📰 Sénégal-Chine : les échanges commerciaux frôlent les 2 900 milliards de FCFA en 2026 - Leral.net\n📰 Prix du pétrole en hausse, courbe en report, 17 déc. 2026 - CMB News"
+ },
+ {
   "date": "2026-12-17T10:00:35.444Z",
   "type": "alerte",
   "titre": "BRVM 11:00 : 1 alerte, 5 actu",
