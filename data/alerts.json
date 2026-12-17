@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T13:00:37.645Z",
+  "type": "alerte",
+  "titre": "BRVM 14:00 : 5 alertes, 1 actu",
+  "message": "📉 PALM COTE D'IVOIRE -3,03 % à 7 350 F\n📉 VIVO ENERGY COTE D'IVOIRE -4,28 % à 1 900 F\n📉 SERVAIR ABIDJAN  COTE D'IVOIRE -4,36 % à 2 850 F\n📉 NSIA BANQUE COTE D'IVOIRE -4,85 % à 16 100 F\n📉 SODE COTE D'IVOIRE -6,00 % à 10 805 F\n\nActualité :\n📰 Côte d’Ivoire : Tidjane Thiam déchu de la présidence du PDCI-RDA par la justice - Ivoirematin"
+ },
+ {
   "date": "2026-12-17T12:30:36.599Z",
   "type": "alerte",
   "titre": "BRVM 13:30 : 3 alertes, 6 actu",
