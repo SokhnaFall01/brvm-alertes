@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-18T10:30:30.337Z",
+  "type": "alerte",
+  "titre": "BRVM 11:30 : 12 alertes, 4 actu",
+  "message": "🎯 Sonatel passe en dessous de ton seuil de 3 900 F : 3 895 F (-0,13 %)\n📈 CIE COTE D'IVOIRE +7,50 % à 4 300 F\n📈 SOLIBRA COTE D'IVOIRE +6,67 % à 40 000 F\n📈 ONATEL BURKINA FASO +4,65 % à 2 700 F\n📈 SODE COTE D'IVOIRE +4,58 % à 11 295 F\n📈 SMB COTE D'IVOIRE +4,35 % à 18 000 F\n📈 SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE +2,86 % à 7 200 F\n📈 NESTLE COTE D'IVOIRE +2,24 % à 11 400 F\n📈 ECOBANK COTE D'IVOIRE +2,08 % à 13 990 F\n📉 TRACTAFRIC MOTORS COTE D'IVOIRE -7,50 % à 3 330 F\n🚧 CIE COTE D'IVOIRE bloquée au plafond (+7,50 %)\n🚧 TRACTAFRIC MOTORS COTE D'IVOIRE bloquée au plancher (-7,50 %)\n\nActualité :\n📰 BRVM : les services publics subissent le plus fort recul sectoriel depuis fin septembre - Bénin Web TV\n📰 Côte d’Ivoire : qui organisera les élections après la CEI ? - AfrikMag\n📰 Côte d’Ivoire : 7 220 éléments des forces de sécurité mobilisés pour les fêtes de fin d’année - Ivoirematin\n📰 Les tensions au Moyen-Orient ont fait grimper les prix du pétrole de plus de 5 % cette semaine. - Vietnam.vn"
+ },
+ {
   "date": "2026-12-18T10:00:39.227Z",
   "type": "actualite",
   "titre": "BRVM 11:00 : pas d’alerte de prix, 1 actu",
