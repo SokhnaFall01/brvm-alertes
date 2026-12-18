@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-18T12:00:45.103Z",
+  "type": "alerte",
+  "titre": "BRVM 13:00 : 5 alertes, 3 actu",
+  "message": "🎯 Sonatel passe en dessous de ton seuil de 3 900 F : 3 810 F (-2,31 %)\n📈 ONATEL BURKINA FASO +7,36 % à 2 770 F\n📈 BICI COTE D'IVOIRE +3,77 % à 27 500 F\n📉 SONATEL SENEGAL -2,31 % à 3 810 F\n📉 SAFCA COTE D'IVOIRE -2,38 % à 2 670 F\n\nActualité :\n📰 Côte d’Ivoire : 891 sites d’orpaillage illégal démantelés et 1 468 étrangers sous le coup d’une expulsion - Ivoirematin\n📰 Les prix du pétrole devraient augmenter de 5 % cette semaine. - Vietnam.vn\n📰 L'indice VN a chuté pour la quatrième séance consécutive, perdant plus de 16 points cette semaine. - Vietnam.vn"
+ },
+ {
   "date": "2026-12-18T11:30:41.677Z",
   "type": "alerte",
   "titre": "BRVM 12:30 : 5 alertes, 5 actu",
