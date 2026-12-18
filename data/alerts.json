@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-18T15:30:34.375Z",
+  "type": "actualite",
+  "titre": "BRVM 16:30 : pas d’alerte de prix, 3 actu",
+  "message": "Actualité :\n📰 Marché monétaire de l'UMOA : la BCEAO met en adjudication 6 675 milliards de FCFA ce lundi - Pressafrik\n📰 Côte d’Ivoire : GNA-CI et Kaydan Technology s’allient pour développer l’assurance contre les cyberrisques - Sika Finance\n📰 Aux Assises de l’entreprise, Diomaye Faye appelle le privé à co-investir - Senego.com"
+ },
+ {
   "date": "2026-12-18T15:00:38.234Z",
   "type": "alerte",
   "titre": "BRVM 16:00 : 4 alertes, 3 actu",
