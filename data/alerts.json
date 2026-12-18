@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-18T16:30:37.744Z",
+  "type": "actualite",
+  "titre": "BRVM 17:30 : pas d’alerte de prix, 3 actu",
+  "message": "Actualité :\n📰 RCI/Orpaillage illégal : 1 468 étrangers en voie d’expulsion - Ivoirematin\n📰 PETROLE: Le baril en légère hausse au terme d'une semaine de tensions - ABC Bourse\n📰 Les cours du pétrole avancent, le pétrolier Lilac brûle toujours - Prix du baril"
+ },
+ {
   "date": "2026-12-18T16:00:45.208Z",
   "type": "actualite",
   "titre": "BRVM 17:00 : pas d’alerte de prix, pas d’actu",
