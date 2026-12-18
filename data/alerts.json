@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-18T11:30:41.677Z",
+  "type": "alerte",
+  "titre": "BRVM 12:30 : 5 alertes, 5 actu",
+  "message": "📈 UNIWAX COTE D'IVOIRE +4,49 % à 1 745 F\n📈 SMB COTE D'IVOIRE +2,32 % à 17 650 F\n📉 BANK OF AFRICA COTE D'IVOIRE -2,22 % à 11 000 F\n📉 SETAO COTE D'IVOIRE -3,59 % à 2 150 F\n📉 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE -7,19 % à 2 000 F\n\nActualité :\n📰 Bénin: une forte délégation officielle à Abidjan pour les 30 ans de la BRVM - Bénin Web TV\n📰 Benin sends strong official delegation to Abidjan for BRVM’s 30th anniversary - Bénin Web TV\n📰 Côte d'Ivoire : MATCA, plus deux semaines après sa brillante élection, Yéo Sandona Abou toujours dans l'attente de son installation, le silence intrigant des autorités - Koaci\n📰 Côte d’Ivoire : 7 220 agents mobilisés pour l’opération MIRADOR - L-FRII\n📰 Journée Nationale De La Diaspora : Diomaye Faye veut mobiliser les 2 500 milliards de transferts pour transformer l’économie nationale – LACTUACHO.COM - LACTUACHO.COM"
+ },
+ {
   "date": "2026-12-18T11:00:48.159Z",
   "type": "alerte",
   "titre": "BRVM 12:00 : 8 alertes, 4 actu",
