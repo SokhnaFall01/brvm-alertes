@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-18T14:00:42.566Z",
+  "type": "alerte",
+  "titre": "BRVM 15:00 : 1 alerte, 2 actu",
+  "message": "📉 SICABLE COTE D'IVOIRE -6,75 % à 2 350 F\n\nActualité :\n📰 Albert Alsina (MCP) : « Environ 40 % de nos sorties se font désormais par des IPO » - africabusinessplus.com\n📰 Les prix du pétrole devraient enregistrer des hausses hebdomadaires, des craintes sur l'approvisionnement - African Manager"
+ },
+ {
   "date": "2026-12-18T13:30:34.254Z",
   "type": "alerte",
   "titre": "BRVM 14:30 : 2 alertes, 6 actu",
