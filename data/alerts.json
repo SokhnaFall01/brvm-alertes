@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-18T13:00:34.039Z",
+  "type": "alerte",
+  "titre": "BRVM 14:00 : 4 alertes, 1 actu",
+  "message": "📈 ORANGE COTE D'IVOIRE +4,95 % à 20 990 F\n📉 BANK OF AFRICA BENIN -2,96 % à 8 200 F\n📉 ERIUM COTE D’IVOIRE -6,35 % à 1 400 F\n📉 SAFCA COTE D'IVOIRE -6,76 % à 2 550 F\n\nActualité :\n📰 Plan pour la jeunesse : Le Mmess annonce des projets structurants - LeQuotidien.sn"
+ },
+ {
   "date": "2026-12-18T12:30:38.999Z",
   "type": "alerte",
   "titre": "BRVM 13:30 : 4 alertes, 1 actu",
