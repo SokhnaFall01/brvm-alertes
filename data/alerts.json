@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-18T15:00:38.234Z",
+  "type": "alerte",
+  "titre": "BRVM 16:00 : 4 alertes, 3 actu",
+  "message": "📈 NEI-CEDA COTE D'IVOIRE +7,26 % à 1 700 F\n📈 ORAGROUP TOGO +5,00 % à 2 625 F\n📈 SONATEL SENEGAL +2,56 % à 4 000 F\n📉 Ecobank Transnational Incorporated TOGO -2,08 % à 47 F\n\nActualité :\n📰 BCEAO : 6 675 milliards de FCFA à injecter, les transactions interbancaires en hausse de 22,7 % - Senego.com\n📰 Sénégal : Diomaye Faye appelle le privé à accélérer la relance économique - APAnews - Agence de Presse Africaine\n📰 Sénégal : Moussa Sow prend la présidence du conseil d’administration de la SENTER - Bénin Web TV"
+ },
+ {
   "date": "2026-12-18T14:30:35.982Z",
   "type": "alerte",
   "titre": "BRVM 15:30 : 3 alertes, 7 actu",
