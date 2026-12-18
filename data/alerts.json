@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-18T11:00:48.159Z",
+  "type": "alerte",
+  "titre": "BRVM 12:00 : 8 alertes, 4 actu",
+  "message": "🎯 Sonatel passe au-dessus de ton seuil de 3 900 F : 3 900 F (0,00 %)\n📈 TRACTAFRIC MOTORS COTE D'IVOIRE +7,50 % à 3 870 F\n📈 CIE COTE D'IVOIRE +3,75 % à 4 150 F\n📉 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE -2,55 % à 2 100 F\n📉 SOGB COTE D'IVOIRE -2,60 % à 7 500 F\n📉 BANK OF AFRICA NIGER -3,33 % à 4 205 F\n📉 NEI-CEDA COTE D'IVOIRE -6,62 % à 1 480 F\n📉 TOTALENERGIES MARKETING COTE D'IVOIRE -6,85 % à 2 650 F\n\nActualité :\n📰 🇨🇮 Côte d’Ivoire : l’annulation de l’élection de Tidjane Thiam fragilise le PDCI - Netcomsn\n📰 Côte d’Ivoire : l'ancien patron des opérations de l'armée française consolide son emprise sur les deux ports - Linfodrome\n📰 Côte d’Ivoire : 7 220 agents mobilisés pour l’opération MIRADOR - l-frii.com\n📰 Carburants : comment la remontée du pétrole pourrait peser sur les prix à la pompe - Idéal Investisseur"
+ },
+ {
   "date": "2026-12-18T10:30:30.337Z",
   "type": "alerte",
   "titre": "BRVM 11:30 : 12 alertes, 4 actu",
