@@ -11,7 +11,7 @@
   "SLBC": 6.67,
   "SMBC": 2.32,
   "BOAN": -3.33,
-  "NEIC": -6.62,
+  "NEIC": -2.52,
   "SDSC": -7.19,
   "SOGC": -2.6,
   "TTLC": -6.85,
@@ -28,11 +28,13 @@
   "ORAC": 4.95,
   "SIVC": -6.35,
   "BICB": -3.05,
-  "CABC": -6.75
+  "CABC": -6.75,
+  "UNLC": -7.5
  },
  "plafonds": {
   "CIEC": true,
-  "PRSC": true
+  "PRSC": true,
+  "UNLC": true
  },
  "volumes": {},
  "retardSignale": false,
@@ -341,7 +343,14 @@
   "trade finance : nsia banque ci et ci-export sensibilisent les pme au commerce in",
   "dette publique : les 27 226 milliards de fcfa qui pèsent sur l’avenir économique",
   "albert alsina (mcp) : « environ 40 % de nos sorties se font désormais par des ip",
-  "les prix du pétrole devraient enregistrer des hausses hebdomadaires, des crainte"
+  "les prix du pétrole devraient enregistrer des hausses hebdomadaires, des crainte",
+  "abidjan / 30 ans de la brvm : l’équipe du pr koffi sodokin remporte le prix de l",
+  "côte d'ivoire : l’organisation matérielle des élections confiée au ministère de ",
+  "côte d’ivoire : le gouvernement réorganise le dispositif de gestion du processus",
+  "côte d'ivoire : ephd de bingerville : 264 350 enfants pris en charge en dix ans,",
+  "côte d'ivoire : éducation environnementale, à cocody-angré, les tout-petits appr",
+  "baïdy agne, président du cnp : “nous ne devons pas continuer à être ce pays en c",
+  "sénégal : 3 000 lampadaires solaires pour alléger les dépenses des communes de s"
  ],
  "rendements": {},
  "empreinteCloture": "ABJC:2550:0:354|BBGC:8290:-1.31:2248|BICB:7600:-1.3:2737|BICC:30000:-2.9:83|BNBC:1760:-6.38:351|BOAB:8280:-2.59:1938|BOABF:7700:-1.28:3310|BOAC:11650:-0.09:2370|BOAM:5390:-2.71:3028|BOAN:4440:0.91:2884|BOAS:8000:1.27:3389|CABC:2500:-0.79:2201|CBIBF:30000:0.32:690|CFAC:1250:4.6:558|CIEC:4505:-3.12:5487|ECOC:13700:0:3729|ETIT:49:-2:546386|FTSC:1500:4.9:1857|LNBB:3795:-0.13:186|NEIC:1600:0:443|NSBC:16700:1.06:1200|NTLC:12500:0:410|ONTBF:2885:0.17:2166|ORAC:19600:1.29:1079|ORGT:2665:7.46:2969|PALC:7500:1.35:453|PRSC:3945:3.82:226|SAFC:3445:-2.96:1912|SCRC:1350:-2.88:6431|SDCC:10395:-0.53:433|SDSC:2350:-4.08:5859|SEMC:1495:0:0|SGBC:37075:-0.79:3020|SHEC:1990:-0.5:539|SIBC:7500:-0.66:3440|SICC:8400:0:0|SIVC:1500:0.67:627|SLBC:36525:-2.86:524|SMBC:18000:2.86:352|SNTS:4000:-2.44:73053|SOGC:7355:0.07:841|SPHC:7650:-1.54:859|STAC:2150:-2.27:5501|STBC:20800:1.46:3856|TTLC:2850:-1.72:1897|TTLS:3550:0:28658|UNLC:43000:7.5:6|UNXC:1830:-0.81:979"

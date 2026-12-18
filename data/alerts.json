@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-18T14:30:35.982Z",
+  "type": "alerte",
+  "titre": "BRVM 15:30 : 3 alertes, 7 actu",
+  "message": "📉 NEI-CEDA COTE D'IVOIRE -2,52 % à 1 545 F\n📉 UNILEVER COTE D'IVOIRE -7,50 % à 41 625 F\n🚧 UNILEVER COTE D'IVOIRE bloquée au plancher (-7,50 %)\n\nActualité :\n📰 Abidjan / 30 ans de la BRVM : l’équipe du Pr Koffi Sodokin remporte le prix de la recherche - Le Nouveau Reporter\n📰 Côte d'Ivoire : l’organisation matérielle des élections confiée au ministère de l’Intérieur - France 24\n📰 Côte d’Ivoire : le gouvernement réorganise le dispositif de gestion du processus électoral - AGENCE ECOFIN\n📰 Côte d'Ivoire : EPHD de Bingerville : 264 350 enfants pris en charge en dix ans, le personnel et les anciens responsables honorés - Koaci\n📰 Côte d'Ivoire : Éducation environnementale, à Cocody-Angré, les tout-petits apprennent à devenir des ambassadeurs de la planète - Koaci\n📰 Baïdy Agne, président du CNP : “Nous ne devons pas continuer à être ce pays en campagne électorale permanente” - APS - Agence de Presse Sénégalaise\n📰 Sénégal : 3 000 lampadaires solaires pour alléger les dépenses des communes de Sédhiou - beninwebtv.com"
+ },
+ {
   "date": "2026-12-18T14:00:42.566Z",
   "type": "alerte",
   "titre": "BRVM 15:00 : 1 alerte, 2 actu",
