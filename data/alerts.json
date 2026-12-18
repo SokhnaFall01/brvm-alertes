@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-18T12:30:38.999Z",
+  "type": "alerte",
+  "titre": "BRVM 13:30 : 4 alertes, 1 actu",
+  "message": "🎯 Sonatel passe au-dessus de ton seuil de 3 900 F : 3 900 F (0,00 %)\n📉 VIVO ENERGY COTE D'IVOIRE -2,02 % à 1 945 F\n📉 LOTERIE NATIONALE DU BENIN -2,05 % à 3 575 F\n📉 BRIDGE BANK GROUP COTE D'IVOIRE -2,50 % à 7 800 F\n\nActualité :\n📰 Le pétrole hésite entre flux résilients et attaques au Moyen-Orient - Prix du baril"
+ },
+ {
   "date": "2026-12-18T12:00:45.103Z",
   "type": "alerte",
   "titre": "BRVM 13:00 : 5 alertes, 3 actu",
