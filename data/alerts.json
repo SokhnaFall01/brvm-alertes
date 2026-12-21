@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T13:00:48.184Z",
+  "type": "alerte",
+  "titre": "BRVM 14:00 : 2 alertes, 1 actu",
+  "message": "📉 ONATEL BURKINA FASO -2,53 % à 2 695 F\n📉 NEI-CEDA COTE D'IVOIRE -5,88 % à 1 600 F\n\nActualité :\n📰 Guerre, dette et IA : 2026, une année agitée sur les marchés financiers - lnt.ma"
+ },
+ {
   "date": "2026-12-21T12:30:38.473Z",
   "type": "alerte",
   "titre": "BRVM 13:30 : 2 alertes, 8 actu",
