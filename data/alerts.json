@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T10:30:30.634Z",
+  "type": "alerte",
+  "titre": "BRVM 11:30 : 7 alertes, 4 actu",
+  "message": "📈 BICI COTE D'IVOIRE +5,45 % à 29 000 F\n📈 SAFCA COTE D'IVOIRE +3,92 % à 2 650 F\n📈 ORAGROUP TOGO +3,81 % à 2 725 F\n📈 NESTLE COTE D'IVOIRE +3,05 % à 11 490 F\n📈 Ecobank Transnational Incorporated TOGO +2,13 % à 48 F\n📉 LOTERIE NATIONALE DU BENIN -2,05 % à 3 575 F\n📉 BANK OF AFRICA BENIN -2,32 % à 8 010 F\n\nActualité :\n📰 Le concert de Tiakola interrompu après une vague de malaises au Parc des Expositions d’Abidjan - Mbote - Buzz\n📰 Presse/Afrique de l’Ouest : la Sonacos, la sécurité et les difficultés énergétiques - APAnews - Agence de Presse Africaine\n📰 Concert Tiakola à Abidjan : 10 minutes de show sur scène, puis l'interruption - Lavenir.ci\n📰 Prix du pétrole aujourd’hui : le Brent repasse sous 90 $ malgré les risques maritimes - Invezz"
+ },
+ {
   "date": "2026-12-21T10:00:41.329Z",
   "type": "actualite",
   "titre": "BRVM 11:00 : pas d’alerte de prix, 5 actu",
