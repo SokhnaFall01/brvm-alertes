@@ -16,7 +16,10 @@
   "BOAS": -4.33,
   "ONTBF": -5.97,
   "SCRC": 3.47,
-  "SDCC": -5.82
+  "SDCC": -5.82,
+  "BOAC": -2.41,
+  "CABC": 6.38,
+  "SDSC": 6.97
  },
  "plafonds": {},
  "volumes": {},

@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T12:08:05.126Z",
+  "type": "alerte",
+  "titre": "BRVM 13:08 : 3 alertes, pas d’actu",
+  "message": "📈 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE +6,97 % à 2 150 F\n📈 SICABLE COTE D'IVOIRE +6,38 % à 2 500 F\n📉 BANK OF AFRICA COTE D'IVOIRE -2,41 % à 10 920 F\n\n📰 Pas de nouvelle actualité depuis la dernière vérification."
+ },
+ {
   "date": "2026-12-21T11:30:35.477Z",
   "type": "alerte",
   "titre": "BRVM 12:30 : 4 alertes, 4 actu",
