@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T14:30:32.184Z",
+  "type": "alerte",
+  "titre": "BRVM 15:30 : 2 alertes, 3 actu",
+  "message": "📈 BICI COTE D'IVOIRE +2,36 % à 28 150 F\n📉 TRACTAFRIC MOTORS COTE D'IVOIRE -4,94 % à 3 655 F\n\nActualité :\n📰 Uniwax Côte d'Ivoire (UNXC) — BRVM - Dabafinance\n📰 UEMOA : l’écart de taux entre micro-entreprises et grandes entreprises s’élargit à 87 points de base - BENIN WEB TV\n📰 ​Intelligence artificielle et commerce : le canadien FP ICE choisit le Sénégal comme porte d’entrée en Afrique - Pressafrik"
+ },
+ {
   "date": "2026-12-21T14:00:34.847Z",
   "type": "alerte",
   "titre": "BRVM 15:00 : 1 alerte, 4 actu",
