@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T16:00:38.200Z",
+  "type": "actualite",
+  "titre": "BRVM 17:00 : pas d’alerte de prix, 5 actu",
+  "message": "Actualité :\n📰 Mobile money : en Afrique, la taxe ne disparaît pas, elle change d’adresse - AGENCE ECOFIN\n📰 Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann - Le Monde.fr\n📰 Maroc-Sénégal: «La fin du pont aérien ne signifie pas que les Sénégalais en difficulté ont été rapatriés» - RFI\n📰 Côte d’Ivoire : les coopératives de cacao créent un comité de crise - BENIN WEB TV\n📰 Simplification administrative au Bénin : comment seront attribués les cinq prix ? - BENIN WEB TV"
+ },
+ {
   "date": "2026-12-21T15:30:35.798Z",
   "type": "actualite",
   "titre": "BRVM 16:30 : pas d’alerte de prix, 6 actu",
