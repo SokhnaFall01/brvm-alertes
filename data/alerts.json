@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T11:30:35.477Z",
+  "type": "alerte",
+  "titre": "BRVM 12:30 : 4 alertes, 4 actu",
+  "message": "📈 SUCRIVOIRE COTE D'IVOIRE +3,47 % à 1 340 F\n📉 BANK OF AFRICA SENEGAL -4,33 % à 7 505 F\n📉 SODE COTE D'IVOIRE -5,82 % à 10 600 F\n📉 ONATEL BURKINA FASO -5,97 % à 2 600 F\n\nActualité :\n📰 Mali : 10 civils, dont des enfants, tués dans le nord du pays - France 24\n📰 Gabon : le droit de grève dans le viseur des autorités - France 24\n📰 ONU : la Guyanaise Catherine Pollard pressentie pour assurer l'intérim après Guterres - malijet.com\n📰 Togo – Faure Gnassingbé multiplie les ouvertures diplomatiques en Afrique de l’Ouest - Icilome"
+ },
+ {
   "date": "2026-12-21T11:00:29.494Z",
   "type": "alerte",
   "titre": "BRVM 12:00 : 5 alertes, 4 actu",
