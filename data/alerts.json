@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T15:00:36.869Z",
+  "type": "alerte",
+  "titre": "BRVM 16:00 : 1 alerte, 1 actu",
+  "message": "📈 Ecobank Transnational Incorporated TOGO +4,26 % à 49 F\n\nActualité :\n📰 Côte d'Ivoire : la gratuité du PEV, un levier décisif pour la vaccination infantile - Alwihda Info"
+ },
+ {
   "date": "2026-12-21T14:30:32.184Z",
   "type": "alerte",
   "titre": "BRVM 15:30 : 2 alertes, 3 actu",
