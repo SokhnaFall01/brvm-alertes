@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T13:38:12.257Z",
+  "type": "alerte",
+  "titre": "BRVM 14:38 : 2 alertes, pas d’actu",
+  "message": "📉 UNIWAX COTE D'IVOIRE -2,02 % à 1 700 F\n📉 CORIS BANK INTERNATIONAL BURKINA FASO -5,45 % à 26 000 F\n\n📰 Pas de nouvelle actualité depuis la dernière vérification."
+ },
+ {
   "date": "2026-12-21T13:00:48.184Z",
   "type": "alerte",
   "titre": "BRVM 14:00 : 2 alertes, 1 actu",
