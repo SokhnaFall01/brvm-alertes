@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T11:00:29.494Z",
+  "type": "alerte",
+  "titre": "BRVM 12:00 : 5 alertes, 4 actu",
+  "message": "📈 ORANGE COTE D'IVOIRE +3,54 % à 20 500 F\n📉 ECOBANK COTE D'IVOIRE -2,11 % à 13 700 F\n📉 VIVO ENERGY COTE D'IVOIRE -2,31 % à 1 900 F\n📉 ERIUM COTE D’IVOIRE -5,39 % à 1 405 F\n📉 SETAO COTE D'IVOIRE -6,98 % à 2 000 F\n\nActualité :\n📰 Les bourses de Casablanca, d’Abidjan et de Kigali s'associent autour d'un dispositif de double cotation - Financial Afrik\n📰 Davido, Quavo et Niska, têtes d’affiche du Mother Africa Festival 2026 - Mbote - Buzz\n📰 Côte d'Ivoire : Lancement à Grand-Bereby de l'opération « ESPADON » ( zéro noyade) pour la sécurisation des fêtes d'année - Koaci\n📰 [Analyse] El Niño menace de faire à nouveau grimper les prix du café et du chocolat - RetailDetail BE"
+ },
+ {
   "date": "2026-12-21T10:30:30.634Z",
   "type": "alerte",
   "titre": "BRVM 11:30 : 7 alertes, 4 actu",
