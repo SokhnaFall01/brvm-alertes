@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T14:00:34.847Z",
+  "type": "alerte",
+  "titre": "BRVM 15:00 : 1 alerte, 4 actu",
+  "message": "📉 SERVAIR ABIDJAN  COTE D'IVOIRE -3,68 % à 2 745 F\n\nActualité :\n📰 Côte d'Ivoire : Saisie de 113 balles de pagnes contrefaisants d'une valeur de 79 millions FCFA - Koaci\n📰 FIDAK 2026: L’Algérie appelle à bâtir un axe économique algéro-sénégalai - www.horizons.dz\n📰 Dakar Industries : Contre la carence en fer, Nestlé Sénégal mène la bataille jusque dans l'assiette - SeneNews\n📰 Thiès - Sargal Alioune Sarr : Le président de l’Alliance pour le Sénégal / Àndando Ngir Senegaal, dévoile six projets structurants pour transformer Thiès à l’horizon 2035 - DAKARACTU.COM"
+ },
+ {
   "date": "2026-12-21T13:38:12.257Z",
   "type": "alerte",
   "titre": "BRVM 14:38 : 2 alertes, pas d’actu",
