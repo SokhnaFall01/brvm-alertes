@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T12:30:38.473Z",
+  "type": "alerte",
+  "titre": "BRVM 13:30 : 2 alertes, 8 actu",
+  "message": "📉 SONATEL SENEGAL -2,50 % à 3 900 F\n📉 BERNABE COTE D'IVOIRE -4,23 % à 1 700 F\n\nActualité :\n📰 Présidentielle au Burundi: après le rejet de sa candidature, Agathon Rwasa engage un dernier recours - RFI\n📰 PDCI-RDA : Tidjane Thiam sort de son silence après l’annulation de son élection et remercie ses soutiens - Ivoirematin\n📰 Guinée : début des opérations de vote des premières élections sénatoriales - Maliweb\n📰 Stocks résiduels de cacao : 28 000 tonnes et un ultimatum échu - Afrique sur 7\n📰 Côte d’Ivoire : 1,42 milliard USD de la BADEA pour soutenir les investissements - Sika Finance\n📰 Côte d'Ivoire : 14 morts dans un accident de la route dans le sud-est du pays - Maliweb\n📰 FMI : Changement de programme pour les fonds destinés au Sénégal - SeneNews\n📰 Acwa confie à Kevin Kariuki ses projets africains dans l’énergie et l’eau - Bénin Web TV"
+ },
+ {
   "date": "2026-12-21T12:08:05.126Z",
   "type": "alerte",
   "titre": "BRVM 13:08 : 3 alertes, pas d’actu",
