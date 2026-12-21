@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-21T15:00:32.010Z",
+ "majLe": "2026-12-21T15:30:31.324Z",
  "source": "brvm.org",
  "perime": false,
  "indices": [
@@ -42,14 +42,14 @@
   {
    "symbole": "BRVMPR",
    "nom": "BRVM - PRESTIGE",
-   "dernier": 180.9,
-   "variation": 0.52
+   "dernier": 179.38,
+   "variation": -0.32
   },
   {
    "symbole": "BRVMPA",
    "nom": "BRVM - PRINCIPAL",
-   "dernier": 320.53,
-   "variation": -0.6
+   "dernier": 323.37,
+   "variation": 0.28
   },
   {
    "symbole": "BRVMSP",
@@ -66,14 +66,14 @@
   {
    "symbole": "BRVM30",
    "nom": "BRVM 30",
-   "dernier": 232.2,
-   "variation": 0.16
+   "dernier": 231.54,
+   "variation": -0.13
   },
   {
    "symbole": "BRVMC",
    "nom": "BRVM COMPOSITE",
-   "dernier": 477.65,
-   "variation": 0.16
+   "dernier": 476.55,
+   "variation": -0.07
   },
   {
    "symbole": "CAPIBRVM",

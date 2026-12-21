@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T15:30:35.798Z",
+  "type": "actualite",
+  "titre": "BRVM 16:30 : pas d’alerte de prix, 6 actu",
+  "message": "Actualité :\n📰 Côte d’Ivoire : l’ONG AMVEO renforce son engagement auprès des orphelins et des veuves à travers sa 9ᵉ Caravane du Père Noël - Abidjan.net News\n📰 Africa We YOUTH Impact 30/60 : 1 000 volontaires mobilisés dans 40 startups pour le développement de l’Afrique - Abidjan.net News\n📰 Sénégal : 3,1 milliards FCFA en soutien aux éleveurs - Africa24 TV\n📰 Côte d’Ivoire : les coopératives de cacao créent un comité de crise - beninwebtv.com\n📰 Mise à jour des prix de l'essence et du pétrole le 21 décembre: Augmentation simultanée - Laodong.vn\n📰 Le Brent se stabilise à plus de 90 dollars le baril - www.horizons.dz"
+ },
+ {
   "date": "2026-12-21T15:00:36.869Z",
   "type": "alerte",
   "titre": "BRVM 16:00 : 1 alerte, 1 actu",
