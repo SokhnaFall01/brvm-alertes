@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-22T13:30:38.293Z",
+  "type": "actualite",
+  "titre": "BRVM 14:30 : pas d’alerte de prix, 3 actu",
+  "message": "Actualité :\n📰 Retard, malaises... En Côte d'Ivoire, le concert de Tiakola vire au fiasco - www.cg-tv.com\n📰 Catherine Pollard : une femme à la tête de l’ONU, pour 2 mois - Afrique sur 7\n📰 Le FMI approuve le programme économique et financier du Sénégal : le Président de la République salue l'aboutissement d'un choix de vérité - La Vie Senegalaise"
+ },
+ {
   "date": "2026-12-22T13:01:55.143Z",
   "type": "alerte",
   "titre": "BRVM 14:01 : 1 alerte, 1 actu",
