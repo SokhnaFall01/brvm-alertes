@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-22T10:00:43.135Z",
+  "type": "actualite",
+  "titre": "BRVM 11:00 : pas d’alerte de prix, 4 actu",
+  "message": "Actualité :\n📰 Aéroport d’Abidjan : le Parc des expositions, un beau projet au mauvais endroit - - Connectionivoirienne\n📰 Sénégal : le FMI approuve un nouveau programme de crédit d’environ 2,1 milliards de dollars - Africaguinee.com\n📰 Programme économique avec le FMI : Diomaye Faye annonce des mesures sociales et économiques - Senego.com\n📰 Sénégal : Le FMI approuve près de 2 milliards de dollars et débloque 365,6 millions dans l’immédiat - Linfodrome"
+ },
+ {
   "date": "2026-12-22T09:30:29.013Z",
   "type": "actualite",
   "titre": "BRVM 10:30 : pas d’alerte de prix, 5 actu",
