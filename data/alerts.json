@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-22T14:30:43.957Z",
+  "type": "alerte",
+  "titre": "BRVM 15:30 : 2 alertes, 1 actu",
+  "message": "📈 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE +5,39 % à 2 250 F\n📈 SERVAIR ABIDJAN  COTE D'IVOIRE +2,68 % à 2 875 F\n\nActualité :\n📰 Sénégal-FMI : Le ministre de l’économie, des Finances et du plan tient une conférence de presse ce mardi - DAKARACTU.COM"
+ },
+ {
   "date": "2026-12-22T14:00:39.203Z",
   "type": "alerte",
   "titre": "BRVM 15:00 : 3 alertes, 3 actu",
