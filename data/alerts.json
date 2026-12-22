@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-22T12:00:38.079Z",
+  "type": "alerte",
+  "titre": "BRVM 13:00 : 5 alertes, 4 actu",
+  "message": "📈 SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE +2,78 % à 7 200 F\n📈 LOTERIE NATIONALE DU BENIN +2,71 % à 3 600 F\n📉 NESTLE COTE D'IVOIRE -2,19 % à 11 150 F\n📉 CORIS BANK INTERNATIONAL BURKINA FASO -3,45 % à 26 550 F\n📉 FILTISAC COTE D'IVOIRE -7,14 % à 1 365 F\n\nActualité :\n📰 Shana Mendes (Miss France 2027) : Ce conseil de Maëva Coucke sur le jury qui a pu l'aider à gagner l'élection - Télé-Loisirs\n📰 Côte d’Ivoire : Adama Kamara fait de l’emploi des jeunes un rempart contre l’insécurité - Ivoirematin\n📰 Dette publique : après le feu vert du FMI, le Sénégal doit encore négocier un allégement de 6,55 milliards de dollars - Xalima\n📰 Après le FMI, « sortir des discours » et des querelles politiciennes, selon Pape Alé Niang - Ndarinfo"
+ },
+ {
   "date": "2026-12-22T11:30:35.728Z",
   "type": "alerte",
   "titre": "BRVM 12:30 : 4 alertes, 6 actu",
