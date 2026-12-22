@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-22T11:00:38.247Z",
+  "type": "alerte",
+  "titre": "BRVM 12:00 : 7 alertes, 7 actu",
+  "message": "📈 ORANGE COTE D'IVOIRE +4,01 % à 20 490 F\n📈 ECOBANK COTE D'IVOIRE +2,90 % à 14 200 F\n📉 BERNABE COTE D'IVOIRE -2,58 % à 1 700 F\n📉 FILTISAC COTE D'IVOIRE -2,72 % à 1 430 F\n📉 NEI-CEDA COTE D'IVOIRE -2,95 % à 1 645 F\n📉 SODE COTE D'IVOIRE -5,31 % à 10 605 F\n📉 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE -5,85 % à 2 010 F\n\nActualité :\n📰 BRVM : Orange Côte d’Ivoire affiche une performance de plus de 100 % depuis son introduction en Bourse - RTI info\n📰 Côte d’Ivoire : Téné Birahima Ouattara fixe les priorités de la Défense pour 2027 - Abidjan.net News\n📰 La Tunisie à l’honneur en France: un officier de la douane major d’une promotion internationale - La Presse de Tunisie\n📰 Côte d'Ivoire : Le Viet Nam explore les opportunités d'investissement ivoiriennes - Abidjan.net News\n📰 Côte d’Ivoire : 113 balles de pagnes contrefaisants d’une valeur de 79 millions FCFA saisies à Grand-Bassam - Ivoirematin\n📰 113 balles de pagnes contrefaisants d’une valeur de plus de 79 millions F CFA saisies au péage de Grand-Bassam - Lavenir.ci\n📰 Les prix du pétrole ont légèrement baissé suite à l'augmentation de l'offre en provenance du Moyen-Orient. - Vietnam.vn"
+ },
+ {
   "date": "2026-12-22T10:30:25.899Z",
   "type": "alerte",
   "titre": "BRVM 11:30 : 4 alertes, 5 actu",
