@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-22T14:00:39.203Z",
+  "type": "alerte",
+  "titre": "BRVM 15:00 : 3 alertes, 3 actu",
+  "message": "📈 UNILEVER COTE D'IVOIRE +7,50 % à 44 745 F\n📈 ECOBANK COTE D'IVOIRE +4,96 % à 14 485 F\n🚧 UNILEVER COTE D'IVOIRE bloquée au plafond (+7,50 %)\n\nActualité :\n📰 Sécurité routière en Côte d’Ivoire: Le ministère des Transports renforce les contrôles pour des fêtes de fin d’année sans accident - afrik soir\n📰 Tout savoir sur l’accord de 2 milliards de dollars du FMI pour le Sénégal - La Vie Senegalaise\n📰 Le pétrole monte après des attaques au large de l’Irak et des Emirats arabes unis - agefi.com"
+ },
+ {
   "date": "2026-12-22T13:30:38.293Z",
   "type": "actualite",
   "titre": "BRVM 14:30 : pas d’alerte de prix, 3 actu",
