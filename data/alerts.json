@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-22T10:30:25.899Z",
+  "type": "alerte",
+  "titre": "BRVM 11:30 : 4 alertes, 5 actu",
+  "message": "📈 BANK OF AFRICA MALI +2,83 % à 5 450 F\n📈 SUCRIVOIRE COTE D'IVOIRE +2,31 % à 1 330 F\n📉 ORAGROUP TOGO -4,58 % à 2 500 F\n📉 SETAO COTE D'IVOIRE -6,98 % à 2 000 F\n\nActualité :\n📰 Côte d’Ivoire-AIP/ Inter/ Le Conseil de sécurité de l’ONU recommande Catherine Pollard au poste de secrétaire générale par intérim - AIP - Agence Ivoirienne de Presse - AIP - Agence Ivoirienne de Presse\n📰 Côte d’Ivoire-AIP/Bouna : un concours de beauté au service de la cohésion sociale et de la protection de l’environnement - AIP - Agence Ivoirienne de Presse - AIP - Agence Ivoirienne de Presse\n📰 Sénégal : le FMI approuve un programme de 2 milliards - Afrimag\n📰 Bourses de sécurité familiale, dette intérieure et investissements : Bassirou Diomaye Faye rassure les Sénégalais après l’aide accordée par le FMI - APS - Agence de Presse Sénégalaise\n📰 Accord Sénégal-FMI : Idrissa Seck salue une étape importante vers la relance de l’économie - SANSLIMITESN.COM"
+ },
+ {
   "date": "2026-12-22T10:00:43.135Z",
   "type": "actualite",
   "titre": "BRVM 11:00 : pas d’alerte de prix, 4 actu",
