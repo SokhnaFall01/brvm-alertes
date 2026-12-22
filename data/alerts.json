@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-22T15:30:32.629Z",
+  "type": "actualite",
+  "titre": "BRVM 16:30 : pas d’alerte de prix, 2 actu",
+  "message": "Actualité :\n📰 Dette publique : les titres souverains pèsent deux fois les fonds propres des banques sénégalaises, le crédit au secteur privé en question - DAKARACTU.COM\n📰 Côte d’Ivoire-AIP/Fêtes de fin d’année : l’AMUGA renforce son dispositif de régulation du trafic avec 133 agents - AIP - Agence Ivoirienne de Presse"
+ },
+ {
   "date": "2026-12-22T15:00:38.915Z",
   "type": "alerte",
   "titre": "BRVM 16:00 : 1 alerte, 7 actu",
