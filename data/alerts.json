@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-22T12:30:41.237Z",
+  "type": "alerte",
+  "titre": "BRVM 13:30 : 6 alertes, 2 actu",
+  "message": "📉 CIE COTE D'IVOIRE -2,00 % à 3 920 F\n📉 Ecobank Transnational Incorporated TOGO -2,04 % à 48 F\n📉 BICI COTE D'IVOIRE -2,31 % à 27 500 F\n📉 UNIWAX COTE D'IVOIRE -4,71 % à 1 620 F\n📉 FILTISAC COTE D'IVOIRE -4,76 % à 1 400 F\n📉 TRACTAFRIC MOTORS COTE D'IVOIRE -7,39 % à 3 385 F\n\nActualité :\n📰 Accord Sénégal–FMI : la sortie au vitriol de Guy Marius Sagna - Seneweb\n📰 Mise à jour des prix de l'essence et du pétrole le 22 décembre: Forte fluctuation - Laodong.vn"
+ },
+ {
   "date": "2026-12-22T12:00:38.079Z",
   "type": "alerte",
   "titre": "BRVM 13:00 : 5 alertes, 4 actu",
