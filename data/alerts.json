@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-23T12:30:36.305Z",
+  "type": "alerte",
+  "titre": "BRVM 13:30 : 3 alertes, 4 actu",
+  "message": "📈 VIVO ENERGY COTE D'IVOIRE +2,37 % à 1 945 F\n📉 SODE COTE D'IVOIRE -7,50 % à 10 360 F\n🚧 SODE COTE D'IVOIRE bloquée au plancher (-7,50 %)\n\nActualité :\n📰 Présidentielle 2027: calendrier et mode d’emploi - RFI\n📰 Code électoral en Côte d’Ivoire : Affi N’Guessan, Simone Gbagbo et Assalé Tiémoko dénoncent un « passage en force » du gouvernement - Ivoirematin\n📰 Révision constitutionnelle en Côte d’Ivoire : Assalé Tiemoko soupçonne le RHDP de vouloir contourner les règles démocratiques - Ivoirematin\n📰 Téléphone au volant : le chauffeur CTE déféré, la compagnie visée - Afrique sur 7"
+ },
+ {
   "date": "2026-12-23T12:00:41.720Z",
   "type": "alerte",
   "titre": "BRVM 13:00 : 6 alertes, 7 actu",
