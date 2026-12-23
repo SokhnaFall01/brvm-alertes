@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-23T11:00:33.612Z",
+  "type": "alerte",
+  "titre": "BRVM 12:00 : 5 alertes, 2 actu",
+  "message": "📈 BERNABE COTE D'IVOIRE +4,12 % à 1 770 F\n📈 SETAO COTE D'IVOIRE +2,56 % à 2 200 F\n📈 BICI COTE D'IVOIRE +2,35 % à 28 145 F\n📉 LOTERIE NATIONALE DU BENIN -2,78 % à 3 500 F\n📉 ORAGROUP TOGO -3,08 % à 2 520 F\n\nActualité :\n📰 Sénégal-FMI : révélations sur les conditions de l’accord - Seneweb\n📰 Les prix du pétrole ont chuté de plus d'un dollar suite aux déclarations du président américain sur l'Iran. - Vietnam.vn"
+ },
+ {
   "date": "2026-12-23T10:30:34.848Z",
   "type": "alerte",
   "titre": "BRVM 11:30 : 8 alertes, 4 actu",

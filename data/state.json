@@ -7,7 +7,12 @@
   "ONTBF": -3.53,
   "SCRC": 2.38,
   "SDSC": -5.95,
-  "SGBC": -4.83
+  "SGBC": -4.83,
+  "BICC": 2.35,
+  "BNBC": 4.12,
+  "LNBB": -2.78,
+  "ORGT": -3.08,
+  "STAC": 2.56
  },
  "plafonds": {},
  "volumes": {},
@@ -22,8 +27,6 @@
  },
  "dividendesVus": [],
  "actuVues": [
-  "défense et sécurité : la côte d’ivoire et l’union européenne veulent renforcer l",
-  "ski: lars rösti remporte le super-g de zinal - blick",
   "l’ia facilite le développement des armes biologiques, avertit l’onu - blick",
   "l’inflation annuelle ralentit à 2% avec la baisse des cours du pétrole - virgule",
   "le brent atteint 92,42 dollars - www.horizons.dz",
@@ -521,7 +524,9 @@
   "nsia banque côte d'ivoire (nsbc) — brvm - dabafinance",
   "la brvm célèbre ses 30 ans et s’allie à casablanca et kigali pour financer l’ind",
   "côte d’ivoire – présidentielle : est-il plus difficile d’être candidat à la dépu",
-  "les prix du pétrole ont inversé la tendance et ont chuté après de nouveaux signa"
+  "les prix du pétrole ont inversé la tendance et ont chuté après de nouveaux signa",
+  "sénégal-fmi : révélations sur les conditions de l’accord - seneweb",
+  "les prix du pétrole ont chuté de plus d'un dollar suite aux déclarations du prés"
  ],
  "rendements": {},
  "empreinteCloture": "ABJC:2550:0:354|BBGC:8290:-1.31:2248|BICB:7600:-1.3:2737|BICC:30000:-2.9:83|BNBC:1760:-6.38:351|BOAB:8280:-2.59:1938|BOABF:7700:-1.28:3310|BOAC:11650:-0.09:2370|BOAM:5390:-2.71:3028|BOAN:4440:0.91:2884|BOAS:8000:1.27:3389|CABC:2500:-0.79:2201|CBIBF:30000:0.32:690|CFAC:1250:4.6:558|CIEC:4505:-3.12:5487|ECOC:13700:0:3729|ETIT:49:-2:546386|FTSC:1500:4.9:1857|LNBB:3795:-0.13:186|NEIC:1600:0:443|NSBC:16700:1.06:1200|NTLC:12500:0:410|ONTBF:2885:0.17:2166|ORAC:19600:1.29:1079|ORGT:2665:7.46:2969|PALC:7500:1.35:453|PRSC:3945:3.82:226|SAFC:3445:-2.96:1912|SCRC:1350:-2.88:6431|SDCC:10395:-0.53:433|SDSC:2350:-4.08:5859|SEMC:1495:0:0|SGBC:37075:-0.79:3020|SHEC:1990:-0.5:539|SIBC:7500:-0.66:3440|SICC:8400:0:0|SIVC:1500:0.67:627|SLBC:36525:-2.86:524|SMBC:18000:2.86:352|SNTS:4000:-2.44:73053|SOGC:7355:0.07:841|SPHC:7650:-1.54:859|STAC:2150:-2.27:5501|STBC:20800:1.46:3856|TTLC:2850:-1.72:1897|TTLS:3550:0:28658|UNLC:43000:7.5:6|UNXC:1830:-0.81:979"
