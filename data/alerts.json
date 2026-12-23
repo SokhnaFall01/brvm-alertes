@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-23T15:30:39.146Z",
+  "type": "actualite",
+  "titre": "BRVM 16:30 : pas d’alerte de prix, 3 actu",
+  "message": "Actualité :\n📰 France: les deux tours de l'élection présidentielle avancés aux 11 et 25 avril 2027 - RFI\n📰 Mise en place du nouvel organe électoral : Le porte-parole du PDCI dénonce un « forcing » du pouvoir - Linfodrome\n📰 Côte d’Ivoire-AIP/Les transporteurs appelés au respect des règles de sécurité routière à Touba - AIP - Agence Ivoirienne de Presse"
+ },
+ {
   "date": "2026-12-23T15:00:40.212Z",
   "type": "alerte",
   "titre": "BRVM 16:00 : 1 alerte, 7 actu",
