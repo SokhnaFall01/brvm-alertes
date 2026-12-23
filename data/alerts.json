@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-23T15:00:40.212Z",
+  "type": "alerte",
+  "titre": "BRVM 16:00 : 1 alerte, 7 actu",
+  "message": "📈 SOGB COTE D'IVOIRE +3,38 % à 7 800 F\n\nActualité :\n📰 Côte d'Ivoire/ Annulation judiciaire de l'élection de Tidjane Thiam à la tête du PDCI-RDA : nous avons des arguments pour faire appel '' (Porte-parole PDCI). - Abidjan.net News\n📰 Côte d’Ivoire : des groupements de partis politiques rejettent la nouvelle réforme du Code électoral - Abidjan.net News\n📰 Côte d’Ivoire-AIP / Le conseil national de transfusion sanguine se dote d’un nouveau siège pour renforcer la sécurité transfusionnelle - AIP - Agence Ivoirienne de Presse - AIP - Agence Ivoirienne de Presse\n📰 France: Laurent Nuñez demande aux préfets de renforcer la sécurité pendant les fêtes - RFI\n📰 BIDC : nouveaux financements en appui à l’énergie, à l’agro-industrie et au privé ouest-africain - AGENCE ECOFIN\n📰 AES : à Ouagadougou, l'heure du bilan et des résultats - https://malijet.com/\n📰 'Tout le monde était surpris' : Florent Pagny débarque sans prévenir aux vœux du maire d’un petit village de Côte-d’Or - Head Topics"
+ },
+ {
   "date": "2026-12-23T14:30:50.277Z",
   "type": "alerte",
   "titre": "BRVM 15:30 : 2 alertes, 1 actu",
