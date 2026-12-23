@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-23T10:00:31.973Z",
+  "type": "actualite",
+  "titre": "BRVM 11:00 : pas d’alerte de prix, pas d’actu",
+  "message": "📰 Pas de nouvelle actualité depuis la dernière vérification."
+ },
+ {
   "date": "2026-12-23T09:30:33.171Z",
   "type": "actualite",
   "titre": "BRVM 10:30 : pas d’alerte de prix, 3 actu",
