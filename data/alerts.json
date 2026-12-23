@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-23T14:00:39.988Z",
+  "type": "alerte",
+  "titre": "BRVM 15:00 : 1 alerte, 4 actu",
+  "message": "📉 BANK OF AFRICA NIGER -4,22 % à 4 200 F\n\nActualité :\n📰 Côte d’Ivoire : les coulisses de l’arrestation de Michel Moumouni Bictogo pour orpaillage illégal - Jeune Afrique\n📰 Sénégal - FMI : un nouveau cap pour la souveraineté économique et la relance du développement (Massamba Diop) - DAKARACTU.COM\n📰 Chocolat en Bourse : croquer dans le secteur ou garder ses distances ? - Testachats\n📰 Trump n'envisage pas encore de nouvelle attaque contre l'Iran, les prix mondiaux du pétrole baissent - IDNFinancials"
+ },
+ {
   "date": "2026-12-23T13:30:40.294Z",
   "type": "alerte",
   "titre": "BRVM 14:30 : 1 alerte, 5 actu",
