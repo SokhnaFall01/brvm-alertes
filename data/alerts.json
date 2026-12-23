@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-23T14:30:50.277Z",
+  "type": "alerte",
+  "titre": "BRVM 15:30 : 2 alertes, 1 actu",
+  "message": "📈 ERIUM COTE D’IVOIRE +6,79 % à 1 495 F\n📈 ONATEL BURKINA FASO +3,53 % à 2 790 F\n\nActualité :\n📰 Football : Yacine Idriss Diallo distingué par le Congrès américain - Abidjan.net News"
+ },
+ {
   "date": "2026-12-23T14:00:39.988Z",
   "type": "alerte",
   "titre": "BRVM 15:00 : 1 alerte, 4 actu",
