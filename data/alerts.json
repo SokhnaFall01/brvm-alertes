@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-23T13:30:40.294Z",
+  "type": "alerte",
+  "titre": "BRVM 14:30 : 1 alerte, 5 actu",
+  "message": "📉 ONATEL BURKINA FASO -2,97 % à 2 615 F\n\nActualité :\n📰 Côte d’Ivoire-AIP /Le CNDH sensibilise aux droits de l’Homme en prélude aux élections locales de 2028 - AIP - Agence Ivoirienne de Presse\n📰 PPEF – Affaire « Dally Arthur and Co » : GTBank à l’épreuve des questions du tribunal, prochaine audience le 6 janvier - Connectionivoirienne\n📰 Côte d'Ivoire: les agents de sécurité privés dénoncent la précarité de leurs conditions de travail - RFI\n📰 Sécurité routière : la directrice générale du FER veut voir la Côte d’Ivoire au complet en 2027 - Connectionivoirienne\n📰 Sénégal : le Groupe de la Banque africaine de développement accorde un prêt de 300 millions d’euros pour soutenir l’énergie et l’agriculture - African Development Bank Group"
+ },
+ {
   "date": "2026-12-23T13:02:11.196Z",
   "type": "alerte",
   "titre": "BRVM 14:02 : 1 alerte, 2 actu",
