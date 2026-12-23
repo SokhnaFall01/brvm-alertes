@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-23T11:30:42.568Z",
+  "type": "alerte",
+  "titre": "BRVM 12:30 : 3 alertes, 1 actu",
+  "message": "🎯 Société Générale CI passe au-dessus de ton seuil de 35 500 F : 36 605 F (-1,45 %)\n📉 NEI-CEDA COTE D'IVOIRE -6,25 % à 1 500 F\n📉 TRACTAFRIC MOTORS COTE D'IVOIRE -7,36 % à 3 335 F\n\nActualité :\n📰 La BRVM et la Bourse du Rwanda (RSE) signent un protocole d'accord pour développer la finance durable et rapprocher leurs marchés - Koaci"
+ },
+ {
   "date": "2026-12-23T11:00:33.612Z",
   "type": "alerte",
   "titre": "BRVM 12:00 : 5 alertes, 2 actu",
