@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T10:00:42.654Z",
+  "type": "alerte",
+  "titre": "BRVM 11:00 : 12 alertes, 3 actu",
+  "message": "🎯 Société Générale CI passe en dessous de ton seuil de 35 500 F : 35 350 F (-4,20 %)\n📈 ERIUM COTE D’IVOIRE +3,01 % à 1 540 F\n📈 SOLIBRA COTE D'IVOIRE +2,05 % à 39 800 F\n📉 SITAB COTE D'IVOIRE -2,20 % à 20 000 F\n📉 CORIS BANK INTERNATIONAL BURKINA FASO -2,57 % à 26 305 F\n📉 SOGB COTE D'IVOIRE -2,82 % à 7 580 F\n📉 BICI COTE D'IVOIRE -3,29 % à 26 625 F\n📉 SOCIETE GENERALE COTE D'IVOIRE -4,20 % à 35 350 F\n📉 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE -4,23 % à 2 150 F\n📉 ORAGROUP TOGO -4,56 % à 2 405 F\n📉 ECOBANK COTE D'IVOIRE -4,78 % à 13 750 F\n📉 SUCRIVOIRE COTE D'IVOIRE -7,31 % à 1 205 F\n\nActualité :\n📰 [Vidéo] BRVM : 30 ans et 32 208 milliards FCFA de capitalisation - Financial Afrik\n📰 Pétrole : le Brent à 90,65 dollars le baril - الإذاعة الجزائرية |\n📰 Le prix du pétrole brut Brent est tombé sous la barre des 90 dollars le baril. - Vietnam.vn"
+ },
+ {
   "date": "2026-12-24T09:30:38.265Z",
   "type": "actualite",
   "titre": "BRVM 10:30 : pas d’alerte de prix, 5 actu",
