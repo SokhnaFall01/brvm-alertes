@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T14:30:33.718Z",
+  "type": "actualite",
+  "titre": "BRVM 15:30 : pas d’alerte de prix, 3 actu",
+  "message": "Actualité :\n📰 Diomaye Faye à Abidjan : le merci à Ouattara après le FMI - Afrique sur 7\n📰 En classe! La récréation est terminée, le Sénégal doit se remettre au travail ! - Leral.net - Sénégal\n📰 Programme du FMI : L’Association Professionnelle des Banques et Établissements Financiers du Sénégal se prononce - Seneweb"
+ },
+ {
   "date": "2026-12-24T14:00:38.111Z",
   "type": "actualite",
   "titre": "BRVM 15:00 : pas d’alerte de prix, pas d’actu",
