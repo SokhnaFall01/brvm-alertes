@@ -2,15 +2,15 @@
  "jour": "2026-12-24",
  "mouvements": {
   "BICC": 2.23,
-  "CBIBF": -2.57,
+  "CBIBF": -7.41,
   "ECOC": -4.78,
   "ORGT": 3.17,
   "SCRC": -7.31,
   "SDSC": 6.68,
   "SGBC": -4.2,
   "SIVC": 3.01,
-  "SLBC": 2.05,
-  "SOGC": -2.82,
+  "SLBC": -3.85,
+  "SOGC": 2.56,
   "STBC": -2.2,
   "BNBC": -6.59,
   "BOAM": -2.22,
@@ -21,9 +21,13 @@
   "BOAN": 2.51,
   "NEIC": 6.67,
   "STAC": 5,
-  "TTLC": 5.95
+  "TTLC": 5.95,
+  "ETIT": 2.04,
+  "SMBC": -2.58
  },
- "plafonds": {},
+ "plafonds": {
+  "CBIBF": true
+ },
  "volumes": {},
  "retardSignale": false,
  "repriseSignalee": false,

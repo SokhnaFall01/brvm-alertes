@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T12:00:37.436Z",
+  "type": "alerte",
+  "titre": "BRVM 13:00 : 6 alertes, pas d’actu",
+  "message": "📈 SOGB COTE D'IVOIRE +2,56 % à 8 000 F\n📈 Ecobank Transnational Incorporated TOGO +2,04 % à 50 F\n📉 SMB COTE D'IVOIRE -2,58 % à 17 000 F\n📉 SOLIBRA COTE D'IVOIRE -3,85 % à 37 500 F\n📉 CORIS BANK INTERNATIONAL BURKINA FASO -7,41 % à 25 000 F\n🚧 CORIS BANK INTERNATIONAL BURKINA FASO bloquée au plancher (-7,41 %)\n\n📰 Pas de nouvelle actualité depuis la dernière vérification."
+ },
+ {
   "date": "2026-12-24T11:30:38.279Z",
   "type": "alerte",
   "titre": "BRVM 12:30 : 7 alertes, 2 actu",
