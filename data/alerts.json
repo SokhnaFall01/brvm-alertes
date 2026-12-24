@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T11:00:39.677Z",
+  "type": "alerte",
+  "titre": "BRVM 12:00 : 7 alertes, 3 actu",
+  "message": "📈 SODE COTE D'IVOIRE +6,18 % à 11 000 F\n📈 CIE COTE D'IVOIRE +5,01 % à 4 195 F\n📈 SICABLE COTE D'IVOIRE +4,83 % à 2 495 F\n📈 ORAGROUP TOGO +3,17 % à 2 600 F\n📉 BANK OF AFRICA MALI -2,22 % à 5 280 F\n📉 VIVO ENERGY COTE D'IVOIRE -5,26 % à 1 800 F\n📉 BERNABE COTE D'IVOIRE -6,59 % à 1 700 F\n\nActualité :\n📰 Setao Côte d'Ivoire (STAC) — BRVM - Dabafinance\n📰 Réforme électorale en Côte d’Ivoire : Le CDV applaudit le gouvernement et réaffirme sa position - afrik soir\n📰 Le pétrole au ralenti, le gazole américain à la pompe sous 5 dollars - Prix du baril"
+ },
+ {
   "date": "2026-12-24T10:30:35.719Z",
   "type": "alerte",
   "titre": "BRVM 11:30 : 2 alertes, 2 actu",
