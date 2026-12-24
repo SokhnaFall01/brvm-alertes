@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T10:30:35.719Z",
+  "type": "alerte",
+  "titre": "BRVM 11:30 : 2 alertes, 2 actu",
+  "message": "🎯 Société Générale CI passe au-dessus de ton seuil de 35 500 F : 37 000 F (+0,27 %)\n📈 BICI COTE D'IVOIRE +2,23 % à 28 145 F\n\nActualité :\n📰 Festival Mother Africa, conerts de Fally Ipupa et Himra : Ce qu’a dit le ministre Mamadou Touré aux organisateurs - Lavenir.ci\n📰 Pétrole : Le Brent à 90,65 dollars le baril - La patrie news"
+ },
+ {
   "date": "2026-12-24T10:00:42.654Z",
   "type": "alerte",
   "titre": "BRVM 11:00 : 12 alertes, 3 actu",
