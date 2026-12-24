@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T11:30:38.279Z",
+  "type": "alerte",
+  "titre": "BRVM 12:30 : 7 alertes, 2 actu",
+  "message": "🎯 Société Générale CI passe en dessous de ton seuil de 35 500 F : 35 350 F (-4,20 %)\n📈 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE +6,68 % à 2 395 F\n📈 NEI-CEDA COTE D'IVOIRE +6,67 % à 1 600 F\n📈 TOTALENERGIES MARKETING COTE D'IVOIRE +5,95 % à 2 940 F\n📈 SETAO COTE D'IVOIRE +5,00 % à 2 310 F\n📈 BANK OF AFRICA NIGER +2,51 % à 4 495 F\n📉 VIVO ENERGY COTE D'IVOIRE -2,63 % à 1 850 F\n\nActualité :\n📰 Togo : le ministère de la Sécurité met en garde contre un faux site de paiement des amendes - L-FRII\n📰 Le pétrole au ralenti, le gazole passe sous les 5 dollars le gallon aux Etats-Unis - agefi.com"
+ },
+ {
   "date": "2026-12-24T11:00:39.677Z",
   "type": "alerte",
   "titre": "BRVM 12:00 : 7 alertes, 3 actu",
