@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T12:30:34.922Z",
+  "type": "actualite",
+  "titre": "BRVM 13:30 : pas d’alerte de prix, 3 actu",
+  "message": "Actualité :\n📰 Citoyenneté et sécurité : La LINECI gradue sa première promotion de 40 « Nouveaux bâtisseurs » - Linfodrome\n📰 Secteur du transport : Ce qui va changer pour Yango et les autres VTC au Sénégal - SeneNews\n📰 Le Brent stable à 90,80 dollars, les pétroliers toujours ciblés - Prix du baril"
+ },
+ {
   "date": "2026-12-25T12:00:37.957Z",
   "type": "actualite",
   "titre": "BRVM 13:00 : pas d’alerte de prix, 3 actu",
