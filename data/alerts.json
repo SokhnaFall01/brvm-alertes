@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T09:30:34.727Z",
+  "type": "alerte",
+  "titre": "BRVM 10:30 : 20 alertes, pas d’actu",
+  "message": "📈 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE +6,90 % à 2 400 F\n📈 NEI-CEDA COTE D'IVOIRE +6,67 % à 1 600 F\n📈 SODE COTE D'IVOIRE +6,18 % à 11 000 F\n📈 TOTALENERGIES MARKETING COTE D'IVOIRE +6,13 % à 2 945 F\n📈 SETAO COTE D'IVOIRE +5,00 % à 2 310 F\n📈 SICABLE COTE D'IVOIRE +4,83 % à 2 495 F\n📈 CIE COTE D'IVOIRE +4,76 % à 4 185 F\n📈 ORAGROUP TOGO +3,17 % à 2 600 F\n📈 BANK OF AFRICA NIGER +2,62 % à 4 500 F\n📈 SOGB COTE D'IVOIRE +2,56 % à 8 000 F\n📈 Ecobank Transnational Incorporated TOGO +2,04 % à 50 F\n📉 SITAB COTE D'IVOIRE -2,20 % à 20 000 F\n📉 SMB COTE D'IVOIRE -2,58 % à 17 000 F\n📉 VIVO ENERGY COTE D'IVOIRE -2,63 % à 1 850 F\n📉 SOLIBRA COTE D'IVOIRE -3,85 % à 37 500 F\n📉 SOCIETE GENERALE COTE D'IVOIRE -4,20 % à 35 350 F\n📉 ECOBANK COTE D'IVOIRE -5,12 % à 13 700 F\n📉 SUCRIVOIRE COTE D'IVOIRE -7,31 % à 1 205 F\n📉 CORIS BANK INTERNATIONAL BURKINA FASO -7,41 % à 25 000 F\n🚧 CORIS BANK INTERNATIONAL BURKINA FASO bloquée au plancher (-7,41 %)\n\n📰 Pas de nouvelle actualité depuis la dernière vérification."
+ },
+ {
   "date": "2026-12-25T09:00:39.181Z",
   "type": "actualite",
   "titre": "BRVM 10:00 : pas d’alerte de prix, 8 actu",
