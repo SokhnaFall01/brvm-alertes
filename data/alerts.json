@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T10:00:31.423Z",
+  "type": "actualite",
+  "titre": "BRVM 11:00 : pas d’alerte de prix, 1 actu",
+  "message": "Actualité :\n📰 Filets sociaux adaptatifs : la Banque mondiale accorde 55,3 milliards de FCFA au Sénégal - Howl.link"
+ },
+ {
   "date": "2026-12-25T09:30:34.727Z",
   "type": "alerte",
   "titre": "BRVM 10:30 : 20 alertes, pas d’actu",
