@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T14:00:37.048Z",
+  "type": "actualite",
+  "titre": "BRVM 15:00 : pas d’alerte de prix, 2 actu",
+  "message": "Actualité :\n📰 Côte d’Ivoire: les activités du PDCI-RDA provisoirement suspendues par la justice - RFI\n📰 Pétrole: le Brent stable au-dessus des 90 dollars - L'Expression"
+ },
+ {
   "date": "2026-12-25T13:30:37.547Z",
   "type": "actualite",
   "titre": "BRVM 14:30 : pas d’alerte de prix, 2 actu",
