@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-28T09:30:27.867Z",
+  "type": "actualite",
+  "titre": "BRVM 10:30 : pas d’alerte de prix, 3 actu",
+  "message": "Actualité :\n📰 Afrique: Revue de presse de l'Afrique Francophone du 28 décembre 2026 - allAfrica.fr\n📰 Cyberattaque à la BOAD : les banques africaines peuvent-elles encore garantir la sécurité de leurs données financières - Industrie du Maroc\n📰 Les anticipations de négociations entre les États-Unis et l'Iran exercent une pression à la baisse sur les prix du pétrole brut Brent. - Vietnam.vn"
+ },
+ {
   "date": "2026-12-28T09:00:30.553Z",
   "type": "actualite",
   "titre": "BRVM 10:00 : pas d’alerte de prix, 8 actu",
