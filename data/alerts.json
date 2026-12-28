@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-28T13:30:32.826Z",
+  "type": "alerte",
+  "titre": "BRVM 14:30 : 1 alerte, 8 actu",
+  "message": "📉 TOTALENERGIES MARKETING COTE D'IVOIRE -7,13 % à 2 735 F\n\nActualité :\n📰 Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens - Le Monde.fr\n📰 Après la cyberattaque de la BOAD, vos données bancaires sont-elles vraiment protégées ? - La Nouvelle Tribune\n📰 Côte d’Ivoire-AIP/Inter/ Donald Trump annonce des frappes américaines contre une installation militaire à Cuba - AIP - Agence Ivoirienne de Presse\n📰 Côte d’Ivoire : Une entreprise consacre une journée à la célébration de ses employés - Linfodrome\n📰 Attaque de Boko Haram au Tchad : Déby, le Niger et l'AES - Afrique sur 7\n📰 Code général des impôts au Sénégal : le projet retourne en commission des finances - Dakarmidi\n📰 La Une Des Journaux – Lundi 28 Décembre 2026 (Avec Ma Revue De Presse) - Dakarmidi\n📰 Ligue 1 sénégalaise : trois points d’avance pour le Jaraaf, le Casa Sports se relance - Dakarmidi"
+ },
+ {
   "date": "2026-12-28T13:00:37.436Z",
   "type": "alerte",
   "titre": "BRVM 14:00 : 3 alertes, 8 actu",
