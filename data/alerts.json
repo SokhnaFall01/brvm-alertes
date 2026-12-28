@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-28T14:00:40.218Z",
+  "type": "alerte",
+  "titre": "BRVM 15:00 : 5 alertes, 4 actu",
+  "message": "📈 ECOBANK COTE D'IVOIRE +5,80 % à 14 495 F\n📈 LOTERIE NATIONALE DU BENIN +4,40 % à 3 800 F\n📈 NEI-CEDA COTE D'IVOIRE +3,12 % à 1 650 F\n📈 BANK OF AFRICA NIGER +2,22 % à 4 600 F\n📉 TOTALENERGIES MARKETING COTE D'IVOIRE -2,55 % à 2 870 F\n\nActualité :\n📰 Côte d'Ivoire : 1377 décès enregistrés par les pompiers de janvier à novembre 2026 ( Officiel) - Abidjan.net News\n📰 Le PAM recrute un(e) Expert(e) en protection sociale (CST II) à N'Djamena, Tchad - 28 Décembre - yutina.com\n📰 Code des impôts : Moustapha Tall met en garde contre une pression fiscale sur les petits commerçants - Senego.com\n📰 Tabac, jeux de hasard, foncier, boutiquiers… : les réponses de Cheikh Diba aux inquiétudes des députés - Seneweb"
+ },
+ {
   "date": "2026-12-28T13:30:32.826Z",
   "type": "alerte",
   "titre": "BRVM 14:30 : 1 alerte, 8 actu",
