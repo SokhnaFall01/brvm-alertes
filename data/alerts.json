@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-28T11:30:35.788Z",
+  "type": "alerte",
+  "titre": "BRVM 12:30 : 3 alertes, 3 actu",
+  "message": "📉 CIE COTE D'IVOIRE -2,03 % à 4 100 F\n📉 TOTALENERGIES MARKETING COTE D'IVOIRE -4,24 % à 2 820 F\n📉 ONATEL BURKINA FASO -7,35 % à 2 585 F\n\nActualité :\n📰 L’opposition ivoirienne risque-t-elle de disparaître ? - - Connectionivoirienne\n📰 Côte d'Ivoire: l'attaquant ivoirien du Real Madrid Yan Diomandé exfiltré lors du méga-concert du rappeur Himra à Abidjan - tv5monde\n📰 La réforme du Code général des impôts examinée en plénière par l’Assemblée nationale - La Vie Senegalaise"
+ },
+ {
   "date": "2026-12-28T11:00:38.443Z",
   "type": "alerte",
   "titre": "BRVM 12:00 : 9 alertes, 6 actu",
