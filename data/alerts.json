@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-28T12:30:35.222Z",
+  "type": "alerte",
+  "titre": "BRVM 13:30 : 5 alertes, 2 actu",
+  "message": "📈 ORANGE COTE D'IVOIRE +2,48 % à 20 495 F\n📉 TOTALENERGIES MARKETING COTE D'IVOIRE -3,23 % à 2 850 F\n📉 CIE COTE D'IVOIRE -4,42 % à 4 000 F\n📉 SERVAIR ABIDJAN  COTE D'IVOIRE -7,50 % à 2 590 F\n🚧 SERVAIR ABIDJAN  COTE D'IVOIRE bloquée au plancher (-7,50 %)\n\nActualité :\n📰 Sénégal-Fmi – Après le sursis financier : LE MUR DE LA DETTE - Home View Senegal\n📰 Le PAM recrute un(e) Assistant(e) de programme à Kaolack, Sénégal - 28 Décembre - yutina.com"
+ },
+ {
   "date": "2026-12-28T12:00:39.386Z",
   "type": "alerte",
   "titre": "BRVM 13:00 : 3 alertes, 4 actu",
