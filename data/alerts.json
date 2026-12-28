@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-28T15:00:38.538Z",
+  "type": "alerte",
+  "titre": "BRVM 16:00 : 4 alertes, 4 actu",
+  "message": "📈 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE +6,88 % à 2 565 F\n📈 ERIUM COTE D’IVOIRE +2,01 % à 1 525 F\n📉 BANK OF AFRICA BENIN -2,47 % à 7 900 F\n📉 TOTALENERGIES MARKETING COTE D'IVOIRE -4,92 % à 2 800 F\n\nActualité :\n📰 UMOA: la BCEAO clôture l’année 2026 avec une offre de 6 650 milliards de FCFA à un taux minimum de 3 % - Pressafrik\n📰 Le HCDS mise sur une relance économique pour juguler l’émigration irrégulière - APS - Agence de Presse Sénégalaise\n📰 L'ARTP inflige près de 3,8 milliards de FCFA de pénalité à Sonatel - SenePlus\n📰 Sénégal : le nouveau Code des impôts rejeté en commission avant la plénière - Bénin Web TV"
+ },
+ {
   "date": "2026-12-28T14:30:36.199Z",
   "type": "alerte",
   "titre": "BRVM 15:30 : 4 alertes, 1 actu",
