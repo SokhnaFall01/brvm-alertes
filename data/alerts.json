@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-28T10:30:37.340Z",
+  "type": "alerte",
+  "titre": "BRVM 11:30 : 11 alertes, 5 actu",
+  "message": "🎯 Société Générale CI passe au-dessus de ton seuil de 35 500 F : 36 500 F (+3,25 %)\n📈 BICI COTE D'IVOIRE +4,24 % à 28 145 F\n📈 CORIS BANK INTERNATIONAL BURKINA FASO +4,00 % à 26 000 F\n📈 SOCIETE GENERALE COTE D'IVOIRE +3,25 % à 36 500 F\n📈 SMB COTE D'IVOIRE +2,94 % à 17 500 F\n📈 VIVO ENERGY COTE D'IVOIRE +2,70 % à 1 900 F\n📉 Ecobank Transnational Incorporated TOGO -2,00 % à 49 F\n📉 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE -2,50 % à 2 340 F\n📉 BANK OF AFRICA NIGER -3,33 % à 4 350 F\n📉 SUCRIVOIRE COTE D'IVOIRE -3,73 % à 1 160 F\n📉 BERNABE COTE D'IVOIRE -6,06 % à 1 705 F\n\nActualité :\n📰 Côte d'Ivoire. 750 soldats ivoiriens vont être déployés en Haïti contre les gangs - africaradio.com\n📰 En Côte d’Ivoire, les inégalités ont baissé depuis 2002 mais elles persistent - - Connectionivoirienne\n📰 Sénégal : le PIB progresse de seulement 0,1 % au deuxième trimestre 2026 - Mali Actu\n📰 Devises-Dirham: les cours de change de ce lundi 28 décembre - LeSiteinfo.com\n📰 Ouverture: la Bourse de Casablanca débute sa séance en bonne mine ce lundi - LeSiteinfo.com"
+ },
+ {
   "date": "2026-12-28T10:00:29.291Z",
   "type": "actualite",
   "titre": "BRVM 11:00 : pas d’alerte de prix, 2 actu",
