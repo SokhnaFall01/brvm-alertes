@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-28T15:00:34.041Z",
+ "majLe": "2026-12-28T15:30:33.456Z",
  "source": "brvm.org",
  "perime": false,
  "indices": [
@@ -178,8 +178,8 @@
    "ouverture": 11000,
    "haut": null,
    "bas": null,
-   "volume": 9949,
-   "volumeXof": 108941550,
+   "volume": 9962,
+   "volumeXof": 109083900,
    "dernier": 10950,
    "variation": -0.45
   },
@@ -211,8 +211,8 @@
    "ouverture": 7900,
    "haut": null,
    "bas": null,
-   "volume": 7897,
-   "volumeXof": 60412050,
+   "volume": 7907,
+   "volumeXof": 60488550,
    "dernier": 7650,
    "variation": -2.92
   },
@@ -431,8 +431,8 @@
    "ouverture": 2400,
    "haut": null,
    "bas": null,
-   "volume": 16883,
-   "volumeXof": 43304895,
+   "volume": 16946,
+   "volumeXof": 43466490,
    "dernier": 2565,
    "variation": 6.88
   },
@@ -453,8 +453,8 @@
    "ouverture": 36500,
    "haut": null,
    "bas": null,
-   "volume": 1247,
-   "volumeXof": 46269935,
+   "volume": 1250,
+   "volumeXof": 46381250,
    "dernier": 37105,
    "variation": 4.96
   },
@@ -530,8 +530,8 @@
    "ouverture": 3995,
    "haut": null,
    "bas": null,
-   "volume": 114371,
-   "volumeXof": 456340290,
+   "volume": 114396,
+   "volumeXof": 456440040,
    "dernier": 3990,
    "variation": -0.25
   },
@@ -596,8 +596,8 @@
    "ouverture": 3400,
    "haut": null,
    "bas": null,
-   "volume": 3518,
-   "volumeXof": 11961200,
+   "volume": 3613,
+   "volumeXof": 12284200,
    "dernier": 3400,
    "variation": 0
   },
@@ -631,7 +631,7 @@
    "seuil": 3900,
    "cours": 3990,
    "variation": -0.25,
-   "volumeXof": 456340290,
+   "volumeXof": 456440040,
    "ecart": 2.307692307692308
   },
   {
@@ -640,7 +640,7 @@
    "seuil": 35500,
    "cours": 37105,
    "variation": 4.96,
-   "volumeXof": 46269935,
+   "volumeXof": 46381250,
    "ecart": 4.52112676056338
   },
   {
