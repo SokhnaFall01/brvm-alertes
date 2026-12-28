@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-28T14:30:36.199Z",
+  "type": "alerte",
+  "titre": "BRVM 15:30 : 4 alertes, 1 actu",
+  "message": "📈 NEI-CEDA COTE D'IVOIRE +6,25 % à 1 700 F\n📈 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE +4,79 % à 2 515 F\n📈 BANK OF AFRICA NIGER +4,44 % à 4 700 F\n📉 FILTISAC COTE D'IVOIRE -2,17 % à 1 350 F\n\nActualité :\n📰 Les députés examinent le projet de loi autorisant la cession de la participation de l’État dans le capital de la BRM - APS - Agence de Presse Sénégalaise"
+ },
+ {
   "date": "2026-12-28T14:00:40.218Z",
   "type": "alerte",
   "titre": "BRVM 15:00 : 5 alertes, 4 actu",
