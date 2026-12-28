@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-28T12:00:39.386Z",
+  "type": "alerte",
+  "titre": "BRVM 13:00 : 3 alertes, 4 actu",
+  "message": "📉 BANK OF AFRICA COTE D'IVOIRE -2,27 % à 10 750 F\n📉 SODE COTE D'IVOIRE -4,55 % à 10 500 F\n📉 TOTALENERGIES MARKETING COTE D'IVOIRE -7,30 % à 2 730 F\n\nActualité :\n📰 Sénégal-Fmi – Après le sursis financier : LE MUR DE LA DETTE - dekkbi.com\n📰 Ola Energy Sénégal secouée par une affaire de 24,131 milliards de FCFA, un premier suspect arrêté - Home View Senegal\n📰 En Côte d’Ivoire, premier pays producteur au monde, l’avenir du cacao menacé par le réchauffement climatique - Le Monde.fr\n📰 Deux Doyens du PDCI disent non à Thiam / Voici l’autorité que Himra est allé voir quelques heures avant son concert - Linfodrome"
+ },
+ {
   "date": "2026-12-28T11:30:35.788Z",
   "type": "alerte",
   "titre": "BRVM 12:30 : 3 alertes, 3 actu",
