@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-29T15:30:38.410Z",
+  "type": "actualite",
+  "titre": "BRVM 16:30 : pas d’alerte de prix, 3 actu",
+  "message": "Actualité :\n📰 La Côte d'Ivoire va déployer plus de 700 militaires en Haïti - tv5monde\n📰 La Finlande investit 80 millions d’euros dans la détection des drones - BENIN WEB TV\n📰 Frappes à Cuba : le Bénin se mobilise pour ses ressortissants et appelle au dialogue - BENIN WEB TV"
+ },
+ {
   "date": "2026-12-29T15:00:36.458Z",
   "type": "alerte",
   "titre": "BRVM 16:00 : 5 alertes, 3 actu",
