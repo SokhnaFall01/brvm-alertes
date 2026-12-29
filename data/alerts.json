@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-29T15:00:36.458Z",
+  "type": "alerte",
+  "titre": "BRVM 16:00 : 5 alertes, 3 actu",
+  "message": "📈 TRACTAFRIC MOTORS COTE D'IVOIRE +7,04 % à 3 650 F\n📈 ECOBANK COTE D'IVOIRE +3,48 % à 15 000 F\n📈 ORANGE COTE D'IVOIRE +2,71 % à 21 000 F\n📈 SITAB COTE D'IVOIRE +2,69 % à 21 000 F\n📈 SOGB COTE D'IVOIRE +2,14 % à 8 100 F\n\nActualité :\n📰 Haïti : plus de 700 militaires ivoiriens attendus dans la force internationale anti-gangs - Linfodrome\n📰 Relance économique: Modou Fall apporte son soutien à Cheikh Diba et tacle Ousmane Sonko… - Senego.com\n📰 Dette du Sénégal sous Macky Sall : entre vérités, contrevérités et discours du PASTEF - Kewoulo"
+ },
+ {
   "date": "2026-12-29T14:30:37.511Z",
   "type": "alerte",
   "titre": "BRVM 15:30 : 5 alertes, 5 actu",
