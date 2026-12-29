@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-29T09:30:31.952Z",
+  "type": "alerte",
+  "titre": "BRVM 10:30 : 17 alertes, 2 actu",
+  "message": "📈 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE +6,88 % à 2 565 F\n📈 NEI-CEDA COTE D'IVOIRE +6,25 % à 1 700 F\n📈 CORIS BANK INTERNATIONAL BURKINA FASO +5,96 % à 26 490 F\n📈 ECOBANK COTE D'IVOIRE +5,80 % à 14 495 F\n📈 SOCIETE GENERALE COTE D'IVOIRE +4,96 % à 37 105 F\n📈 BANK OF AFRICA NIGER +4,44 % à 4 700 F\n📈 SMB COTE D'IVOIRE +3,82 % à 17 650 F\n📈 SICABLE COTE D'IVOIRE +3,81 % à 2 590 F\n📈 LOTERIE NATIONALE DU BENIN +3,02 % à 3 750 F\n📈 VIVO ENERGY COTE D'IVOIRE +2,70 % à 1 900 F\n📈 SITAB COTE D'IVOIRE +2,25 % à 20 450 F\n📈 ORANGE COTE D'IVOIRE +2,22 % à 20 445 F\n📈 ERIUM COTE D’IVOIRE +2,01 % à 1 525 F\n📉 FILTISAC COTE D'IVOIRE -2,17 % à 1 350 F\n📉 BANK OF AFRICA BENIN -2,47 % à 7 900 F\n📉 BANK OF AFRICA SENEGAL -2,92 % à 7 650 F\n📉 TOTALENERGIES MARKETING COTE D'IVOIRE -4,92 % à 2 800 F\n\nActualité :\n📰 Sénégal : Kédougou propose 585 projets estimés à 624 milliards de FCFA - BENIN WEB TV\n📰 Le pétrole Brent est monté vers 91 dollars après que deux pétroliers ont été touchés près d’Oman - Informat.ro"
+ },
+ {
   "date": "2026-12-29T09:00:33.016Z",
   "type": "actualite",
   "titre": "BRVM 10:00 : pas d’alerte de prix, 8 actu",
