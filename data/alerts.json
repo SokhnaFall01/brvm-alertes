@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-29T12:30:35.285Z",
+  "type": "alerte",
+  "titre": "BRVM 13:30 : 2 alertes, 3 actu",
+  "message": "📈 BICI COTE D'IVOIRE +4,07 % à 28 150 F\n📉 BANK OF AFRICA NIGER -2,13 % à 4 600 F\n\nActualité :\n📰 Mission des Faci en Haïti : Un tournant historique pour la Côte d’Ivoire - FratMat\n📰 La Côte d’Ivoire envoie 750 soldats en Haïti pour intégrer la force antigangs - Zonebourse\n📰 Mise à jour des prix de l'essence et du pétrole le 29 décembre: Forte fluctuation - Laodong.vn"
+ },
+ {
   "date": "2026-12-29T12:00:45.179Z",
   "type": "alerte",
   "titre": "BRVM 13:00 : 1 alerte, 1 actu",
