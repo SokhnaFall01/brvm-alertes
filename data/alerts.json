@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-29T11:30:34.507Z",
+  "type": "alerte",
+  "titre": "BRVM 12:30 : 3 alertes, 1 actu",
+  "message": "📈 NESTLE COTE D'IVOIRE +2,19 % à 11 650 F\n📉 NSIA BANQUE COTE D'IVOIRE -3,12 % à 15 500 F\n📉 ONATEL BURKINA FASO -5,02 % à 2 650 F\n\nActualité :\n📰 « C'est une façon de tuer un parti » : les avocats du PDCI-RDA accusent - Linfodrome"
+ },
+ {
   "date": "2026-12-29T11:00:39.107Z",
   "type": "alerte",
   "titre": "BRVM 12:00 : 9 alertes, 7 actu",
