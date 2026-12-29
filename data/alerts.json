@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-29T13:30:38.695Z",
+  "type": "alerte",
+  "titre": "BRVM 14:30 : 3 alertes, 5 actu",
+  "message": "📉 BANK OF AFRICA NIGER -2,13 % à 4 600 F\n📉 Ecobank Transnational Incorporated TOGO -4,00 % à 48 F\n📉 ECOBANK COTE D'IVOIRE -5,31 % à 13 725 F\n\nActualité :\n📰 Boluda Towage conclut un pacte visant à acquérir la majorité d’Epinosul, un opérateur de remorquage à Luanda - Demócrata\n📰 Haïti: 750 soldats des forces armées de Côte d'Ivoire envoyés pour lutter contre les gangs - tv5monde\n📰 Plan présidentiel pour le Sénégal oriental (PPSO) : Kédougou valide 585 projets et programmes - APS - Agence de Presse Sénégalaise\n📰 Projet GTA avec le Sénégal : Ce que la Mauritanie en a tiré comme recettes depuis 2025 - Seneweb\n📰 Pétrole : Légère baisse du prix du Brent - La patrie news"
+ },
+ {
   "date": "2026-12-29T13:00:35.341Z",
   "type": "alerte",
   "titre": "BRVM 14:00 : 2 alertes, 2 actu",
