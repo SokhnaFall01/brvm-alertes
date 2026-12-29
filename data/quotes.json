@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-29T11:30:30.628Z",
+ "majLe": "2026-12-29T12:00:38.481Z",
  "source": "brvm.org",
  "perime": false,
  "indices": [
@@ -18,7 +18,7 @@
   {
    "symbole": "BRVM",
    "nom": "BRVM - CONSOMMATION DE BASE",
-   "dernier": 245.54,
+   "dernier": 245.44,
    "variation": 244.88
   },
   {
@@ -42,14 +42,14 @@
   {
    "symbole": "BRVMPR",
    "nom": "BRVM - PRESTIGE",
-   "dernier": 182.12,
-   "variation": -0.4
+   "dernier": 181.74,
+   "variation": -0.61
   },
   {
    "symbole": "BRVMPA",
    "nom": "BRVM - PRINCIPAL",
-   "dernier": 320.36,
-   "variation": -0.64
+   "dernier": 319.92,
+   "variation": -0.77
   },
   {
    "symbole": "BRVMSP",
@@ -66,14 +66,14 @@
   {
    "symbole": "BRVM30",
    "nom": "BRVM 30",
-   "dernier": 232.65,
-   "variation": -0.49
+   "dernier": 232.02,
+   "variation": -0.76
   },
   {
    "symbole": "BRVMC",
    "nom": "BRVM COMPOSITE",
-   "dernier": 478.75,
-   "variation": -0.42
+   "dernier": 477.59,
+   "variation": -0.66
   },
   {
    "symbole": "CAPIBRVM",
@@ -101,8 +101,8 @@
    "ouverture": 2700,
    "haut": null,
    "bas": null,
-   "volume": 842,
-   "volumeXof": 2273400,
+   "volume": 872,
+   "volumeXof": 2354400,
    "dernier": 2700,
    "variation": -1.82
   },
@@ -112,8 +112,8 @@
    "ouverture": 7800,
    "haut": null,
    "bas": null,
-   "volume": 2062,
-   "volumeXof": 16289800,
+   "volume": 2152,
+   "volumeXof": 17000800,
    "dernier": 7900,
    "variation": -0.57
   },
@@ -123,8 +123,8 @@
    "ouverture": 7100,
    "haut": null,
    "bas": null,
-   "volume": 96,
-   "volumeXof": 686400,
+   "volume": 122,
+   "volumeXof": 872300,
    "dernier": 7150,
    "variation": 2.14
   },
@@ -156,10 +156,10 @@
    "ouverture": 7990,
    "haut": null,
    "bas": null,
-   "volume": 535,
-   "volumeXof": 4226500,
-   "dernier": 7900,
-   "variation": 0
+   "volume": 819,
+   "volumeXof": 6547905,
+   "dernier": 7995,
+   "variation": 1.2
   },
   {
    "symbole": "BOABF",
@@ -167,8 +167,8 @@
    "ouverture": 7400,
    "haut": null,
    "bas": null,
-   "volume": 1497,
-   "volumeXof": 11077800,
+   "volume": 1653,
+   "volumeXof": 12232200,
    "dernier": 7400,
    "variation": 0
   },
@@ -178,8 +178,8 @@
    "ouverture": 10950,
    "haut": null,
    "bas": null,
-   "volume": 3683,
-   "volumeXof": 40144700,
+   "volume": 3841,
+   "volumeXof": 41866900,
    "dernier": 10900,
    "variation": -0.46
   },
@@ -189,10 +189,10 @@
    "ouverture": 5300,
    "haut": null,
    "bas": null,
-   "volume": 940,
-   "volumeXof": 4977300,
-   "dernier": 5295,
-   "variation": 0
+   "volume": 1130,
+   "volumeXof": 5977700,
+   "dernier": 5290,
+   "variation": -0.09
   },
   {
    "symbole": "BOAN",
@@ -211,10 +211,10 @@
    "ouverture": 7700,
    "haut": null,
    "bas": null,
-   "volume": 1914,
-   "volumeXof": 14622960,
-   "dernier": 7640,
-   "variation": -0.13
+   "volume": 2190,
+   "volumeXof": 16676850,
+   "dernier": 7615,
+   "variation": -0.46
   },
   {
    "symbole": "CABC",
@@ -222,8 +222,8 @@
    "ouverture": 2400,
    "haut": null,
    "bas": null,
-   "volume": 1090,
-   "volumeXof": 2616000,
+   "volume": 1111,
+   "volumeXof": 2666400,
    "dernier": 2400,
    "variation": -7.34
   },
@@ -233,8 +233,8 @@
    "ouverture": 27495,
    "haut": null,
    "bas": null,
-   "volume": 104,
-   "volumeXof": 2808000,
+   "volume": 204,
+   "volumeXof": 5508000,
    "dernier": 27000,
    "variation": 1.93
   },
@@ -244,10 +244,10 @@
    "ouverture": 1160,
    "haut": null,
    "bas": null,
-   "volume": 103,
-   "volumeXof": 113815,
-   "dernier": 1105,
-   "variation": -6.36
+   "volume": 108,
+   "volumeXof": 121500,
+   "dernier": 1125,
+   "variation": -4.66
   },
   {
    "symbole": "CIEC",
@@ -255,10 +255,10 @@
    "ouverture": 4190,
    "haut": null,
    "bas": null,
-   "volume": 1799,
-   "volumeXof": 7528815,
-   "dernier": 4185,
-   "variation": 0.24
+   "volume": 2141,
+   "volumeXof": 8981495,
+   "dernier": 4195,
+   "variation": 0.48
   },
   {
    "symbole": "ECOC",
@@ -266,10 +266,10 @@
    "ouverture": 14300,
    "haut": null,
    "bas": null,
-   "volume": 1821,
-   "volumeXof": 26040300,
-   "dernier": 14300,
-   "variation": -1.35
+   "volume": 1840,
+   "volumeXof": 26422400,
+   "dernier": 14360,
+   "variation": -0.93
   },
   {
    "symbole": "ETIT",
@@ -277,8 +277,8 @@
    "ouverture": 49,
    "haut": null,
    "bas": null,
-   "volume": 41985,
-   "volumeXof": 2057265,
+   "volume": 64089,
+   "volumeXof": 3140361,
    "dernier": 49,
    "variation": -2
   },
@@ -288,10 +288,10 @@
    "ouverture": 1450,
    "haut": null,
    "bas": null,
-   "volume": 65,
-   "volumeXof": 93925,
-   "dernier": 1445,
-   "variation": 7.04
+   "volume": 66,
+   "volumeXof": 95040,
+   "dernier": 1440,
+   "variation": 6.67
   },
   {
    "symbole": "LNBB",
@@ -299,10 +299,10 @@
    "ouverture": 3750,
    "haut": null,
    "bas": null,
-   "volume": 30,
-   "volumeXof": 105300,
-   "dernier": 3510,
-   "variation": -6.4
+   "volume": 55,
+   "volumeXof": 205150,
+   "dernier": 3730,
+   "variation": -0.53
   },
   {
    "symbole": "NEIC",
@@ -321,8 +321,8 @@
    "ouverture": 16000,
    "haut": null,
    "bas": null,
-   "volume": 254,
-   "volumeXof": 3937000,
+   "volume": 306,
+   "volumeXof": 4743000,
    "dernier": 15500,
    "variation": -3.12
   },
@@ -332,8 +332,8 @@
    "ouverture": 11485,
    "haut": null,
    "bas": null,
-   "volume": 47,
-   "volumeXof": 547550,
+   "volume": 57,
+   "volumeXof": 664050,
    "dernier": 11650,
    "variation": 2.19
   },
@@ -343,8 +343,8 @@
    "ouverture": 2590,
    "haut": null,
    "bas": null,
-   "volume": 774,
-   "volumeXof": 2051100,
+   "volume": 827,
+   "volumeXof": 2191550,
    "dernier": 2650,
    "variation": -5.02
   },
@@ -354,10 +354,10 @@
    "ouverture": 20445,
    "haut": null,
    "bas": null,
-   "volume": 307,
-   "volumeXof": 6262800,
-   "dernier": 20400,
-   "variation": -0.22
+   "volume": 1243,
+   "volumeXof": 24860000,
+   "dernier": 20000,
+   "variation": -2.18
   },
   {
    "symbole": "ORGT",
@@ -376,8 +376,8 @@
    "ouverture": 7550,
    "haut": null,
    "bas": null,
-   "volume": 179,
-   "volumeXof": 1351450,
+   "volume": 202,
+   "volumeXof": 1525100,
    "dernier": 7550,
    "variation": 0
   },
@@ -398,10 +398,10 @@
    "ouverture": 2550,
    "haut": null,
    "bas": null,
-   "volume": 397,
-   "volumeXof": 998455,
-   "dernier": 2515,
-   "variation": -1.37
+   "volume": 666,
+   "volumeXof": 1671660,
+   "dernier": 2510,
+   "variation": -1.57
   },
   {
    "symbole": "SCRC",
@@ -409,10 +409,10 @@
    "ouverture": 1100,
    "haut": null,
    "bas": null,
-   "volume": 3388,
-   "volumeXof": 3963960,
-   "dernier": 1170,
-   "variation": -1.27
+   "volume": 3429,
+   "volumeXof": 3857625,
+   "dernier": 1125,
+   "variation": -5.06
   },
   {
    "symbole": "SDCC",
@@ -420,8 +420,8 @@
    "ouverture": 10980,
    "haut": null,
    "bas": null,
-   "volume": 84,
-   "volumeXof": 923580,
+   "volume": 286,
+   "volumeXof": 3144570,
    "dernier": 10995,
    "variation": -0.05
   },
@@ -453,8 +453,8 @@
    "ouverture": 37100,
    "haut": null,
    "bas": null,
-   "volume": 418,
-   "volumeXof": 15466000,
+   "volume": 423,
+   "volumeXof": 15651000,
    "dernier": 37000,
    "variation": -0.28
   },
@@ -464,8 +464,8 @@
    "ouverture": 1900,
    "haut": null,
    "bas": null,
-   "volume": 623,
-   "volumeXof": 1183700,
+   "volume": 759,
+   "volumeXof": 1442100,
    "dernier": 1900,
    "variation": 0
   },
@@ -475,10 +475,10 @@
    "ouverture": 7190,
    "haut": null,
    "bas": null,
-   "volume": 864,
-   "volumeXof": 6117120,
-   "dernier": 7080,
-   "variation": -1.67
+   "volume": 1345,
+   "volumeXof": 9549500,
+   "dernier": 7100,
+   "variation": -1.39
   },
   {
    "symbole": "SICC",
@@ -519,8 +519,8 @@
    "ouverture": 17750,
    "haut": null,
    "bas": null,
-   "volume": 325,
-   "volumeXof": 5736250,
+   "volume": 346,
+   "volumeXof": 6106900,
    "dernier": 17650,
    "variation": 0
   },
@@ -530,10 +530,10 @@
    "ouverture": 3990,
    "haut": null,
    "bas": null,
-   "volume": 20977,
-   "volumeXof": 83803115,
-   "dernier": 3995,
-   "variation": 0.13
+   "volume": 22428,
+   "volumeXof": 89487720,
+   "dernier": 3990,
+   "variation": 0
   },
   {
    "symbole": "SOGC",
@@ -541,8 +541,8 @@
    "ouverture": 7930,
    "haut": null,
    "bas": null,
-   "volume": 180,
-   "volumeXof": 1404000,
+   "volume": 210,
+   "volumeXof": 1638000,
    "dernier": 7800,
    "variation": -1.64
   },
@@ -552,8 +552,8 @@
    "ouverture": 7550,
    "haut": null,
    "bas": null,
-   "volume": 376,
-   "volumeXof": 2857600,
+   "volume": 408,
+   "volumeXof": 3100800,
    "dernier": 7600,
    "variation": 0.6
   },
@@ -563,10 +563,10 @@
    "ouverture": 2290,
    "haut": null,
    "bas": null,
-   "volume": 64,
-   "volumeXof": 137600,
-   "dernier": 2150,
-   "variation": -6.52
+   "volume": 85,
+   "volumeXof": 181050,
+   "dernier": 2130,
+   "variation": -7.39
   },
   {
    "symbole": "STBC",
@@ -574,8 +574,8 @@
    "ouverture": 20450,
    "haut": null,
    "bas": null,
-   "volume": 107,
-   "volumeXof": 2188150,
+   "volume": 108,
+   "volumeXof": 2208600,
    "dernier": 20450,
    "variation": 0
   },
@@ -585,10 +585,10 @@
    "ouverture": 2805,
    "haut": null,
    "bas": null,
-   "volume": 850,
-   "volumeXof": 2397000,
-   "dernier": 2820,
-   "variation": 0.71
+   "volume": 942,
+   "volumeXof": 2651730,
+   "dernier": 2815,
+   "variation": 0.54
   },
   {
    "symbole": "TTLS",
@@ -596,8 +596,8 @@
    "ouverture": 3400,
    "haut": null,
    "bas": null,
-   "volume": 1838,
-   "volumeXof": 6249200,
+   "volume": 2078,
+   "volumeXof": 7065200,
    "dernier": 3400,
    "variation": 0
   },
@@ -618,8 +618,8 @@
    "ouverture": 1690,
    "haut": null,
    "bas": null,
-   "volume": 1024,
-   "volumeXof": 1730560,
+   "volume": 1044,
+   "volumeXof": 1764360,
    "dernier": 1690,
    "variation": 0.3
   }
@@ -629,10 +629,10 @@
    "symbole": "SNTS",
    "nom": "Sonatel",
    "seuil": 3900,
-   "cours": 3995,
-   "variation": 0.13,
-   "volumeXof": 83803115,
-   "ecart": 2.435897435897436
+   "cours": 3990,
+   "variation": 0,
+   "volumeXof": 89487720,
+   "ecart": 2.307692307692308
   },
   {
    "symbole": "SGBC",
@@ -640,17 +640,17 @@
    "seuil": 35500,
    "cours": 37000,
    "variation": -0.28,
-   "volumeXof": 15466000,
+   "volumeXof": 15651000,
    "ecart": 4.225352112676056
   },
   {
    "symbole": "ECOC",
    "nom": "Ecobank CI",
    "seuil": 13000,
-   "cours": 14300,
-   "variation": -1.35,
-   "volumeXof": 26040300,
-   "ecart": 10
+   "cours": 14360,
+   "variation": -0.93,
+   "volumeXof": 26422400,
+   "ecart": 10.461538461538462
   },
   {
    "symbole": "SOGC",
@@ -658,17 +658,17 @@
    "seuil": 7000,
    "cours": 7800,
    "variation": -1.64,
-   "volumeXof": 1404000,
+   "volumeXof": 1638000,
    "ecart": 11.428571428571429
   },
   {
    "symbole": "ORAC",
    "nom": "Orange CI",
    "seuil": 18400,
-   "cours": 20400,
-   "variation": -0.22,
-   "volumeXof": 6262800,
-   "ecart": 10.869565217391305
+   "cours": 20000,
+   "variation": -2.18,
+   "volumeXof": 24860000,
+   "ecart": 8.695652173913043
   }
  ]
 }
