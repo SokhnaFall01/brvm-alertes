@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-29T10:00:46.790Z",
+  "type": "alerte",
+  "titre": "BRVM 11:00 : 1 alerte, 4 actu",
+  "message": "📉 Ecobank Transnational Incorporated TOGO -2,00 % à 49 F\n\nActualité :\n📰 Haïti: l'armée ivoirienne déploie ses premiers effectifs au sein de la mission multinationale de répression des gangs - Pressafrik\n📰 BCEAO – Comptes extérieurs du Sénégal 2025 : Un solde excédentaire de 46, 6% - LeQuotidien.sn\n📰 États-Unis : les réserves stratégiques de pétrole au plus bas depuis 1982 - Bénin Web TV\n📰 Le prix du pétrole en hausse à la bourse sur fond d’attaques américaines contre Cuba - dia-algerie.com"
+ },
+ {
   "date": "2026-12-29T09:30:31.952Z",
   "type": "alerte",
   "titre": "BRVM 10:30 : 17 alertes, 2 actu",
