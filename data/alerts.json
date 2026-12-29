@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-29T13:00:35.341Z",
+  "type": "alerte",
+  "titre": "BRVM 14:00 : 2 alertes, 2 actu",
+  "message": "📈 VIVO ENERGY COTE D'IVOIRE +2,37 % à 1 945 F\n📉 BANK OF AFRICA NIGER -7,02 % à 4 370 F\n\nActualité :\n📰 Maël Houon, le fils de DJ Arafat, rend visite à Fally Ipupa à Abidjan - Mbote - Buzz\n📰 Sénégal : l’ANSD estime à 445 985 les emplois salariés du secteur formel hors administration et agriculture - Dakarmidi"
+ },
+ {
   "date": "2026-12-29T12:30:35.285Z",
   "type": "alerte",
   "titre": "BRVM 13:30 : 2 alertes, 3 actu",
