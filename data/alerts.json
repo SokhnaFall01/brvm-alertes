@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-29T10:30:40.444Z",
+  "type": "alerte",
+  "titre": "BRVM 11:30 : 12 alertes, 3 actu",
+  "message": "📈 FILTISAC COTE D'IVOIRE +7,41 % à 1 450 F\n📈 CORIS BANK INTERNATIONAL BURKINA FASO +3,79 % à 27 495 F\n📉 SITAB COTE D'IVOIRE -2,15 % à 20 010 F\n📉 VIVO ENERGY COTE D'IVOIRE -2,63 % à 1 850 F\n📉 UNIWAX COTE D'IVOIRE -3,86 % à 1 620 F\n📉 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE -4,48 % à 2 450 F\n📉 SERVAIR ABIDJAN  COTE D'IVOIRE -5,82 % à 2 590 F\n📉 SICABLE COTE D'IVOIRE -7,34 % à 2 400 F\n📉 ONATEL BURKINA FASO -7,35 % à 2 585 F\n📉 UNILEVER COTE D'IVOIRE -7,49 % à 41 165 F\n🚧 FILTISAC COTE D'IVOIRE bloquée au plafond (+7,41 %)\n🚧 UNILEVER COTE D'IVOIRE bloquée au plancher (-7,49 %)\n\nActualité :\n📰 Cuba : réunion d'urgence du Conseil de sécurité de l'ONU ce mardi - https://malijet.com/\n📰 Riposte judiciaire au PDCI, le cacao devant les juges - Linfodrome\n📰 Le fioul va-t-il baisser dans les prochains jours ? - globaloilshock.com"
+ },
+ {
   "date": "2026-12-29T10:00:46.790Z",
   "type": "alerte",
   "titre": "BRVM 11:00 : 1 alerte, 4 actu",
