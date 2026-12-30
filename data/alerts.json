@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-30T12:00:41.130Z",
+  "type": "alerte",
+  "titre": "BRVM 13:00 : 2 alertes, 1 actu",
+  "message": "📉 SUCRIVOIRE COTE D'IVOIRE -2,58 % à 1 135 F\n📉 ERIUM COTE D’IVOIRE -6,67 % à 1 400 F\n\nActualité :\n📰 BRVM : 338,2 milliards FCFA d’obligations sénégalaises entrent à la cote - Financial Afrik"
+ },
+ {
   "date": "2026-12-30T11:30:33.244Z",
   "type": "alerte",
   "titre": "BRVM 12:30 : 5 alertes, 2 actu",
