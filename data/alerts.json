@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-30T11:00:33.323Z",
+  "type": "alerte",
+  "titre": "BRVM 12:00 : 10 alertes, 2 actu",
+  "message": "📉 VIVO ENERGY COTE D'IVOIRE -2,56 % à 1 900 F\n📉 SETAO COTE D'IVOIRE -3,56 % à 2 300 F\n📉 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE -4,59 % à 2 600 F\n📉 SITAB COTE D'IVOIRE -4,69 % à 20 015 F\n📉 ONATEL BURKINA FASO -4,84 % à 2 655 F\n📉 BICI COTE D'IVOIRE -5,47 % à 26 610 F\n📉 NSIA BANQUE COTE D'IVOIRE -5,66 % à 15 000 F\n📉 SODE COTE D'IVOIRE -7,45 % à 10 180 F\n🚧 NEI-CEDA COTE D'IVOIRE bloquée au plancher (-7,50 %)\n🚧 SODE COTE D'IVOIRE bloquée au plancher (-7,45 %)\n\nActualité :\n📰 Réveillon à Abidjan : Vagondo Diomandé inspecte les postes de secours et de police - Bénin Web TV\n📰 Le pétrole recule malgré les tensions persistantes au Moyen-Orient - agefi.com"
+ },
+ {
   "date": "2026-12-30T10:30:36.654Z",
   "type": "alerte",
   "titre": "BRVM 11:30 : 6 alertes, 3 actu",
