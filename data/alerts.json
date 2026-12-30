@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-30T15:30:39.651Z",
+  "type": "actualite",
+  "titre": "BRVM 16:30 : pas d’alerte de prix, 1 actu",
+  "message": "Actualité :\n📰 Haïti - Actualité : Zapping… - HaitiLibre.com"
+ },
+ {
   "date": "2026-12-30T15:00:50.621Z",
   "type": "alerte",
   "titre": "BRVM 16:00 : 6 alertes, pas d’actu",
