@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-30T14:30:35.652Z",
+  "type": "alerte",
+  "titre": "BRVM 15:30 : 6 alertes, 1 actu",
+  "message": "📈 TRACTAFRIC MOTORS COTE D'IVOIRE +6,85 % à 3 900 F\n📈 ORANGE COTE D'IVOIRE +3,33 % à 21 700 F\n📈 NEI-CEDA COTE D'IVOIRE +2,78 % à 1 850 F\n📈 Ecobank Transnational Incorporated TOGO +2,04 % à 50 F\n📉 BANK OF AFRICA BURKINA FASO -7,50 % à 7 030 F\n🚧 BANK OF AFRICA BURKINA FASO bloquée au plancher (-7,50 %)\n\nActualité :\n📰 Crise dans l’est de la Rdc : Charles Blé Goudé appelle les Congolais à faire bloc autour de leur patrie - Abidjan.net News"
+ },
+ {
   "date": "2026-12-30T14:00:39.324Z",
   "type": "alerte",
   "titre": "BRVM 15:00 : 5 alertes, 2 actu",
