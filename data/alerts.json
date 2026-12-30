@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-30T13:30:35.250Z",
+  "type": "alerte",
+  "titre": "BRVM 14:30 : 6 alertes, 2 actu",
+  "message": "📉 SOLIBRA COTE D'IVOIRE -2,63 % à 37 000 F\n📉 NEI-CEDA COTE D'IVOIRE -2,78 % à 1 750 F\n📉 SERVAIR ABIDJAN  COTE D'IVOIRE -3,70 % à 2 600 F\n📉 TOTALENERGIES MARKETING COTE D'IVOIRE -5,35 % à 2 655 F\n📉 BANK OF AFRICA NIGER -6,07 % à 4 410 F\n📉 CFAO MOTORS COTE D'IVOIRE -7,14 % à 1 170 F\n\nActualité :\n📰 Russie : dix morts dans la région de Koursk, selon le gouverneur - Bénin Web TV\n📰 Côte d’Ivoire: comment la filière caoutchouc s’adapte au nouveau règlement européen contre la déforestation - RFI"
+ },
+ {
   "date": "2026-12-30T13:00:39.100Z",
   "type": "alerte",
   "titre": "BRVM 14:00 : 3 alertes, 8 actu",
