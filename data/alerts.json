@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-30T15:00:50.621Z",
+  "type": "alerte",
+  "titre": "BRVM 16:00 : 6 alertes, pas d’actu",
+  "message": "📈 BANK OF AFRICA COTE D'IVOIRE +3,96 % à 11 540 F\n📈 BANK OF AFRICA BURKINA FASO +3,95 % à 7 900 F\n📈 SERVAIR ABIDJAN  COTE D'IVOIRE +3,52 % à 2 795 F\n📈 ECOBANK COTE D'IVOIRE +3,33 % à 15 500 F\n📈 SONATEL SENEGAL +2,63 % à 4 100 F\n📉 SICABLE COTE D'IVOIRE -4,17 % à 2 300 F\n\n📰 Pas de nouvelle actualité depuis la dernière vérification."
+ },
+ {
   "date": "2026-12-30T14:30:35.652Z",
   "type": "alerte",
   "titre": "BRVM 15:30 : 6 alertes, 1 actu",

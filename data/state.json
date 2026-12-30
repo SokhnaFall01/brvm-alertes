@@ -1,7 +1,7 @@
 {
  "jour": "2026-12-30",
  "mouvements": {
-  "ECOC": -3.47,
+  "ECOC": 3.33,
   "LNBB": 6.25,
   "NEIC": 2.78,
   "ORAC": 3.33,
@@ -20,16 +20,18 @@
   "UNXC": -3.26,
   "BOAS": 3.88,
   "TTLC": 2.67,
-  "ABJC": -3.7,
+  "ABJC": 3.52,
   "BBGC": -3.51,
   "ORGT": -3.65,
   "BOAN": -6.07,
   "CFAC": -7.14,
   "SLBC": -2.63,
   "BOAB": -3.11,
-  "CABC": 4.17,
-  "BOABF": -7.5,
-  "ETIT": 2.04
+  "CABC": -4.17,
+  "BOABF": 3.95,
+  "ETIT": 2.04,
+  "BOAC": 3.96,
+  "SNTS": 2.63
  },
  "plafonds": {
   "NEIC": true,
