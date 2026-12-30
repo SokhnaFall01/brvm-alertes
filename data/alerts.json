@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-30T13:00:39.100Z",
+  "type": "alerte",
+  "titre": "BRVM 14:00 : 3 alertes, 8 actu",
+  "message": "📈 SERVAIR ABIDJAN  COTE D'IVOIRE +3,52 % à 2 795 F\n📉 BRIDGE BANK GROUP COTE D'IVOIRE -3,51 % à 7 700 F\n📉 ORAGROUP TOGO -3,65 % à 2 505 F\n\nActualité :\n📰 Côte d'Ivoire : Sécurité routière, Oumar Sacko reçoit la reconnaissance de la Gendarmerie nationale - Koaci\n📰 RCI/sécurité axes à péage: le FER dote la gendarmerie de drones - APAnews - Agence de Presse Africaine\n📰 Côte d'Ivoire : Protection civile, l'ONPC veut faire de l'égalité femmes-hommes un levier de performance des secours - Koaci\n📰 Bénin : un nouveau-né découvert vivant dans une parcelle inhabitée à Parakou - Bénin Web TV\n📰 Sénégal : le nouveau Code fiscal renvoyé en Commission, un test pour le programme du FMI - AGENCE ECOFIN\n📰 Thierno Alassane Sall dénonce la gestion économique de Diomaye et Sonko et réclame un changement de cap - Xibaaru\n📰 Chute du prix du cacao et fin d’année difficile dans les foyers ivoiriens: la Côte d’Ivoire et le Ghana ont-ils perdu la bataille ? - Connectionivoirienne\n📰 Les prix mondiaux du pétrole ont continué de baisser de plus de 1 %. - Vietnam.vn"
+ },
+ {
   "date": "2026-12-30T12:30:36.862Z",
   "type": "alerte",
   "titre": "BRVM 13:30 : 5 alertes, 4 actu",
