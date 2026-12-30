@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-30T12:30:36.862Z",
+  "type": "alerte",
+  "titre": "BRVM 13:30 : 5 alertes, 4 actu",
+  "message": "📈 BANK OF AFRICA SENEGAL +3,88 % à 7 900 F\n📈 TOTALENERGIES MARKETING COTE D'IVOIRE +3,03 % à 2 890 F\n📉 NSIA BANQUE COTE D'IVOIRE -3,62 % à 15 325 F\n📉 ONATEL BURKINA FASO -4,84 % à 2 655 F\n📉 SETAO COTE D'IVOIRE -5,66 % à 2 250 F\n\nActualité :\n📰 Fêtes de fin d’année: le FER renforce la surveillance de l’axe Abidjan-Lagos avec une dizaine de drones - Abidjan.net News\n📰 Opération Mirador : 7 200 hommes déployés, des policiers radiés - Afrique sur 7\n📰 Thierno Alassane Sall étrille Diomaye et Sonko : « Assumez votre incompétence, cessez les diversions et mettez-vous enfin au travail » - DAKARACTU.COM\n📰 Thierno Alassane Sall charge Diomaye et Sonko : « Le Sénégal n’est pas votre propriété » - Senegal Direct"
+ },
+ {
   "date": "2026-12-30T12:00:41.130Z",
   "type": "alerte",
   "titre": "BRVM 13:00 : 2 alertes, 1 actu",
