@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-30T10:30:36.654Z",
+  "type": "alerte",
+  "titre": "BRVM 11:30 : 6 alertes, 3 actu",
+  "message": "📈 LOTERIE NATIONALE DU BENIN +6,25 % à 3 740 F\n📉 SUCRIVOIRE COTE D'IVOIRE -3,43 % à 1 125 F\n📉 ORANGE COTE D'IVOIRE -4,29 % à 20 100 F\n📉 NEI-CEDA COTE D'IVOIRE -5,56 % à 1 700 F\n📉 TRACTAFRIC MOTORS COTE D'IVOIRE -6,58 % à 3 410 F\n📉 ECOBANK COTE D'IVOIRE -6,67 % à 14 000 F\n\nActualité :\n📰 Cote d'Ivoire : Le Burida réclame 611 251 dollars americiains aux organisateurs des concerts de Fally Ipupa et Himra à Abidjan - Mbote - Buzz\n📰 « Le Sénégal n’est pas votre propriété » : Thierno Alassane Sall tacle Diomaye et Sonko - Leral.net - Sénégal\n📰 L'énergie alimente le déclin de l'indice MXV et la volatilité du marché. - Vietnam.vn"
+ },
+ {
   "date": "2026-12-30T10:00:53.984Z",
   "type": "actualite",
   "titre": "BRVM 11:00 : pas d’alerte de prix, 4 actu",
