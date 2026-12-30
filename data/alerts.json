@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-30T11:30:33.244Z",
+  "type": "alerte",
+  "titre": "BRVM 12:30 : 5 alertes, 2 actu",
+  "message": "📉 SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE -2,44 % à 7 005 F\n📉 UNIWAX COTE D'IVOIRE -3,26 % à 1 630 F\n📉 ERIUM COTE D’IVOIRE -3,33 % à 1 450 F\n📉 SUCRIVOIRE COTE D'IVOIRE -5,58 % à 1 100 F\n📉 ONATEL BURKINA FASO -7,17 % à 2 590 F\n\nActualité :\n📰 Fêtes de fin d’année : Au moins 7 200 agents des Forces de défense et de sécurité déployés sur l’ensemble du territoire national - Lavenir.ci\n📰 Le pétrole recule malgré de nouvelles attaques au Moyen-Orient - Prix du baril"
+ },
+ {
   "date": "2026-12-30T11:00:33.323Z",
   "type": "alerte",
   "titre": "BRVM 12:00 : 10 alertes, 2 actu",
