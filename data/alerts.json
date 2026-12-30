@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-30T14:00:39.324Z",
+  "type": "alerte",
+  "titre": "BRVM 15:00 : 5 alertes, 2 actu",
+  "message": "📈 SICABLE COTE D'IVOIRE +4,17 % à 2 500 F\n📈 TOTALENERGIES MARKETING COTE D'IVOIRE +2,67 % à 2 880 F\n📉 SETAO COTE D'IVOIRE -2,52 % à 2 325 F\n📉 BANK OF AFRICA BENIN -3,11 % à 7 800 F\n📉 ECOBANK COTE D'IVOIRE -3,47 % à 14 480 F\n\nActualité :\n📰 Parakou : 27 lampadaires solaires à installer et 225 à réhabiliter - Bénin Web TV\n📰 Sénégal : l’ANAM prévoit de recruter 1 000 jeunes dès janvier 2027 - Dakarmidi"
+ },
+ {
   "date": "2026-12-30T13:30:35.250Z",
   "type": "alerte",
   "titre": "BRVM 14:30 : 6 alertes, 2 actu",
