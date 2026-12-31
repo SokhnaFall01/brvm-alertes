@@ -1,6 +1,21 @@
 {
  "jour": "2026-12-31",
- "mouvements": {},
+ "mouvements": {
+  "ABJC": 3.52,
+  "BOABF": 3.95,
+  "BOAC": 3.96,
+  "BOAS": 2.5,
+  "CABC": -4.17,
+  "ECOC": 3.33,
+  "ETIT": 2.04,
+  "LNBB": 5.97,
+  "NEIC": 2.78,
+  "PRSC": 6.85,
+  "SCRC": -2.58,
+  "SIVC": -7.33,
+  "SNTS": 2.63,
+  "TTLC": 3.39
+ },
  "plafonds": {},
  "volumes": {},
  "retardSignale": false,

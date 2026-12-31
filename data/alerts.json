@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-31T09:38:35.586Z",
+  "type": "alerte",
+  "titre": "BRVM 10:38 : 14 alertes, pas d’actu",
+  "message": "📈 TRACTAFRIC MOTORS COTE D'IVOIRE +6,85 % à 3 900 F\n📈 LOTERIE NATIONALE DU BENIN +5,97 % à 3 730 F\n📈 BANK OF AFRICA COTE D'IVOIRE +3,96 % à 11 540 F\n📈 BANK OF AFRICA BURKINA FASO +3,95 % à 7 900 F\n📈 SERVAIR ABIDJAN  COTE D'IVOIRE +3,52 % à 2 795 F\n📈 TOTALENERGIES MARKETING COTE D'IVOIRE +3,39 % à 2 900 F\n📈 ECOBANK COTE D'IVOIRE +3,33 % à 15 500 F\n📈 NEI-CEDA COTE D'IVOIRE +2,78 % à 1 850 F\n📈 SONATEL SENEGAL +2,63 % à 4 100 F\n📈 BANK OF AFRICA SENEGAL +2,50 % à 7 795 F\n📈 Ecobank Transnational Incorporated TOGO +2,04 % à 50 F\n📉 SUCRIVOIRE COTE D'IVOIRE -2,58 % à 1 135 F\n📉 SICABLE COTE D'IVOIRE -4,17 % à 2 300 F\n📉 ERIUM COTE D’IVOIRE -7,33 % à 1 390 F\n\n📰 Pas de nouvelle actualité depuis la dernière vérification."
+ },
+ {
   "date": "2026-12-31T09:00:25.670Z",
   "type": "actualite",
   "titre": "BRVM 10:00 : pas d’alerte de prix, 7 actu",
