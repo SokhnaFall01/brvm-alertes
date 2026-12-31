@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-31T12:00:36.784Z",
+  "type": "alerte",
+  "titre": "BRVM 13:00 : 11 alertes, 3 actu",
+  "message": "📈 CORIS BANK INTERNATIONAL BURKINA FASO +7,49 % à 29 560 F\n📈 BANK OF AFRICA NIGER +7,45 % à 5 045 F\n📈 ERIUM COTE D’IVOIRE +6,47 % à 1 480 F\n📈 Ecobank Transnational Incorporated TOGO +6,00 % à 53 F\n📈 PALM COTE D'IVOIRE +5,61 % à 8 000 F\n📈 BRIDGE BANK GROUP COTE D'IVOIRE +2,83 % à 8 180 F\n📈 SITAB COTE D'IVOIRE +2,43 % à 21 500 F\n📈 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE +2,00 % à 2 800 F\n📉 CIE COTE D'IVOIRE -6,59 % à 3 900 F\n🚧 BANK OF AFRICA NIGER bloquée au plafond (+7,45 %)\n🚧 CORIS BANK INTERNATIONAL BURKINA FASO bloquée au plafond (+7,49 %)\n\nActualité :\n📰 Fêtes de fin d’année : le FER renforce la surveillance de ses axes concédés avec une dizaine de drones - Abidjan.net News\n📰 Revue de presse : entre promesses de rupture et urgences sociales, le Sénégal attend Diomaye Faye - Xalima\n📰 Le brut tunisien s’exporte à 90 $ et rentre à 100 $ - African Manager"
+ },
+ {
   "date": "2026-12-31T11:30:33.872Z",
   "type": "alerte",
   "titre": "BRVM 12:30 : 15 alertes, 5 actu",
