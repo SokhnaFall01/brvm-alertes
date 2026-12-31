@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-31T12:30:34.315Z",
+  "type": "actualite",
+  "titre": "BRVM 13:30 : pas d’alerte de prix, 1 actu",
+  "message": "Actualité :\n📰 Sénégal : Bassirou Diomaye Faye gracie 1 049 détenus à l’approche du Nouvel An 2027 - Mali 24"
+ },
+ {
   "date": "2026-12-31T12:00:36.784Z",
   "type": "alerte",
   "titre": "BRVM 13:00 : 11 alertes, 3 actu",

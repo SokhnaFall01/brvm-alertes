@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-31T12:00:32.578Z",
+ "majLe": "2026-12-31T12:30:30.729Z",
  "source": "brvm.org",
  "perime": false,
  "indices": [
@@ -354,8 +354,8 @@
    "ouverture": 21000,
    "haut": null,
    "bas": null,
-   "volume": 4941,
-   "volumeXof": 110184300,
+   "volume": 4987,
+   "volumeXof": 111210100,
    "dernier": 22300,
    "variation": 4.69
   },
@@ -453,8 +453,8 @@
    "ouverture": 37100,
    "haut": null,
    "bas": null,
-   "volume": 2061,
-   "volumeXof": 76463100,
+   "volume": 2071,
+   "volumeXof": 76834100,
    "dernier": 37100,
    "variation": 0
   },
@@ -640,7 +640,7 @@
    "seuil": 35500,
    "cours": 37100,
    "variation": 0,
-   "volumeXof": 76463100,
+   "volumeXof": 76834100,
    "ecart": 4.507042253521127
   },
   {
@@ -667,7 +667,7 @@
    "seuil": 18400,
    "cours": 22300,
    "variation": 4.69,
-   "volumeXof": 110184300,
+   "volumeXof": 111210100,
    "ecart": 21.195652173913043
   }
  ]
