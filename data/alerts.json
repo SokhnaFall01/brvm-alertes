@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-31T10:00:41.032Z",
+  "type": "actualite",
+  "titre": "BRVM 11:00 : pas d’alerte de prix, 4 actu",
+  "message": "Actualité :\n📰 Appels sur l'actualité - Haïti : pourquoi la Côte d’Ivoire déploie ses militaires contre les gangs? - RFI\n📰 Côte d’Ivoire : Le FER équipe la gendarmerie de drones pour renforcer la surveillance de l’autoroute Abidjan-Lagos - Ivoirematin\n📰 Sénégal, un programme FMI à 2,1 milliards de dollars à l'épreuve du nouveau Code fiscal - TV Plus Afrique\n📰 Cours du pétrole : le Brent +44 % en 2026, chronologie et pistes 2027 - XTB.com"
+ },
+ {
   "date": "2026-12-31T09:38:35.586Z",
   "type": "alerte",
   "titre": "BRVM 10:38 : 14 alertes, pas d’actu",
