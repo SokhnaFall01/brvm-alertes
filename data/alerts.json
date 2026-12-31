@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-31T14:30:32.985Z",
+  "type": "actualite",
+  "titre": "BRVM 15:30 : pas d’alerte de prix, 5 actu",
+  "message": "Actualité :\n📰 Haïti : après le Salvador, pourquoi la Côte d’Ivoire envoie-t-elle aussi des soldats pour lutter contre les gangs ? - CNews\n📰 Haïti : plus de 300 militaires ivoiriens arrivent pour participer à la lutte contre les gangs - Atlasinfo\n📰 Productions vivrières et sécurité alimentaire: La Bad débloque 120 milliards de FCfa au profit de la Côte d’Ivoire - FratMat\n📰 Sécurité routière : Les cars des compagnies suspendues soumis à un contrôle technique - FratMat\n📰 Abidjan : le pont de Gaulle fermera dès 17 h vers Treichville, à 20 h dans les deux sens - BENIN WEB TV"
+ },
+ {
   "date": "2026-12-31T14:00:36.010Z",
   "type": "actualite",
   "titre": "BRVM 15:00 : pas d’alerte de prix, 3 actu",
