@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01T11:30:30.231Z",
+  "type": "actualite",
+  "titre": "BRVM 12:30 : pas d’alerte de prix, 2 actu",
+  "message": "Actualité :\n📰 Nigeria : Plus de 100 millions d’inscrits, mais qui ira voter ? - afrik soir\n📰 Covid-19 au Sénégal / Le président de la République en chiffres et en pourcentage. - Dakarmidi"
+ },
+ {
   "date": "2027-01-01T11:00:33.161Z",
   "type": "actualite",
   "titre": "BRVM 12:00 : pas d’alerte de prix, pas d’actu",
