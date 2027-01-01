@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01T13:00:33.937Z",
+  "type": "actualite",
+  "titre": "BRVM 14:00 : pas d’alerte de prix, 1 actu",
+  "message": "Actualité :\n📰 Sénat guinéen : la GMD s’adjuge 40 sièges, les résultats définitivement validés - ledjely"
+ },
+ {
   "date": "2027-01-01T12:30:31.969Z",
   "type": "actualite",
   "titre": "BRVM 13:30 : pas d’alerte de prix, 1 actu",
