@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01T12:30:31.969Z",
+  "type": "actualite",
+  "titre": "BRVM 13:30 : pas d’alerte de prix, 1 actu",
+  "message": "Actualité :\n📰 Côte d’Ivoire-AIP/Abobo accueille 2027 dans une ambiance festive marquée par une faible affluence dans les maquis - AIP - Agence Ivoirienne de Presse"
+ },
+ {
   "date": "2027-01-01T12:00:32.333Z",
   "type": "actualite",
   "titre": "BRVM 13:00 : pas d’alerte de prix, 1 actu",
