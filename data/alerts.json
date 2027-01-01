@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01T13:30:32.894Z",
+  "type": "actualite",
+  "titre": "BRVM 14:30 : pas d’alerte de prix, 2 actu",
+  "message": "Actualité :\n📰 Haïti : plus de 300 militaires ivoiriens arrivés pour lutter contre les gangs - France 24\n📰 Haïti - Sécurité : Plus de 300 militaires ivoiriens sont arrivés - HaitiLibre.com"
+ },
+ {
   "date": "2027-01-01T13:00:33.937Z",
   "type": "actualite",
   "titre": "BRVM 14:00 : pas d’alerte de prix, 1 actu",
