@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01T10:30:30.256Z",
+  "type": "actualite",
+  "titre": "BRVM 11:30 : pas d’alerte de prix, 2 actu",
+  "message": "Actualité :\n📰 Dernière minute : Serigne Bassirou Guèye recasé par le président Macky Sall - Dakarmidi\n📰 Clôture 2026 : le pétrole brut Brent grimpe de plus de 6 % - IDNFinancials"
+ },
+ {
   "date": "2027-01-01T10:00:36.658Z",
   "type": "actualite",
   "titre": "BRVM 11:00 : pas d’alerte de prix, 2 actu",
