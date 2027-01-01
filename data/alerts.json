@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01T12:00:32.333Z",
+  "type": "actualite",
+  "titre": "BRVM 13:00 : pas d’alerte de prix, 1 actu",
+  "message": "Actualité :\n📰 BCEAO : 6 775 milliards FCFA proposés aux banques le 4 janvier - Senego.com"
+ },
+ {
   "date": "2027-01-01T11:30:30.231Z",
   "type": "actualite",
   "titre": "BRVM 12:30 : pas d’alerte de prix, 2 actu",
