@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01T09:00:32.757Z",
+  "type": "alerte",
+  "titre": "BRVM 10:00 : 20 alertes, 5 actu",
+  "message": "📈 CORIS BANK INTERNATIONAL BURKINA FASO +7,49 % à 29 560 F\n📈 BANK OF AFRICA NIGER +7,45 % à 5 045 F\n📈 SOLIBRA COTE D'IVOIRE +6,67 % à 40 000 F\n📈 ERIUM COTE D’IVOIRE +6,47 % à 1 480 F\n📈 Ecobank Transnational Incorporated TOGO +6,00 % à 53 F\n📈 PALM COTE D'IVOIRE +5,61 % à 8 000 F\n📈 ORANGE COTE D'IVOIRE +4,69 % à 22 300 F\n📈 ECOBANK COTE D'IVOIRE +4,19 % à 16 150 F\n📈 FILTISAC COTE D'IVOIRE +4,17 % à 1 500 F\n📈 BRIDGE BANK GROUP COTE D'IVOIRE +2,83 % à 8 180 F\n📈 BANK OF AFRICA SENEGAL +2,63 % à 8 000 F\n📈 SITAB COTE D'IVOIRE +2,43 % à 21 500 F\n📈 SODE COTE D'IVOIRE +2,16 % à 11 135 F\n📈 NESTLE COTE D'IVOIRE +2,05 % à 11 690 F\n📈 AFRICA GLOBAL LOGISTICS COTE D'IVOIRE +2,00 % à 2 800 F\n📉 BANK OF AFRICA COTE D'IVOIRE -2,95 % à 11 200 F\n📉 SERVAIR ABIDJAN  COTE D'IVOIRE -3,40 % à 2 700 F\n📉 CIE COTE D'IVOIRE -6,59 % à 3 900 F\n🚧 BANK OF AFRICA NIGER bloquée au plafond (+7,45 %)\n🚧 CORIS BANK INTERNATIONAL BURKINA FASO bloquée au plafond (+7,49 %)\n\nActualité :\n📰 BRVM : une progression record de 44,93 % en 2026, de nouvelles ambitions affichées pour 2027 - Pressecotedivoire\n📰 Un an après la chute de Maduro, les Vénézuéliens veulent des élections... et joindre les deux bouts - guadeloupe.franceantilles.fr\n📰 En 2027, une élection présidentielle qui crispe la France et l'Europe - France 24\n📰 Côte d’Ivoire : 13 officiers généraux promus, dont deux de l’Armée de l’air - Agence de Presse Régionale\n📰 Sénégal : la croissance économique réévaluée à 7,4 % en 2025 - Dakarmidi"
+ },
+ {
   "date": "2026-12-31T16:30:32.381Z",
   "type": "actualite",
   "titre": "BRVM 17:30 : pas d’alerte de prix, 6 actu",
