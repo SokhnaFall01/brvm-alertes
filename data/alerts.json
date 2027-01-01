@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01T15:30:32.406Z",
+  "type": "actualite",
+  "titre": "BRVM 16:30 : pas d’alerte de prix, 1 actu",
+  "message": "Actualité :\n📰 Vœux de Nouvel An : Jean-Louis Billon invite la jeunesse à s'engager - Lavenir.ci"
+ },
+ {
   "date": "2027-01-01T15:00:30.434Z",
   "type": "actualite",
   "titre": "BRVM 16:00 : pas d’alerte de prix, 1 actu",
