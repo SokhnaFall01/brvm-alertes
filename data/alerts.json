@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01T14:00:32.008Z",
+  "type": "actualite",
+  "titre": "BRVM 15:00 : pas d’alerte de prix, 3 actu",
+  "message": "Actualité :\n📰 Nigéria : Lagos accueille 2027 entre festivités et enjeux électoraux - France 24\n📰 Mise à jour des prix de l'essence et du pétrole le 1er janvier: Les prix mondiaux du pétrole augmentent fortement - Laodong.vn\n📰 C'était un \"petit prix à payer\" pour Trump: propulsés par la guerre au Moyen-Orient, les cours du pétrole ont bondi de plus de 40% en 2026 (mais l'offre devrait devenir excédentaire en 2027) - BFM"
+ },
+ {
   "date": "2027-01-01T13:30:32.894Z",
   "type": "actualite",
   "titre": "BRVM 14:30 : pas d’alerte de prix, 2 actu",
