@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01T09:30:33.130Z",
+  "type": "actualite",
+  "titre": "BRVM 10:30 : pas d’alerte de prix, 4 actu",
+  "message": "Actualité :\n📰 Mali : après le report de 2026, Assimi Goïta renvoie les concertations politiques à 2027 - La Nouvelle Tribune\n📰 Plateforme Officielle pour accéder au bilan du gouvernement de Côte d'Ivoire - Actualités - Société - bilan.gouv.ci\n📰 Abobo : Un an après leur élection, Téné Birahima Ouattara et les députés réaffirment leur engagement envers les populations - afrik soir\n📰 TER : Ce qui peut changer pour votre ticket à partir de ce vendredi 1er janvier 2027 - SeneNews"
+ },
+ {
   "date": "2027-01-01T09:00:32.757Z",
   "type": "alerte",
   "titre": "BRVM 10:00 : 20 alertes, 5 actu",
