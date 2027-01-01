@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01T14:30:32.784Z",
+  "type": "actualite",
+  "titre": "BRVM 15:30 : pas d’alerte de prix, 1 actu",
+  "message": "Actualité :\n📰 Abdoulaye Wilane sur le discours du 31 décembre : « renflouer les caisses de l’État n’est pas redresser le Sénégal » - Pressafrik"
+ },
+ {
   "date": "2027-01-01T14:00:32.008Z",
   "type": "actualite",
   "titre": "BRVM 15:00 : pas d’alerte de prix, 3 actu",
