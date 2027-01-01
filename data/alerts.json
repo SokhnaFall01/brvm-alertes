@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01T15:00:30.434Z",
+  "type": "actualite",
+  "titre": "BRVM 16:00 : pas d’alerte de prix, 1 actu",
+  "message": "Actualité :\n📰 Congo-Brazzaville : l’exemption de visa pour les ressortissants africains entre en vigueur - Dakarmidi"
+ },
+ {
   "date": "2027-01-01T14:30:32.784Z",
   "type": "actualite",
   "titre": "BRVM 15:30 : pas d’alerte de prix, 1 actu",
